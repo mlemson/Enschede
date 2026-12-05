@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "note": "Periodieke publieke bronindex; gegevens kunnen wijzigen.",
   "items": [
     {
@@ -24,13 +24,13 @@
       "summary": "Je ziet ons overal in Enschede. We organiseren kriskras door de stad allerlei activiteiten. Juist omdat we erop gericht zijn mensen te verbinden, creëren we ontmoetingsplekken. Het liefste dichtbij jouw huis. We willen…",
       "segments": [
         "Je ziet ons overal in Enschede. We organiseren kriskras door de stad allerlei activiteiten. Juist omdat we erop gericht zijn mensen te verbinden, creëren we…",
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Bonhoeffer College & het Stedelijk Alpha Maandag, dinsdag, donderdag en vrijdag van 14.00 - 16.00 uur.",
-        "Maandag en vrijdag van 14.30 - 16.30 uur.",
-        "Woensdag en vrijdag van 12.45 tot 14.45 uur.",
-        "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Vrijdag van 15.30 - 17.00 uur.",
-        "Iedere vrijdag van 12.00 tot 16.00 uur"
+        "Maandag van 19.00 - 20.30 uur.",
+        "Maandag 13.30-16.00 uur en dinsdag en donderdag van 9.30 - 12.00 uur.",
+        "Maandag van 10.00-11.45 uur. Donderdag van 10.00-11.45 uur.",
+        "Maandag van 19.00-21.00 uur.",
+        "Maandag van 17.00 - 19.00 uur.",
+        "Maandag van 19.00 - 21.00 uur.",
+        "Maandag en donderdag van 14.30 - 16.30 uur."
       ],
       "terms": "activiteiten alle allerlei alpha bijeenkomst blij bonhoeffer college creëren dat dichtbij die dinsdag donderdag door een enschede erop gericht gezamenlijke hebben het huis iedere inloop jonge jouw juist kompas kriskras liefste lijsterstraat maandag meedoen mensen moeders nije noordhollandstraat omdat ons ontmoetingsgroep ontmoetingsplekken organiseren overal pro spreken stad stedelijk terphoes tot turks uur van verbinden voor vooral vrijdag vrouwen waar wanneer willen woensdag woensdagmiddag wordt ziet zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
@@ -350,21 +350,23 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-470-huiskamer-obs-de-spinner",
-      "title": "Huiskamer OBS de Spinner",
+      "id": "web-https-www-alifa-nl-activiteit-448-huiskamer-bonhoeffer-geessinkweg",
+      "title": "Huiskamer Bonhoeffer Geessinkweg",
       "source": "Alifa",
       "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/470/huiskamer-obs-de-spinner",
-      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van OBS de Spinner. Deze huiskamer is speciaal voor leerlingen uit groep 6, 7 en 8. In de huiskamer kun je lekker…",
+      "url": "https://www.alifa.nl/activiteit/448/huiskamer-bonhoeffer-geessinkweg",
+      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Bonhoeffer college. In de huiskamer kun je lekker komen chillen, gamen, praten of nog even bezig met…",
       "segments": [
-        "Woensdag en vrijdag van 12.45 tot 14.45 uur.",
-        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van OBS de Spinner. Deze huiskamer is speciaal voor…",
+        "Huiskamer Bonhoeffer Geessinkweg",
+        "Maandag en donderdag van 14.00 - 15.30 uur.",
+        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Bonhoeffer college. In de huiskamer kun je…",
         "De huiskamer is geheel vrijblijvend en kost je niks!",
-        "Waar? De Huiskamer, OBS de spinner.",
-        "Wanneer? Elke woensdag en vrijdag van 12.45 tot 14.45 uur.",
+        "Waar? De Huiskamer, Bonhoeffer College Geesinkweg.",
+        "Wanneer? Elke maandag en donderdag van 14.00 tot 15.30.",
+        "Voor meer informatie kun je contact opzoeken met Anouk ( [contactgegevens bij bron] )",
         "Er zijn geen activiteiten gevonden."
       ],
-      "terms": "aanwezig activiteiten altijd bezig bij blijven chillen dan deze een eens elke even gaan gamen geen geheel gevonden groep hangen heb huis huiskamer jongerenwerker kan kom komen kost kun langs leerlingen lekker met naar niks nog obs ook praten school schoolwerk speciaal spinner terecht tot uit uur van voor vooral vrijblijvend vrijdag waar wanneer woensdag zijn zin zit",
+      "terms": "aanwezig activiteiten altijd anouk bezig bij blijven bonhoeffer bron chillen college contact contactgegevens dan donderdag een eens elke even gaan gamen geen geesinkweg geessinkweg geheel gevonden hangen heb het huis huiskamer informatie jongerenwerker kan kom komen kost kun langs lekker maandag meer met naar niks nog ook opzoeken praten school schoolwerk terecht tot uur van voor vooral vrijblijvend waar wanneer zijn zin zit",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -379,6 +381,26 @@
       ],
       "terms": "Alifa Huiskamer Stedelijk Diekman Jongerenhuiskamer voor ontmoeting en laagdrempelig contact. jeugd ['jeugd', 'activiteit', 'inloop', 'taal', 'jongeren'] ['jeugd']",
       "caution": "Controleer voorwaarden bij de aanbieder."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-294-huiskamer-stedelijk-diekman",
+      "title": "Huiskamer Stedelijk Diekman",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/294/huiskamer-stedelijk-diekman",
+      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Stedelijk Diekman. In de huiskamer kun je lekker komen chillen, gamen, praten of nog even bezig met…",
+      "segments": [
+        "Maandag en donderdag van 14.30 - 16.30 uur.",
+        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Stedelijk Diekman. In de huiskamer kun je lekker…",
+        "De huiskamer is geheel vrijblijvend en kost je niks!",
+        "Waar? De Huiskamer, Het Stedelijk Diekman",
+        "Wanneer? Elke maandag en donderdag van 14.30 tot 16.30 uur.",
+        "Voor meer informatie kun je contact opzoeken met Quirijn:",
+        "06-59 82 30 39 [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "aanwezig activiteiten altijd bezig bij blijven bron chillen contact contactgegevens dan diekman donderdag een eens elke even gaan gamen geen geheel gevonden hangen heb het huis huiskamer informatie jongerenwerker kan kom komen kost kun langs lekker maandag meer met naar niks nog ook opzoeken praten quirijn school schoolwerk stedelijk terecht tot uur van voor vooral vrijblijvend waar wanneer zijn zin zit",
+      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-extra-20261002-alifa-huiskamer-wethouder-beverstraat",
@@ -530,6 +552,25 @@
       "caution": "Controleer het programma bij de uitvoerder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-293-jongereninloop-10-robina",
+      "title": "Jongereninloop 10+ Robina",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/293/jongereninloop-10-robina",
+      "summary": "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij speeltuin Robinia. Om de week is er een tieneravond voor jongens en meisjes vanaf 10 jaar. Samen met de…",
+      "segments": [
+        "Maandag van 19.00 - 21.00 uur.",
+        "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij speeltuin Robinia. Om de week is er een…",
+        "Waar? Speeltuin Robinia, Berkstraat 31A Wanneer? Om de week op maandagavond 19.00 - 21.00",
+        "Aanmelden wordt wel gewaardeerd.",
+        "Voor meer aanmelden of meer informatie kun je contact opzoeken met Jelle.",
+        "Jelle - 06 86 86 16 60 - [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "31a aan aanmelden activiteiten bakken bedenken berkstraat bij bron chillen contact contactgegevens dan dat denk dingen doen een ervan gaan geen gevonden gewaardeerd gezellig gooi groep heb het hou idee iets informatie jaar jelle jij jongens jongerewerker jullie kan kart kijken kun lekker leuk leuke maandag maandagavond mario meer meisjes met mogelijk natuurlijk opeten opzoeken potje robinia samen speeltuin spelletjes tieneravond uur van vanaf voor vrienden vriendinnen waar wanneer week wel wordt zelf zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "web-https-www-alifa-nl-activiteit-286-jongereninloop-12-20-jaar-helmerhoek",
       "title": "Jongereninloop 12-20 jaar Helmerhoek",
       "source": "Alifa",
@@ -563,6 +604,26 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-292-jongereninloop-de-hut",
+      "title": "Jongereninloop De Hut",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/292/jongereninloop-de-hut",
+      "summary": "Voor iedereen uit de wijk tussen 12-18 jaar organiseren we elke woensdagmidaag een jongereninloop.",
+      "segments": [
+        "Maandag van 19.00 - 21.00 uur.",
+        "Voor iedereen uit de wijk tussen 12-18 jaar organiseren we elke woensdagmidaag een jongereninloop.",
+        "Lijkt het je leuk en heb je niks te doen? Kom dan tafeltennissen, darten, gamen of natuurlijk gewoon socializen en chillen.",
+        "Waar? De Hut, Schipholtstraat 47",
+        "Wanneer? Elke maandagavond van 19.00 - 21.00 uur.",
+        "Voor meer informatie kun je contact opnemen met Randy",
+        "Randy - 06 53 34 71 82 - [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "activiteiten bij bron chillen contact contactgegevens dan darten doen een elke gamen geen gevonden gewoon heb het hut iedereen informatie jaar jongereninloop kom kun leuk lijkt maandag maandagavond meer met natuurlijk niks opnemen organiseren randy schipholtstraat socializen tafeltennissen tussen uit uur van voor waar wanneer wijk woensdagmidaag zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "kaart-extra-20261002-alifa-jongereninloop-helmerhoek",
       "title": "Jongereninloop Helmerhoek",
       "source": "Alifa",
@@ -587,26 +648,6 @@
       ],
       "terms": "Alifa Jongereninloop Robina Terugkerende jongereninloop in stadsdeel West. jeugd ['jeugd', 'activiteit', 'inloop', 'taal', 'jongeren'] ['jeugd']",
       "caution": "Controleer voorwaarden bij de aanbieder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-217-jongereninloop-twekkerveld",
-      "title": "Jongereninloop Twekkerveld",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/217/jongereninloop-twekkerveld",
-      "summary": "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij de jongereninloop Twekkerveld. Elke week is er een jongereninloop voor alle jongeren uit de buurt. Samen met…",
-      "segments": [
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij de jongereninloop Twekkerveld. Elke week is er…",
-        "Waar? 't Proathuus, Regulusstraat 10 Wanneer? Elke week op vrijdagavond van 19.15 - 20.45 uur.",
-        "Aanmelden wordt wel gewaardeerd.",
-        "Voor aanmelden of meer informatie kun je contact opzoeken met Yuksel, Sagar of Mihriban.",
-        "Yuksel - 06 86 84 21 58 - [contactgegevens bij bron]",
-        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
-        "Mihriban - 06 53 20 54 12 - [contactgegevens bij bron]"
-      ],
-      "terms": "aan aanmelden activiteiten alle bakken bedenken bij bron buurt chillen contact contactgegevens dan dat denk dingen doen een elke ervan gaan geen gevonden gewaardeerd gezellig gooi groep heb het hou idee iets informatie jij jongeren jongereninloop jongerewerker jullie kan kart kijken kun lekker leuk leuke mario meer met mihriban mogelijk natuurlijk opeten opzoeken potje proathuus regulusstraat sagar samen spelletjes twekkerveld uit uur van voor vrienden vriendinnen vrijdag vrijdagavond waar wanneer week wel wordt yuksel zelf zijn",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-candidate-bc42d591cc63c342-activiteit-2",
@@ -635,6 +676,26 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-288-lees-en-schrijfhuis",
+      "title": "Lees- en schrijfhuis",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/288/lees-en-schrijfhuis",
+      "summary": "Kun je al een beetje Nederlands lezen en schrijven, maar wil je dit verbeteren? Dan is het Lees- en Schrijfhuis de juiste plek voor jou.",
+      "segments": [
+        "Kun je al een beetje Nederlands lezen en schrijven, maar wil je dit verbeteren? Dan is het Lees- en Schrijfhuis de juiste plek voor jou.",
+        "De Nederlands taal heeft veel regeltjes, maar niet iedereen kent die regels even goed. Schrijf je ‘word’ nou met of zonder -t erachter? Hoe schrijf ik alle…",
+        "Het antwoord op al deze vragen kun je leren bij het Lees- en Schrijfhuis. Elke week oefen je samen met hetzelfde groepje. Een vrijwilliger zorgt voor goed…",
+        "Let op, je kan alleen starten bij het lees en schrijfhuis na een intake bij het Huis voor Taal en Meedoen.",
+        "Waar? Centrale bibiliotheek / Bieblab, Pijpenstraat 15",
+        "Wanneer? Maandag 12.30u - 14.30u",
+        "Voor meer informatie kun je contact opzoeken met Linda.",
+        "Linda - 06 10 00 56 92 - [contactgegevens bij bron]"
+      ],
+      "terms": "30u activiteiten alle alleen antwoord beetje belangrijk beter bibiliotheek bieblab bij brief bron centrale contact contactgegevens dan deze die dit een elke erachter even geen gevonden goed goede groepje heeft helpt het hetzelfde hoe huis iedereen informatie intake jij jou juiste kan kent kun lees leren lesmateriaal let lezen linda maandag maar meedoen meer met nederlands niet nou oefen ook opzoeken pijpenstraat plek regels regeltjes samen schrijf schrijfhuis schrijven starten taal veel verbeteren volgorde voor vragen vrijwilliger waar wanneer week welke wil woorden word zijn zonder zorgt",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "kaart-candidate-20261001-alifa-ouder-kindgroepen-activiteit-0",
       "title": "Lumen",
       "source": "Alifa",
@@ -660,26 +721,6 @@
         "Vacatures voor vrijwilligerswerk bij Alifa"
       ],
       "terms": "500 activiteiten alifa als bent bij daar dan diensten handen helpende jouw kun kunnen meer misschien naar niet nieuwe nieuwsgierig nog onmisbaar onze terecht uitdaging vacatures vind voor vrijwilligers vrijwilligerswerk wel welke wij zijn zoek zonder zouden",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-215-meideninloop-12-chill-out",
-      "title": "Meideninloop 12- Chill out",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/215/meideninloop-12-chill-out",
-      "summary": "Soms is het fijn om even alleen met meiden onder elkaar te zijn. Bij de activiteiten van het meidenwerk kun je samen met andere meiden leuke, leerzame en gezellige activiteiten doen.",
-      "segments": [
-        "Vrijdag van 15.30 - 17.00 uur.",
-        "Soms is het fijn om even alleen met meiden onder elkaar te zijn. Bij de activiteiten van het meidenwerk kun je samen met andere meiden leuke, leerzame en…",
-        "Wat we gaan doen bepalen we samen: we kiezen zelf onze thema’s waarover we willen praten of doe mee aan workshops speciaal voor meiden. Onze Meidenclubs zijn…",
-        "Je kunt bij ons altijd terecht voor vragen, een luisterend oor, advies of goede tips.",
-        "Locatie: Jongerencentrum Chill Out, Bosuilstraat 5 A",
-        "Voor informatie en aanmelden kun je contact opnemen met Mihriban of Kim.",
-        "Mihriban - 06 53 20 54 12 - [contactgegevens bij bron]",
-        "Kim - 06 53 20 54 84 - [contactgegevens bij bron]"
-      ],
-      "terms": "aan aanmelden activiteiten advies alleen altijd andere bepalen bij bosuilstraat bron chill contact contactgegevens doe doen een eigen elkaar even fijn gaan geen gevonden gezellig gezellige goede heel het informatie jongerencentrum kiezen kim kracht kun kunt leert leerzame leuke locatie luisterend maar mee meiden meidenclubs meidenwerk met mihriban niet onder ons ontdekken onze ook oor opnemen out praten samen soms speciaal terecht thema tips uur van vergroten voor vragen vrijdag waarover wat willen workshops zelf zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -720,66 +761,6 @@
       ],
       "terms": "Alifa seniorenwerk ontmoeten ['ontmoeten'] ['ontmoeten'] {'name': 'Muziek, koren, dansen en toneel'}",
       "caution": "Controleer het programma bij de uitvoerder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-478-ontmoetingsgroep-voor-surinaamse-mannen-en-vrouwen",
-      "title": "Ontmoetingsgroep voor Surinaamse mannen en vrouwen",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/478/ontmoetingsgroep-voor-surinaamse-mannen-en-vrouwen",
-      "summary": "Spinnerstraat 27 A Enschede ( Wijkcentrum de Boei) Iedere vrijdag van 12.00 tot 16.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor Surinaamse mannen en vrouwen",
-        "Iedere vrijdag van 12.00 tot 16.00 uur",
-        "Spinnerstraat 27 A Enschede ( Wijkcentrum de Boei) Iedere vrijdag van 12.00 tot 16.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij boei communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar mannen materialen mediha meer mensen moedertaal moment nederland neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spinnerstraat spreekt spreken surinaamse taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wie wijkcentrum wil wilt wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-475-ontmoetingsgroep-voor-vrouwen-die-arabisch-en-suryoyo-spreken",
-      "title": "Ontmoetingsgroep voor vrouwen die Arabisch en Suryoyo spreken",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/475/ontmoetingsgroep-voor-vrouwen-die-arabisch-en-suryoyo-spreken",
-      "summary": "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor vrouwen die Arabisch en Suryoyo spreken",
-        "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere arabisch begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezondheidscentrum gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar materialen mediha meer mensen moedertaal moment nederland neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spreekt spreken suryoyo taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wesselerbrink wesselernering wie wil wilt woensdag wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-502-ontmoetingsgroep-voor-vrouwen-die-suryoyo-nederlands-spreken",
-      "title": "Ontmoetingsgroep voor vrouwen die Suryoyo-Nederlands spreken",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/502/ontmoetingsgroep-voor-vrouwen-die-suryoyo-nederlands-spreken",
-      "summary": "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere vrijdag van 9.00 tot 11.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor vrouwen die Suryoyo-Nederlands spreken",
-        "Iedere vrijdag van 9.00 tot 11.00 uur",
-        "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere vrijdag van 9.00 tot 11.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezondheidscentrum gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar materialen mediha meer mensen moedertaal moment nederland nederlands neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spreekt spreken suryoyo taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wesselerbrink wesselernering wie wil wilt wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-candidate-a2da66e7ec4d7366-activiteit-0",
@@ -826,6 +807,22 @@
       ],
       "terms": "Alifa ontmoetingsgroepen ouders en kinderen Wekelijkse groepen verspreid door Enschede waar ouders elkaar ontmoeten en informatie krijgen over opvoeding en ontwikkeling. jeugd ['jeugd', 'opvoeden & gezin', 'ontmoeten'] ['jeugd', 'ontmoeten'] {'name': 'Performance Factory', 'schedule': 'dinsdag 14.00–16.00', 'location': 'Hoge Bothofstraat 49', 'description': 'Ouders met kinderen vanaf 4 jaar.'}",
       "caution": "Controleer het programma bij de uitvoerder."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-469-praatgroep",
+      "title": "Praatgroep",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/469/praatgroep",
+      "summary": "Bij de praatgroep van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar de Praatgroep komen hebben verschillende niveaus van Nederlands. Aanmelden is…",
+      "segments": [
+        "Bij de praatgroep van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar de Praatgroep komen…",
+        "WANNEER? Elke maandag en donderdag van 10.00 tot 11.30 uur in de huiskamer van SIVE op de eerste verdieping van de Centrale Bibliotheek, Pijpenstraat 15…",
+        "Voor meer informatie: [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "aanmelden activiteiten beter bibliotheek bij bron centrale contactgegevens die donderdag eerste elke enschede geen gevonden hebben het huiskamer informatie knie komen krijgen maandag meer naar nederlands nederlandse niet niveaus nodig oefenen onder pijpenstraat praatgroep samen sive spreken taal tot uur van verdieping verschillende voor vrouwen wanneer zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-extra-20261002-alifa-praathuis-centrum",
@@ -911,23 +908,43 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-216-sportinloop-10-noord",
-      "title": "Sportinloop 10+ Noord",
+      "id": "web-https-www-alifa-nl-activiteit-291-sportactiviteit-12",
+      "title": "Sportactiviteit 12+",
       "source": "Alifa",
       "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/216/sportinloop-10-noord",
-      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in gymzaal Schietbaanweg. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is…",
+      "url": "https://www.alifa.nl/activiteit/291/sportactiviteit-12",
+      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is er…",
       "segments": [
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in gymzaal Schietbaanweg. We doen hier allerlei…",
+        "Maandag van 17.00 - 19.00 uur.",
+        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei…",
         "Je kan gratis mee komen doen!",
-        "Waar? Gymzaal Schietbaanweg, Schietbaanweg 115",
-        "Wanneer? Elke vrijdagavond van 19.15 - 20.45 uur.",
-        "Voor meer informatie kun je contact opzoeken met Sagar of Yuksel",
-        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
-        "Yuksel - 06 86 84 21 58 - [contactgegevens bij bron]"
+        "Waar? Hatteler Plaza Stadveld",
+        "Wanneer? Elke Maandagavond van 17.00 - 19.00 uur.",
+        "Voor meer informatie kun je contact opzoeken met Anel of Jelle.",
+        "Anel - 06 86 86 05 80 - [contactgegevens bij bron]",
+        "Jelle - 06 86 86 16 60 - [contactgegevens bij bron]"
       ],
-      "terms": "115 activiteiten allerlei altijd bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis gymzaal hier iedereen informatie kan kom komen kun kwijt langs mee meer met nog opzoeken proberen sagar schietbaanweg sporten sportinloop uit uur van verschillende voor vrienden vrijdag vrijdagavond waar wanneer wat wel wil yuksel zijn",
+      "terms": "activiteiten allerlei altijd anel bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis hatteler hier iedereen informatie jelle kan kom komen kotten kun kwijt langs maandag maandagavond mee meer met nog opzoeken park plaza proberen sporten sportinloop stadveld uit uur van verschillende voor vrienden waar wanneer wat wel wil zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-449-sportinloop-12",
+      "title": "Sportinloop 12+",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/449/sportinloop-12",
+      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is er…",
+      "segments": [
+        "Maandag van 19.00 - 20.30 uur.",
+        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei…",
+        "Je kan gratis mee komen doen!",
+        "Waar? Park de Kotten (Zaal Slagman)",
+        "Wanneer? Elke Maandagavond van 19.00 - 20.30 uur.",
+        "Voor meer informatie kun je contact opzoeken met Sagar en Yuksel",
+        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
+        "Yuksel - 06 53 20 52 72 - [contactgegevens bij bron]"
+      ],
+      "terms": "activiteiten allerlei altijd bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis hier iedereen informatie kan kom komen kotten kun kwijt langs maandag maandagavond mee meer met nog opzoeken park proberen sagar slagman sporten sportinloop uit uur van verschillende voor vrienden waar wanneer wat wel wil yuksel zaal zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -1068,22 +1085,6 @@
       "caution": "Controleer het programma bij de uitvoerder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-457-taalcaf-c3-a9",
-      "title": "Taalcafé",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/457/taalcaf%C3%A9",
-      "summary": "Bij het Taalcafé van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar het Taalcafé komen hebben verschillende niveaus van Nederlands. Aanmelden is…",
-      "segments": [
-        "Bij het Taalcafé van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar het Taalcafé komen…",
-        "WANNEER? Elke woensdag en vrijdag van 10.00 tot 12.00 uur in de huiskamer van SIVE op de eerste verdieping van de Centrale Bibliotheek, Pijpenstraat 15 Enschede",
-        "Voor meer informatie: Linda van Veen [contactgegevens bij bron]",
-        "Er zijn geen activiteiten gevonden."
-      ],
-      "terms": "aanmelden activiteiten beter bibliotheek bij bron centrale contactgegevens die eerste elke enschede geen gevonden hebben het huiskamer informatie knie komen krijgen linda meer naar nederlands nederlandse niet niveaus nodig oefenen onder pijpenstraat samen sive spreken taal taalcafé tot uur van veen verdieping verschillende voor vrijdag vrouwen wanneer woensdag zijn",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
       "id": "web-https-www-alifa-nl-activiteit-280-taalintake-centrale-bibliotheek",
       "title": "Taalintake Centrale Bibliotheek",
       "source": "Alifa",
@@ -1206,26 +1207,6 @@
       ],
       "terms": "Alifa seniorenwerk ontmoeten ['ontmoeten'] ['ontmoeten'] {'name': 'Wandelen en fietsen'}",
       "caution": "Controleer het programma bij de uitvoerder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-456-wandelgroep",
-      "title": "Wandelgroep",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/456/wandelgroep",
-      "summary": "Samen bewegen is leuker! Dit motto past perfect bij de Wandelgroep van SIVE.",
-      "segments": [
-        "Samen bewegen is leuker! Dit motto past perfect bij de Wandelgroep van SIVE.",
-        "Elke vrijdag verzamelt de Wandelgroep zicht bij de Centrale Bibliotheek Enschede aan de Pijpenstraat 15. We bepalen ter plekke de route en hoe lang we gaan…",
-        "De Wandelgroep van SIVE is beweging én gezelligheid in één. Loop gewoon een keertje mee, dan ontdek je vanzelf of onze wekelijkse wandelgroep iets voor jou is.",
-        "Laat je het ons wel even weten wanneer je voor het eerst mee wilt lopen? Dan geven we dat door aan de rest van de Wandelgroep.",
-        "WANNEER? Elke vrijdag verzamelen we tussen om 11.00 uur bij SIVE (in de Centrale Bibliotheek Enschede). Daarna vertrekken we samen voor de wandeling.",
-        "WAT KOST HET? Deze activiteit is gratis.",
-        "MEEDOEN? Je bent van harte welkom om mee te lopen. Stuur wel even een mailtje naar [contactgegevens bij bron] zodat de Wandelgroep weet dat je komt.",
-        "Er zijn geen activiteiten gevonden."
-      ],
-      "terms": "aan activiteit activiteiten bent bepalen bewegen beweging bibliotheek bij bron centrale contactgegevens daarna dan dat deze dit door een eerst elke enschede even gaan geen geven gevonden gewoon gezelligheid gratis harte het hoe iets jou keertje komt kost laat lang leuker loop lopen mailtje mee meedoen motto naar ons ontdek onze past perfect pijpenstraat plekke rest route samen sive stuur ter tussen uur van vanzelf vertrekken verzamelen verzamelt voor vrijdag wandelen wandelgroep wandeling wanneer wat weet wekelijkse wel welkom weten wilt zicht zijn zodat één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "web-https-www-alifa-nl-vacatures",
@@ -2279,11 +2260,11 @@
       "summary": "We zijn nu beter beschermd tegen het coronavirus dan een tijd geleden. Dit komt door vaccinatie of een doorgemaakte infectie.",
       "segments": [
         "We zijn nu beter beschermd tegen het coronavirus dan een tijd geleden. Dit komt door vaccinatie of een doorgemaakte infectie.",
-        "Een afspraak maken voor de coronaprik is niet meer mogelijk. Je kunt alleen nog terecht voor prik zonder afspraak.",
+        "De vaccinatieronde tegen corona van het najaar van 2026 is afgelopen. Een afspraak maken voor de coronaprik is niet meer mogelijk.",
         "Prik­locaties en openingstijden",
-        "Je kunt deze week nog op een aantal locaties terecht voor een prik zonder afspraak. Een afspraak maken is niet meer mogelijk."
+        "De vaccinatieronde tegen corona van het najaar van 2026 is afgelopen."
       ],
-      "terms": "aantal afspraak alleen beschermd beter coronaprik coronavirus dan deze dit door doorgemaakte een geleden het infectie komt kunt locaties maken meer mogelijk niet nog openingstijden prik tegen terecht tijd vaccinatie voor week zijn zonder",
+      "terms": "2026 afgelopen afspraak beschermd beter corona coronaprik coronavirus dan dit door doorgemaakte een geleden het infectie komt locaties maken meer mogelijk najaar niet openingstijden prik tegen tijd vaccinatie vaccinatieronde van voor zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2802,18 +2783,38 @@
       "source": "GGD Twente",
       "type": "informatie",
       "url": "https://www.ggdtwente.nl/",
-      "summary": "Vaccinaties voor zwangere vrouwen",
+      "summary": "22 september 2026 Onderzoek 'De Twentse norm: Alcoholgebruik van jong tot oud'",
       "segments": [
         "Vaccinaties voor zwangere vrouwen",
         "Reizigersadvies en -vaccinaties",
         "Voor al je vragen over seksualiteit",
         "Trainingsaanbod voor professionals",
         "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen",
-        "16 november 2026 Coronaprik halen zonder afspraak",
         "28 oktober 2026 Onderzoek effecten Kind naar Gezonder Gewicht",
-        "28 september 2026 Meerdere besmettingen met het westnijlvirus in Nederland"
+        "28 september 2026 Meerdere besmettingen met het westnijlvirus in Nederland",
+        "22 september 2026 Onderzoek 'De Twentse norm: Alcoholgebruik van jong tot oud'"
       ],
-      "terms": "2026 afspraak besmettingen coronaprik effecten gewicht gezonder halen het kind meerdere met naar nederland november oktober onderzoek over professionals reizigersadvies seksualiteit september tegen trainingsaanbod vaccinatie vaccinaties virus volwassenen voor vragen vrouwen westnijlvirus zonder zwangere",
+      "terms": "2026 alcoholgebruik besmettingen effecten gewicht gezonder het jong kind meerdere met naar nederland norm november oktober onderzoek oud over professionals reizigersadvies seksualiteit september tegen tot trainingsaanbod twentse vaccinatie vaccinaties van virus volwassenen voor vragen vrouwen westnijlvirus zwangere",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-www-ggdtwente-nl-maincontent",
+      "title": "Zo gezond mogelijk zijn en blijven",
+      "source": "GGD Twente",
+      "type": "informatie",
+      "url": "https://www.ggdtwente.nl/#maincontent",
+      "summary": "22 september 2026 Onderzoek 'De Twentse norm: Alcoholgebruik van jong tot oud'",
+      "segments": [
+        "Vaccinaties voor zwangere vrouwen",
+        "Reizigersadvies en -vaccinaties",
+        "Voor al je vragen over seksualiteit",
+        "Trainingsaanbod voor professionals",
+        "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen",
+        "28 oktober 2026 Onderzoek effecten Kind naar Gezonder Gewicht",
+        "28 september 2026 Meerdere besmettingen met het westnijlvirus in Nederland",
+        "22 september 2026 Onderzoek 'De Twentse norm: Alcoholgebruik van jong tot oud'"
+      ],
+      "terms": "2026 alcoholgebruik besmettingen effecten gewicht gezonder het jong kind meerdere met naar nederland norm november oktober onderzoek oud over professionals reizigersadvies seksualiteit september tegen tot trainingsaanbod twentse vaccinatie vaccinaties van virus volwassenen voor vragen vrouwen westnijlvirus zwangere",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6380,7 +6381,7 @@
         "Denk je dat er misschien meer aan de hand is dan een probleem met eten? Probeer dan vooral te kijken naar hoe het echt met je kind gaat. Wat houdt je kind…",
         "Je hoeft niet direct met een oplossing te komen. Goed luisteren en aandacht geven is vaak al een goede eerste stap. Kies een rustig moment om met elkaar te…"
       ],
-      "terms": "2026 aan aandacht aangewakkerd aanraking aanwezig adviseren afhankelijk afwijkt alcohol allemaal alles als alsof altijd andere anders autorit bespreek betekent betrouwbare bezig bij bijna bijvoorbeeld binnen bord campagne consultatiebureau cyberpesten daarom dan dat december delen denk deze die dingen direct doet door doorgegeven doorhebt draait dus echt een eerder eerste eet eetgedrag eetstoornis elkaar emmanuel ene enschede enzovoort ergens erover ervaren ervaringen estafette eten even eventuele familie fantasie feestdagen feestjes fijn fijne gaat gebeurt gelukkig gemakkelijk geoliede gesprek gestimuleerd geven gevoelens gewicht gewone gezellige gezelligheid gezonde goed goede haar hand handbereik heeft help helpen hengelo herkennen herkent het hierin hij hoe hoeft houdt huisarts hulp iets ineens informatie intocht jaar jeugdarts jij jongeren jou jouw juiste kan kerst keukentafel keuzes kies kijken kind kindcafé kinderen knutselen komen komt korte kun kunnen kunt lach land lastig lekker lichaam ligt lijkt luide luisteren maak maakt maaltijden maar magische maken makkelijker meedenken meer meestal mensje merk merken met meteen mijn misschien moment momenten motoriek naar naderen neus niet nogal normaal ode oksels onder ondersteuning ontdek ontmoeten ontspannen onzeker ook oplossing opmerkzaam ouder ouderavond ouders over overslaat paniek periode plek praten probeer probleem problemen professional registreert rondom rustig scheet schoen school signalen sinterklaas sinterklaasjournaal snel snotje soepel soms soort spannende spanning speciaal speelt stap stiekeme stokje stress surprises teken terecht terechtkomt tijd tips toch tot vaak vaker van veel vel veranderingen verbonden verloskundige vervolgstappen vind vinden voedingsrages voelt vol volledig voor vooral vragen vreemde vrienden vrij waar waarbij waarin wachten wandeling wat webinar website weer weet weten worden wordt wow zeker zetten zich zie zij zijn zit zitten zorg zorgen zorgverleners zwanger zweetplekken",
+      "terms": "2026 aan aandacht aangewakkerd adviseren afhankelijk afwijkt allemaal alles als alsof altijd andere anders autorit baby bespreek betekent betrouwbare bezig bij bijna bijvoorbeeld binnen bord borstvoeding campagne consultatiebureau cyberpesten daarom dan dat december delen denk deze die dingen direct dit doet door doorgegeven doorhebt draait dus echt een eerder eerste eet eetgedrag eetstoornis elkaar emmanuel ene enschede enzovoort ergens erover ervaren ervaring ervaringen estafette eten even eventuele fantasie feestdagen feestjes fijn fijne gaat gebeurt gelukkig gemakkelijk geoliede gesprek gestimuleerd geven gevoelens gewicht gewone gezellige gezelligheid goed goede haar hand handbereik heeft help helpen hengelo herkennen herkent het hij hoe hoeft houdt huisarts hulp iets ineens informatie intocht jeugdarts jij jongeren jou jouw juiste kan kans kerst keukentafel kies kijken kind kindcafé kinderen knutselen komen komt korte kunnen kunt lach lactatiekundige land lastig lekker leren lichaam ligt lijkt luide luisteren maak maakt maaltijden maar magische makkelijker meedenken meer meestal mensje merk merken met meteen mijn misschien moet moment motoriek naar naderen neus niet nogal normaal ode oksels onder ondersteuning ontdek ontmoeten ontspannen onzeker ook oplossing opmerkzaam ouder ouders over overslaat paniek periode plek positieve praten probeer probleem problemen proces professional registreert rustig samen scheet schoen school signalen sinterklaas sinterklaasjournaal snel snotje soepel soms soort spannende spanning speelt stap stiekeme stokje stress surprises teken terecht terechtkomt tijd tips toch tot vaak van veel vel veranderingen verbonden vergroot verloskundige vertelt vervolgstappen vind vinden voedingsrages voelt vol volledig voor vooral voorbereiding vragen vreemde vrij waar waarbij wachten wandeling wat website weer weet weten worden wordt wow zeker zetten zich zie zij zijn zit zitten zorg zorgen zorgverleners zwanger zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6401,26 +6402,6 @@
         "Kinderen kunnen spanning beter aan als ze weten wat ze ongeveer kunnen verwachten. Natuurlijk hoef je niet alles te verklappen, maar vertel alvast wat er…"
       ],
       "terms": "2026 aan aangewakkerd aankan aankomt aanraking aanwezig achter afhankelijk aftelkalender afwijkt alcohol alle alleen allemaal alles als alvast andere anders angst angstig bed bedplassen bedtijden beoordeelt bespreek best betekent beter betrouwbare bewust bewuste bezig bezoeker bij bijna bijvoorbeeld binnen blijft blijven cadeautjes consultatiebureau cyberpesten daarom dacht dagen dagindeling dan dat december delen deze die dingen dit doen doet donker door doorgegeven doorhebt dragelijk druk drukte durven dus een eerder eet eetgedrag eetstoornis emmanuel ene eng enorm enschede enzovoort erg erin erover ervaringen estafette etc eten even extra familie fantasie feest feestdagen feestjes fijn fijne gaat gebeuren gebeurt gebruik gedrag geef geeft gelaten gelukkig gemakkelijk genieten geoliede gepland gerust gestimuleerd geven gevoel gevoelens gevoelig gewicht gewone gezellige gezelligheid gezonde goed goede haar handbereik harde hebben heeft heel help helpen helpt hem hengelo het hierin hij hoe hoef hoeft hoeveel hoewel houd houden houdt huilbuien hulp idee iemand iets indrukken ineens intocht jaar jezelf jij jonge jongeren jou jouw juist jullie kalmte kan kerst keuzes kies kijk kijken kind kindcafé kinderen klachten knutselen komen komt korte kun kunnen kunt laat lach land lastig leg lekker leuk lichaam liever lopen luide maak maakt maaltijden maar mag magische maken mee meer meestal mensje merk merken met meteen mijn misschien moet momenten motoriek muziek naar nachtelijke nachtlampje naderen natuurlijk neus niet nodig nogal normaal noteer ode oksels onbekende onder ongeveer ontdek ontdekken ontmoeten ontspannen onzeker onzekerheid ook opeens opmerkzaam ouder ouderavond ouders over overal overprikkelen overslaat paar pakjesavond paniek past pepernoten periode pieten plan plassen plek praten probeer problemen professional registreert relaxter rondom ruimte rust rustig rustmomenten samen scheet schoen school schooltijd sint sinterklaas sinterklaascadeaus sinterklaasjournaal sinterklaasperiode sintstress slapen snel snotje soepel sommige soms soort spanje spannende spanning speciaal stel stiekeme stokje stress strooien stuk surprises teken teleurstelling tellen terecht terechtkomt terug thuiskomst tijd tips toch toe tot uit uitgerust uitrusten vaak vaker vallen van vanzelf vast vaste veel veilig veiligheid vel veranderingen verdwijnen verklappen verleidelijk verloskundige verminderen vertel verwachten verwerken verwondering vinden voelen vol voldoende volledig voor voorkom voorspelbare vragen vreemde vrienden vrij waar waarbij waarin wanneer wat webinar weer weet wel weleens weten woonplaats worden wordt wow zeg zeggen zeker zelf zet zetten zich ziet zij zijn zit zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda",
-      "summary": "Voor alle ouders, aanstaande ouder en andere opvoeders in Twente heeft Loes gratis bijeenkomsten, webinars en cursussen over opvoeden en opgroeien.",
-      "segments": [
-        "Voor alle ouders, aanstaande ouder en andere opvoeders in Twente heeft Loes gratis bijeenkomsten, webinars en cursussen over opvoeden en opgroeien.",
-        "Online cursus: Positief opvoeden-Triple P",
-        "Opvoeden is leuk maar soms ook lastig. Wat doe je als een kind slecht luistert? Of vaak driftbuien heeft? Wil jij ook graag een goede band met je kind en beter…",
-        "Online cursus: Kijk wat je baby zegt",
-        "Het eerste contact met je baby is ontzettend bijzonder. Door deze online cursus leer je wat je kunt zien en doen in het contact met je baby, nog voor je baby…",
-        "Online cursus: Samenwerken als ouders",
-        "Met de geboorte van jullie kindje verandert je leven én je relatie. De leuke online cursus Ouders Inc. ondersteunt je ook tijdens de 'tropenjaren'. Voor alle…",
-        "On demand: Help je kind de scheiding door"
-      ],
-      "terms": "2026 2027 aan aangewakkerd aanraking aanstaande aanwezig afhankelijk afwijkt alcohol alle allemaal alles als ander andere anders baby ballen band beetje belangrijk bent bereiden betekent beter bevallen bevalling bewaart bezig bieden bijeenkomst bijeenkomsten bijna bijzonder blijf boos borstvoeding chagrijnig consultatiebureau contact cursus cursussen cyberpesten daar dagelijks dagen dan dat december delen demand deze die dingen dit doe doen doet door doorgegeven doorhebt driftbuien druk dus dwars een eens eerder eerste eet eetgedrag eetstoornis emmanuel ene enschede enzovoort erover ervaring ervaringen ervoor essentieel estafette eten evenementen familie fantasie feestdagen feestjes fijne flinke fouten gaan gebeurt geboorte geboren gedrag gelukkig genieten geoliede gestimuleerd geven gewicht gewone gewoon gezellige gezelligheid gezin gezinsondersteuning gezonde goed goede graag gratis groeien haar hebt heeft heen help helpen helpt hem hengelo het hierin hij hoe home hoogte hoor iets inc ineens intocht jaar januari jij jongeren jou juist jullie kan kans kerst keuzes kijk kind kindcafé kinderen kindje kleerscheuren knutselen kom komen komt korte kraamverzorgende kraamzorg krijg kun kunnen kunt lach lactatiekundige land lastig lastige leer lekker leren leuk leuke leven lichaam lijken lijn loes lucht luide luistert maak maaltijden maar magische maken media mee meer meewerken meld mensje merk merken merkt met meteen mijn minder misschien moe moet mogelijk momenten motoriek naar nachten naderen neus niet nieuw nieuwsbrief nog nogal normaal ode oksels omgaan onder ondersteunt online ontdek ontmoeten ontspannen ontzettend onzeker ook opgroeien opleveren opmerkzaam opvoeden opvoeders opvoeding opvoedsituaties ouder ouderavond ouders over overal overslaat paniek pasgeboren periode peuter peuterpuberteit peuters pittig plek plezier positief positieve prachtig praktische praten proces professional puber pubers puberteit registreert relatie rijssen roerige rondom rug rust samen samenwerken scheet scheiding scheidingsproces schoen sinterklaas sinterklaasjournaal slecht snel snotje social soepel soms soort spannende spanning speciaal start starten sterk sterker steuntje stiekeme stokje stress surprises team tegenslagen teken terechtkomt terugtrekt tijd tijdens tips toch toont tot triple tropenjaren tubbergen twente vaak vaker van vandaag veel vel veranderingen verandert vergroot vergroten verloskundige verschillen vertelt verwachten voelen vol volg volledig voor vooral voorbereid voorbereiding vragen vreemde vrienden vrij waar waarbij waarin waarom wanneer wat webinar webinars weer weet weken wel welke weten wierden wil willen wilt worden wordt wow zeg zegt zeker zelf zetten zich zien zijn zit zitten zoal zonder zorg zorgen zorgverleners zwanger zweetplekken één",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6464,206 +6445,6 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
-      "id": "web-https-loes-nl-agenda-evenement-3268-webinar-ouderavond-alcohol-en-de-feestdagen",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/3268-webinar-ouderavond-alcohol-en-de-feestdagen",
-      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
-      "segments": [
-        "Webinar: Ouderavond alcohol en de feestdagen",
-        "14 december 2026 19:30 tot 21:00",
-        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
-        "Daarom nodigen we ouders van jongeren van 12 tot 18 jaar uit voor een online ouderavond ‘Alcohol en de feestdagen’ op maandagavond 14 december . Tijdens deze…",
-        "Waarom de feestdagen een risico kunnen zijn",
-        "Duidelijke afspraken en gezonde keuzes",
-        "Ouders van jongeren van 12 tot 18 jaar. Dit webinar wordt georganisieerd door Tactus Verslavingszorg",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners"
-      ],
-      "terms": "2026 aan aanraking aanwezig afhankelijk afspraken afwijkt alcohol alcoholgebruik allemaal als andere anders bespreken betekent bezig bijna blijf concrete consultatiebureau cyberpesten daarom dan dat december deze dingen discussie dit doen doet door doorgegeven doorhebt duidelijke een eerder eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten familie feestdagen feestjes gebeurt gelukkig geoliede georganisieerd gesprek geven gewicht gewone gezelligheid gezonde goed haar heeft help helpen het hierin hij hoe hoogte iets ineens informatie intocht jaar jij jongeren jou keuzes kind kinderen komen komt korte krijg kun kunnen kunt lach land lekker lichaam loes luide maak maaltijden maandagavond maar magische maken media meer meld mensje merk merken met meteen mijn misschien momenten naar neus niet nieuwsbrief nodigen nogal normaal ode oksels onder online ontdek ontspannen ook opmerkzaam ouder ouderavond ouders over overslaat paniek periode praat praktische praten professional registreert risico roken rondom scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tactus terechtkomt thuis tijd tijdens tips toch tot uit vaak vaker van veel vel veranderingen verloskundige verslavingszorg vol volg volledig voor vreemde vrienden vrij waarbij waarin waarom wat webinar weer welke worden wordt wow zeker zetten zijn zit zonder zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-maincontent",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda#maincontent",
-      "summary": "Voor alle ouders, aanstaande ouder en andere opvoeders in Twente heeft Loes gratis bijeenkomsten, webinars en cursussen over opvoeden en opgroeien.",
-      "segments": [
-        "Voor alle ouders, aanstaande ouder en andere opvoeders in Twente heeft Loes gratis bijeenkomsten, webinars en cursussen over opvoeden en opgroeien.",
-        "Online cursus: Positief opvoeden-Triple P",
-        "Opvoeden is leuk maar soms ook lastig. Wat doe je als een kind slecht luistert? Of vaak driftbuien heeft? Wil jij ook graag een goede band met je kind en beter…",
-        "Online cursus: Kijk wat je baby zegt",
-        "Het eerste contact met je baby is ontzettend bijzonder. Door deze online cursus leer je wat je kunt zien en doen in het contact met je baby, nog voor je baby…",
-        "Online cursus: Samenwerken als ouders",
-        "Met de geboorte van jullie kindje verandert je leven én je relatie. De leuke online cursus Ouders Inc. ondersteunt je ook tijdens de 'tropenjaren'. Voor alle…",
-        "On demand: Help je kind de scheiding door"
-      ],
-      "terms": "2026 2027 aan aangewakkerd aanraking aanstaande aanwezig afhankelijk afwijkt alcohol alle allemaal alles als ander andere anders baby ballen band beetje belangrijk bent bereiden betekent beter bevallen bevalling bewaart bezig bieden bijeenkomst bijeenkomsten bijna bijzonder blijf boos borstvoeding chagrijnig consultatiebureau contact cursus cursussen cyberpesten daar dagelijks dagen dan dat december delen demand deze die dingen dit doe doen doet door doorgegeven doorhebt driftbuien druk dus dwars een eens eerder eerste eet eetgedrag eetstoornis emmanuel ene enschede enzovoort erover ervaring ervaringen ervoor essentieel estafette eten evenementen familie fantasie feestdagen feestjes fijne flinke fouten gaan gebeurt geboorte geboren gedrag gelukkig genieten geoliede gestimuleerd geven gewicht gewone gewoon gezellige gezelligheid gezin gezinsondersteuning gezonde goed goede graag gratis groeien haar hebt heeft heen help helpen helpt hem hengelo het hierin hij hoe home hoogte hoor iets inc ineens intocht jaar januari jij jongeren jou juist jullie kan kans kerst keuzes kijk kind kindcafé kinderen kindje kleerscheuren knutselen kom komen komt korte kraamverzorgende kraamzorg krijg kun kunnen kunt lach lactatiekundige land lastig lastige leer lekker leren leuk leuke leven lichaam lijken lijn loes lucht luide luistert maak maaltijden maar magische maken media mee meer meewerken meld mensje merk merken merkt met meteen mijn minder misschien moe moet mogelijk momenten motoriek naar nachten naderen neus niet nieuw nieuwsbrief nog nogal normaal ode oksels omgaan onder ondersteunt online ontdek ontmoeten ontspannen ontzettend onzeker ook opgroeien opleveren opmerkzaam opvoeden opvoeders opvoeding opvoedsituaties ouder ouderavond ouders over overal overslaat paniek pasgeboren periode peuter peuterpuberteit peuters pittig plek plezier positief positieve prachtig praktische praten proces professional puber pubers puberteit registreert relatie rijssen roerige rondom rug rust samen samenwerken scheet scheiding scheidingsproces schoen sinterklaas sinterklaasjournaal slecht snel snotje social soepel soms soort spannende spanning speciaal start starten sterk sterker steuntje stiekeme stokje stress surprises team tegenslagen teken terechtkomt terugtrekt tijd tijdens tips toch toont tot triple tropenjaren tubbergen twente vaak vaker van vandaag veel vel veranderingen verandert vergroot vergroten verloskundige verschillen vertelt verwachten voelen vol volg volledig voor vooral voorbereid voorbereiding vragen vreemde vrienden vrij waar waarbij waarin waarom wanneer wat webinar webinars weer weet weken wel welke weten wierden wil willen wilt worden wordt wow zeg zegt zeker zelf zetten zich zien zijn zit zitten zoal zonder zorg zorgen zorgverleners zwanger zweetplekken één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2209-online-cursus-positief-opvoeden-triple-p",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2209-online-cursus-positief-opvoeden-triple-p",
-      "summary": "Opvoeden is leuk maar soms ook lastig. Wat doe je als een kind slecht luistert? Of vaak driftbuien heeft? Wil jij ook graag een goede band met je kind en beter om kunnen gaan met lastige opvoedsituaties? Dan is onze…",
-      "segments": [
-        "Online cursus: Positief opvoeden-Triple P",
-        "Opvoeden is leuk maar soms ook lastig. Wat doe je als een kind slecht luistert? Of vaak driftbuien heeft? Wil jij ook graag een goede band met je kind en beter…",
-        "In deze cursus kies je zelf één of meer onderwerpen waarmee je aan de slag wilt, zoals slaapproblemen, aandacht vragen, driftbuien of slecht luisteren. Elk…",
-        "Na registratie kan je de cursus in eigen tempo doorlopen op een moment waarop het je uitkomt.",
-        "Deze cursus is voor ouders van kinderen tussen 2 en 12 jaar.",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners",
-        "Zwanger zijn en ouders worden… Wow. Je lichaam doet ineens allemaal vreemde dingen, en er komt een mensje dat volledig van jou afhankelijk is. Paniek? Zeker.…",
-        "Van stiekeme scheet tot cyberpesten"
-      ],
-      "terms": "aan aandacht afhankelijk afwijkt allemaal als andere anders band betekent beter bezig bijna blijf consultatiebureau cursus cyberpesten dan dat deze dingen doe doet doorgegeven doorhebt doorlopen driftbuien een eerder eet eetgedrag eetstoornis eigen elk emmanuel ene enzovoort erover estafette eten feestjes gaan gebeurt gelukkig geoliede gewicht gewone gezelligheid gezinsleven goed goede graag gratis haar heeft help helpen het hij hoe hoogte iets ineens intocht jaar jij jou kan kies kind kinderen komt korte kunnen kunt lach land lastig lastige lekker leuk lichaam loes luide luisteren luistert maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn minuten misschien moment naar neus niet nieuwsbrief nogal normaal ode oksels onder onderwerp onderwerpen ongeveer online ontdek ontspannen onze ook opmerkzaam opvoeden opvoedsituaties ouders over overslaat paniek periode positief praten professional registratie registreert resultaat scheet schoen sinterklaas sinterklaasjournaal slaapproblemen slag slecht snel snotje social soepel soms soort spannende spanning stiekeme stokje surprises tempo terechtkomt tijd toch tot triple tussen uitkomt vaak van veel vel veranderingen verloskundige vol volg volledig voor vragen vreemde vrij waarbij waarmee waarop wat weer wil wilt worden wordt wow zeker zelf zetten zijn zit zoals zorg zorgen zorgverleners zult zwanger zweetplekken één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2336-online-cursus-kijk-wat-je-baby-zegt",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2336-online-cursus-kijk-wat-je-baby-zegt",
-      "summary": "Het eerste contact met je baby is ontzettend bijzonder. Door deze online cursus leer je wat je kunt zien en doen in het contact met je baby, nog voor je baby geboren wordt. Hierdoor zal jij je baby beter begrijpen en…",
-      "segments": [
-        "Online cursus: Kijk wat je baby zegt",
-        "Na registratie kan je de cursus in eigen tempo doorlopen.",
-        "Het eerste contact met je baby is ontzettend bijzonder. Door deze online cursus leer je wat je kunt zien en doen in het contact met je baby, nog voor je baby…",
-        "Deze cursus kan je als (aanstaande) ouder volgen tijdens je zwangerschap en tot je kindje ongeveer 4 maanden is.",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners",
-        "Zwanger zijn en ouders worden… Wow. Je lichaam doet ineens allemaal vreemde dingen, en er komt een mensje dat volledig van jou afhankelijk is. Paniek? Zeker.…",
-        "Van stiekeme scheet tot cyberpesten",
-        "Emmanuel van 13 is nogal opmerkzaam. Hij registreert het als iets afwijkt van het gewone: zweetplekken onder oksels, een te luide lach, een snotje in de neus,…"
-      ],
-      "terms": "aan aanstaande afhankelijk afwijkt allemaal als andere anders baby band begrepen begrijpen betekent beter bezig bijna bijzonder blijf bouwen consultatiebureau contact cursus cyberpesten dan dat deze dingen direct dit doen doet door doorgegeven doorhebt doorlopen een eerder eerste eet eetgedrag eetstoornis eigen emmanuel ene enzovoort erover estafette eten feestjes gebeurt geboren geborgen gelukkig geoliede gewicht gewone gezelligheid goed haar heeft help helpen het hierdoor hij hoe hoogte huilen iets ineens intocht jij jou kan kijk kind kinderen kindje komt korte kunt lach land leer lekker lichaam loes luide maak maaltijden maanden maar magische media meld mensje merk merken met meteen mijn minder misschien naar neus niet nieuwsbrief nog nogal normaal ode oksels onder ongeveer online ontdek ontspannen ontzettend ook opmerkzaam ouder ouders over overslaat paniek periode praten professional registratie registreert rustiger samen scheet schoen sinterklaas sinterklaasjournaal slapen snel snotje social soepel soort spannende spanning sterke stiekeme stokje surprises tempo terechtkomt tijd tijdens toch tot van vast veel vel veranderingen verloskundige voelt vol volg volgen volledig voor vreemde vrij waarbij wat weer wil worden wordt wow zal zegt zeker zetten zich zien zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2431-on-demand-help-je-kind-de-scheiding-door",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2431-on-demand-help-je-kind-de-scheiding-door",
-      "summary": "Een scheiding is enorm ingrijpend. Voor jezelf, maar zeker ook voor kinderen. Als ouder heb je de verantwoordelijkheid om de kinderen hier zo goed mogelijk bij te begeleiden. Maar dat is een hele klus als je leven op…",
-      "segments": [
-        "On demand: Help je kind de scheiding door",
-        "Een scheiding is enorm ingrijpend. Voor jezelf, maar zeker ook voor kinderen. Als ouder heb je de verantwoordelijkheid om de kinderen hier zo goed mogelijk bij…",
-        "Welke dingen zijn essentieel om te doen in een scheidingsproces met kinderen? Hoe zorg je dat jullie kinderen zonder al te veel kleerscheuren door de scheiding…",
-        "Tischa geeft tips hoe je jouw kinderen goed kunt begeleiden tijdens het proces van een scheiding.",
-        "Hoe vertellen jullie het aan de kinderen?",
-        "Hoe ga je om met hun emoties en die van jezelf?",
-        "Welke dingen zijn belangrijk om te doen?",
-        "Voor ouders van kinderen van 2-15 jaar"
-      ],
-      "terms": "aan afhankelijk afwijkt allemaal als andere anders begeleiden belangrijk betekent bezig bij bijna blijf consultatiebureau cyberpesten dan dat demand deze die dingen doen doet door doorgegeven doorhebt een eerder eet eetgedrag eetstoornis emmanuel emoties ene enorm enzovoort erover essentieel estafette eten feestjes gebeurt geeft gelukkig geoliede gewicht gewone gezelligheid goed haar heb heeft heen hele help helpen het hier hij hoe hoogte hun iets ineens ingrijpend intocht jaar jezelf jij jou jouw jullie kind kinderen kinderpsycholoog kleerscheuren klus komen komt kop korte kunt lach land lekker leven lichaam loes luide maak maaltijden maar magische media meld mensje merk merken met meteen mijn misschien mogelijk naar neus neve niet nieuwsbrief nogal normaal ode oksels onder ontdek ontspannen ook opmerkzaam opvoedkundige ouder ouders over overslaat paniek periode praten proces professional registreert scheet scheiding scheidingsproces schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning staat stiekeme stokje surprises terechtkomt tijd tijdens tips tischa toch tot van veel vel veranderingen verantwoordelijkheid verloskundige vertellen vol volg volledig voor vreemde vrij waarbij weer welke worden wordt wow zeker zetten zijn zit zonder zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2570-on-demand-kom-maar-op-met-die-peuterpuberteit",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2570-on-demand-kom-maar-op-met-die-peuterpuberteit",
-      "summary": "In dit webinar hoor je over wat er zoal verandert als je kind een peuter wordt, waarom peuters soms wel pubers lijken. Hoe kun je om gaan met dwars gedrag en driftbuien en hoe zorg je ervoor dat ze gewoon een beetje…",
-      "segments": [
-        "On demand: Kom maar op met die peuterpuberteit!",
-        "In dit webinar hoor je over wat er zoal verandert als je kind een peuter wordt, waarom peuters soms wel pubers lijken. Hoe kun je om gaan met dwars gedrag en…",
-        "de ontwikkelingstaken van dreumesen en peuters",
-        "eten, slapen en zindelijkheid",
-        "Een leuk, afwisselend en inhoudelijk webinar vol met humor en praktische tips!",
-        "Voor ouders en verzorgers van kinderen van 1-4 jaar",
-        "Tischa Neve, Kinderpsycholoog en opvoedkundige",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners"
-      ],
-      "terms": "aan afhankelijk afwijkt afwisselend allemaal als andere anders beetje betekent bewaart bezig bijna blijf consultatiebureau cyberpesten dan dat demand deze die dingen dit doet doorgegeven doorhebt dreumesen driftbuien dwars een eerder eet eetgedrag eetstoornis emmanuel ene enzovoort erover ervoor estafette eten feestjes gaan gebeurt gedrag gelukkig geoliede gewicht gewone gewoon gezelligheid goed haar heeft help helpen het hij hoe hoogte hoor humor iets ineens inhoudelijk intocht jaar jij jou kind kinderen kinderpsycholoog kom komt korte kun kunt lach land lekker leuk lichaam lijken loes luide maak maaltijden maar magische media meewerken meld mensje merk merken met meteen mijn misschien naar neus neve niet nieuwsbrief nogal normaal ode oksels onder ontdek ontspannen ontwikkelingstaken ook opmerkzaam opvoedkundige ouders over overslaat paniek periode peuter peuterpuberteit peuters praktische praten professional pubers registreert rust scheet schoen sinterklaas sinterklaasjournaal slapen snel snotje social soepel soms soort spannende spanning stiekeme stokje surprises terechtkomt tijd tips tischa toch tot van veel vel veranderingen verandert verloskundige verzorgers vol volg volledig voor vreemde vrij waarbij waarom wat webinar weer wel worden wordt wow zeker zelf zetten zijn zindelijkheid zit zoal zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2610-on-demand-positief-opvoeden-met-minder-stress",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2610-on-demand-positief-opvoeden-met-minder-stress",
-      "summary": "Vader of moeder zijn, alleen of samen, zorgen voor geld, werk en thuis en ook nog voor familie vrienden of jezelf. Een beetje stress hoort erbij en is soms ook gezond. Maar zodra je teveel stress hebt, ga je dit merken…",
-      "segments": [
-        "On demand: Positief opvoeden met minder stress",
-        "Vader of moeder zijn, alleen of samen, zorgen voor geld, werk en thuis en ook nog voor familie vrienden of jezelf. Een beetje stress hoort erbij en is soms ook…",
-        "Tijdens dit webinar kijken we naar:",
-        "Gezonde en ongezonde stress - hoe herken je het verschil?",
-        "Wat doet stress met jou en het opvoeden?",
-        "Wat kun je er zoal aan doen (je krijgt praktische tips die helpen bij positief opvoeden met minder stress)",
-        "Voor alle ouders/verzorgens met kinderen in de leeftijd van 0 -18 jaar.",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners"
-      ],
-      "terms": "aan aardiger afhankelijk afwijkt alle alleen allemaal alles als andere anders beetje betekent bezig bij bijna blijf consultatiebureau cyberpesten dan dat demand deze die dingen dit doen doet door doorgegeven doorhebt een eerder eet eetgedrag eetstoornis emmanuel ene enzovoort erbij erover estafette eten familie feestjes gebeurt geld gelukkig genieten genoeg geoliede gewicht gewone gezelligheid gezond gezonde goed haar hebt heeft help helpen herken het hij hoe hoeven hoogte hoort iets ineens intocht jaar jezelf jij jou kijken kind kinderen komt korte krijgt kun kunt lach land leeftijd lekker lichaam loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn minder misschien moeder naar neus niet nieuwsbrief nog nogal normaal ode oksels onder ongezonde ontdek ontspannen ook opmerkzaam opvoeden ouders over overslaat paniek periode positief praktische praten professional reageert registreert samen scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soms soort spannende spanning stiekeme stokje stress surprises tegelijk terechtkomt teveel thuis tijd tijdens tips toch tot vader vaker van veel vel veranderingen verloskundige verschil verwacht verzorgens voelt vol volg volledig voor vreemde vrienden vrij waarbij wat webinar weer werk worden wordt wow wél zeker zetten zijn zit zoal zodra zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2752-on-demand-samen-sterk-in-de-opvoeding-ouders-op-een-lijn",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2752-on-demand-samen-sterk-in-de-opvoeding-ouders-op-een-lijn",
-      "summary": "Opvoeden doe je samen, maar dat betekent niet dat je het overal over eens bent. De ene ouder is wat strenger en de andere juist wat makkelijker. Hoe ga je om met verschillen? En wanneer is het belangrijk om wel op één…",
-      "segments": [
-        "On demand: Samen sterk in de opvoeding; ouders op één lijn",
-        "Opvoeden doe je samen, maar dat betekent niet dat je het overal over eens bent. De ene ouder is wat strenger en de andere juist wat makkelijker. Hoe ga je om…",
-        "In dit webinar geeft psycholoog en opvoedkundige Tischa Neve uitleg en volop tips om als ouders de opvoeding samen af te stemmen en op te pakken.",
-        "Onderwerpen die aan bod komen:",
-        "Verschillende opvoedstijlen en hoe ga je om als deze bij jullie verschillen",
-        "Op één lijn; het belang, de voordelen en waarom het echt niet altijd hoeft",
-        "Effectieve communicatie tussen ouders",
-        "Samen afspraken en regels maken"
-      ],
-      "terms": "aan aanloopt aanstaande afhankelijk afspraken afwijkt alle allemaal als altijd andere anders belang belangrijk bent betekent bezig biedt bij bijna blijf bod communicatie consultatiebureau cyberpesten dan dat demand deze die dingen dit doe doet doorgegeven doorhebt echt een eens eerder eet eetgedrag eetstoornis effectieve emmanuel ene enzovoort erover estafette eten feestjes gebeurt geeft gelukkig geoliede gewicht gewone gezelligheid goed haar heeft help helpen herkenning het hij hoe hoeft hoogte iets ineens intocht investeren jij jou juist jullie kind kinderen kinderpsycholoog komen komt korte kunt lach land leeftijden lekker lichaam lijn loes luide maak maaltijden maar magische maken makkelijker media meld mensje merk merken met meteen mijn misschien naar neus neve niet nieuwsbrief nogal normaal ode oksels onder onderwerpen ontdek ontspannen ook opmerkzaam opvoeden opvoeding opvoedkundige opvoedstijlen ouder ouders over overal overslaat pakken paniek periode praktische praten professional psycholoog regelmatig regels registreert samen samenwerking scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stemmen sterk sterke stiekeme stokje strenger surprises tegen terechtkomt tijd tips tischa toch tot tussen uitleg van veel vel veranderingen verloskundige verschillen verschillende vol volg volledig volop voor voordelen vreemde vrij waarbij waarom wanneer wat webinar weer wel wilt worden wordt wow zeker zetten zijn zit zitten zorg zorgen zorgverleners zwanger zweetplekken één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-3265-on-demand-help-je-kind-groeien",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/3265-on-demand-help-je-kind-groeien",
-      "summary": "Kinderen hebben (net als wij) allerlei overtuigingen over hun kwaliteiten, talenten en intelligentie. Van nature hebben kinderen een sterke wil om te leren en te groeien. Maar helaas zie je bij veel kinderen dat dit…",
-      "segments": [
-        "On demand: Help je kind groeien",
-        "Webinar direct bekijken/ cursus starten",
-        "Kinderen hebben (net als wij) allerlei overtuigingen over hun kwaliteiten, talenten en intelligentie. Van nature hebben kinderen een sterke wil om te leren en…",
-        "In dit webinar leert Tischa je van alles over de ‘Groeimindset’ en de ‘Vaste mindset’, over hoe je kinderen van jongs af aan kunt helpen om een groeimindset te…",
-        "Groeimindset: wat is het en waarom is het zo belangrijk?",
-        "Hoe moedig je je kind aan zonder druk te leggen?",
-        "Hoe help je je kind om fouten te zien als een kans om te leren?",
-        "Wat kun je doen als je kind onzeker is of snel opgeeft?"
-      ],
-      "terms": "aan afhankelijk afwijkt alle allemaal allerlei alles als andere anders bekijken belangrijk betekent bezig bij bijna blijf bouwen consultatiebureau creëren cursus cyberpesten dan dat demand deze dingen direct dit doen doet doorgegeven doorhebt druk een eerder eet eetgedrag eetstoornis emmanuel ene enorm enzovoort erover estafette eten even feestjes fouten fronten gaan gebeurt gelukkig geoliede gepassioneerd gewicht gewone gezelligheid goed groeien groeimindset haar hebben heeft helaas help helpen het hij hoe hoogte hun iets ineens intelligentie intocht jaar jammer jij jongs jou kan kans kind kinderen kinderpsycholoog komt korte kun kunnen kunt kwaliteiten lach land lastig leert leggen lekker leren lichaam lijken loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn minder mindset misschien moedig motivatie naar nature net neus neve niet nieuwsbrief nogal normaal ode oksels onbevangen onder ontdek ontspannen ontwiekkelen onzeker ook opgeeft opmerkzaam opvoedkundige ouders over overslaat overtuigingen paniek periode plezier praktische praten professional registreert scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning starten sterke stiekeme stimuleren stokje surprises talenten terechtkomt tijd tips tischa toch tot uitdagingen van vaste veel vel veranderingen verdwijnt vergroten verliezen verloskundige vertrouwen vol volg volledig voor vreemde vrij waarbij waarom wanneer wat webinar weer wij wil worden wordt wow zeker zelfvertrouwen zetten zichzelf zie zien zijn zit zonder zorg zorgen zorgverleners zwanger zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-3271-on-demand-zo-help-je-je-puber-als-die-niet-lekker-in-zijn-vel-zit",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/3271-on-demand-zo-help-je-je-puber-als-die-niet-lekker-in-zijn-vel-zit",
-      "summary": "De puberteit is sowieso een roerige tijd, voor jongeren én voor ouders. Er verandert veel en jongeren ervaren vaak flinke druk, bijvoorbeeld van school, sociale media en alles wat er in de wereld gebeurt. De één kan…",
-      "segments": [
-        "On demand: Zo help je je puber als die niet lekker in zijn vel zit",
-        "De puberteit is sowieso een roerige tijd, voor jongeren én voor ouders. Er verandert veel en jongeren ervaren vaak flinke druk, bijvoorbeeld van school,…",
-        "In dit webinar neemt Tischa je mee in de wereld van pubers die het even pittig hebben:",
-        "Hoe herken je dat je puber niet lekker in zijn vel zit",
-        "Wat wel en niet helpt in je benadering en communicatie.",
-        "Hoe schep je goede basisvoorwaarden, zodat het niet erger wordt en liefst verbetert",
-        "Waarom is contact en verbinding zo belangrijk",
-        "Hoe kun je omgaan met boosheid en heftige emoties, wanneer moet je je zorgen maken en wat je dan kunt doen."
-      ],
-      "terms": "aan aandacht afhankelijk afloop afwijkt allemaal alles als altijd ander andere anders basisvoorwaarden belangrijk benadering betekent beter bezig bijna bijvoorbeeld blijf blijft boos boosheid chagrijnig communicatie consultatiebureau contact cyberpesten daar daarbij dan dat demand deze die dingen dit doen doet doorgegeven doorhebt druk een eerder eet eetgedrag eetstoornis emmanuel emoties ene enzovoort erger erover ervaren estafette eten even feestjes flinke gebeurt gelukkig geoliede gewicht gewone gezelligheid goed goede graag haar handvatten heb hebben heeft heel heftige help helpen helpt hem herken het hij hoe hoogte houd iets ineens intocht jaar jezelf jij jongeren jou juist kan kind kinderen komt korte kun kunt lach land lekker lichaam liefst loes luide maak maaltijden maar magische maken media mee meld mensje merk merken met meteen mijn misschien moet naar neemt neus niet nieuwsbrief nogal normaal ode oksels omgaan onder ontdek ontspannen ook opmerkzaam ouder ouders over overslaat paniek periode pittig praktische praten professional puber pubers puberteit registreert roerige scheet schep schoen school sinterklaas sinterklaasjournaal snel snotje social sociale soepel somber soort sowieso spannende spanning steunen stiekeme stokje surprises terechtkomt terugtrekt tijd tischa toch tot vaak valt van veel vel veranderingen verandert verbetert verbinding verloskundige vol volg volledig voor vooral vreemde vrij waarbij waarom wanneer want wat webinar weer wel wereld wil worden wordt wow zeg zeker zetten zich zijn zit zodat zorg zorgen zorgverleners zwanger zweetplekken één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
       "id": "web-https-loes-nl-agenda-evenement-2556-webinar-over-borstvoeding",
       "title": "Agenda",
       "source": "LOES",
@@ -6684,123 +6465,63 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
-      "id": "web-https-loes-nl-agenda-evenement-3148-goed-voorbereid-bevallen",
+      "id": "web-https-loes-nl-agenda-evenement-3268-webinar-ouderavond-alcohol-en-de-feestdagen",
       "title": "Agenda",
       "source": "LOES",
       "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/3148-goed-voorbereid-bevallen",
-      "summary": "Deze gratis bijeenkomst helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt bevallen tot de bevalling zelf.",
+      "url": "https://loes.nl/agenda/evenement/3268-webinar-ouderavond-alcohol-en-de-feestdagen",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
       "segments": [
-        "15 december 2026 19:00 tot 21:00",
-        "Bibliotheek Rijssen Kerkstraat 4, 76461 LC Rijssen",
-        "Deze gratis bijeenkomst helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt…",
-        "Wanneer kan je thuis bevallen en wanneer beval je in het ziekenhuis? Wat zet je nog meer in je geboorteplan?",
-        "Hoe herken je het begin van de bevalling en wanneer bel je de verloskundige?",
-        "Hoe zit het met de pijn tijdens de bevalling? Wat kan je er tegen doen en hoe blijf je rustig?",
-        "Wat als de bevalling niet helemaal vanzelf gaat?",
-        "En er is ook genoeg tijd om je vragen te beantwoorden."
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Daarom nodigen we ouders van jongeren van 12 tot 18 jaar uit voor een online ouderavond ‘Alcohol en de feestdagen’ op maandagavond 14 december . Tijdens deze…",
+        "Waarom de feestdagen een risico kunnen zijn",
+        "Duidelijke afspraken en gezonde keuzes",
+        "Ouders van jongeren van 12 tot 18 jaar. Dit webinar wordt georganisieerd door Tactus Verslavingszorg",
+        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners"
       ],
-      "terms": "2026 76461 aan aanstaande afhankelijk afwijkt allemaal als andere anders beantwoorden begin bel bereiden betekent beval bevallen bevalling bezig bibliotheek bijeenkomst bijna blijf consultatiebureau cyberpesten dan dat december deze dingen doen doet doorgegeven doorhebt een eerder eerstelijns eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gaat gebeurt geboorteplan gelukkig genoeg geoliede geschikt gewicht gewone gezelligheid goed gratis haar heeft helemaal help helpen helpt herken het hij hoe hoogte iets ineens intocht jij jou kan kerkstraat kind kinderen komt korte kunt lach land lekker lichaam loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn misschien naar neus niet nieuwsbrief nog nogal normaal ode oksels onder ongeveer ontdek ontspannen ook opmerkzaam ouders over overslaat paniek periode pijn praten professional registreert rijssen rustig scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tegen terechtkomt thuis tijd tijdens toch tot van vanzelf veel vel veranderingen verloskundige vertelt verwachten vol volg volledig voor vooral vragen vreemde vrij waarbij wanneer wat weer weken wilt worden wordt wow zeker zelf zet zetten ziekenhuis zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
+      "terms": "2026 aan aanraking aanwezig afhankelijk afspraken afwijkt alcohol alcoholgebruik allemaal als andere anders bespreken betekent bezig bijna blijf concrete consultatiebureau cyberpesten daarom dan dat december deze dingen discussie dit doen doet door doorgegeven doorhebt duidelijke een eerder eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten familie feestdagen feestjes gebeurt gelukkig geoliede georganisieerd gesprek geven gewicht gewone gezelligheid gezonde goed haar heeft help helpen het hierin hij hoe hoogte iets ineens informatie intocht jaar jij jongeren jou keuzes kind kinderen komen komt korte krijg kun kunnen kunt lach land lekker lichaam loes luide maak maaltijden maandagavond maar magische maken media meer meld mensje merk merken met meteen mijn misschien momenten naar neus niet nieuwsbrief nodigen nogal normaal ode oksels onder online ontdek ontspannen ook opmerkzaam ouder ouderavond ouders over overslaat paniek periode praat praktische praten professional registreert risico roken rondom scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tactus terechtkomt thuis tijd tijdens tips toch tot uit vaak vaker van veel vel veranderingen verloskundige verslavingszorg vol volg volledig voor vreemde vrienden vrij waarbij waarin waarom wat webinar weer welke worden wordt wow zeker zetten zijn zit zonder zorg zorgen zorgverleners zwanger zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
-      "id": "web-https-loes-nl-agenda-evenement-2598-webinar-de-eerste-weken-met-je-baby",
+      "id": "web-https-loes-nl-agenda-evenement-2843-webinar-swipe-play-connect-ouders-en-pubers-online",
       "title": "Agenda",
       "source": "LOES",
       "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2598-webinar-de-eerste-weken-met-je-baby",
-      "summary": "Weet jij wat je de eerste dagen en nachten kan verwachten met je pasgeboren baby? Alles is nieuw. Een kraamverzorgende vertelt je hoe je zo goed mogelijk samen kan starten. Ook als de kraamzorg er (nog) niet is.",
+      "url": "https://loes.nl/agenda/evenement/2843-webinar-swipe-play-connect-ouders-en-pubers-online",
+      "summary": "Je puber appt, scrollt, gamet en kijkt filmpjes, en soms lijkt die telefoon bijna vastgegroeid aan een hand. Misschien vraag je voor de zoveelste keer of het scherm even weg kan, twijfel je of TikTok wel veilig is of…",
       "segments": [
-        "Webinar De eerste weken met je baby",
-        "15 december 2026 19:30 tot 20:30",
-        "Weet jij wat je de eerste dagen en nachten kan verwachten met je pasgeboren baby? Alles is nieuw. Een kraamverzorgende vertelt je hoe je zo goed mogelijk samen…",
-        "Hoe gaat de eerste nacht (temperaturen, slapen, verschonen en kruiken)",
-        "En er is ook genoeg tijd om je vragen te beantwoorden.",
-        "Deze bijeenkomst is vooral geschikt voor (aanstaande) ouders van ongeveer 24 tot 36 weken zwangerschap.",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners",
-        "Zwanger zijn en ouders worden… Wow. Je lichaam doet ineens allemaal vreemde dingen, en er komt een mensje dat volledig van jou afhankelijk is. Paniek? Zeker.…"
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00",
+        "Je puber appt, scrollt, gamet en kijkt filmpjes, en soms lijkt die telefoon bijna vastgegroeid aan een hand. Misschien vraag je voor de zoveelste keer of het…",
+        "In dit webinar krijg je praktische handvatten én meer inzicht in de online wereld van pubers. We kijken niet alleen naar schermtijd, maar ook naar sociale…",
+        "Wat pubers online doen en waarom die digitale wereld voor hen zo belangrijk is.",
+        "Wanneer mediagebruik gewoon bij deze leeftijd hoort en wanneer het verstandig is om extra alert te zijn.",
+        "Hoe je samen afspraken kunt maken over schermtijd en gamen.",
+        "Welke kansen en risico’s sociale media en groepsapps met zich meebrengen."
       ],
-      "terms": "2026 aan aanstaande afhankelijk afwijkt allemaal alles als andere anders baby beantwoorden betekent bezig bijeenkomst bijna blijf consultatiebureau cyberpesten dagen dan dat december deze dingen doet doorgegeven doorhebt een eerder eerste eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gaat gebeurt gelukkig genoeg geoliede geschikt gewicht gewone gezelligheid goed haar heeft help helpen het hij hoe hoogte iets ineens intocht jij jou kan kind kinderen komt korte kraamverzorgende kraamzorg kruiken kunt lach land lekker lichaam loes luide maak maaltijden maar magische media meld mensje merk merken met meteen mijn misschien mogelijk naar nacht nachten neus niet nieuw nieuwsbrief nog nogal normaal ode oksels onder ongeveer ontdek ontspannen ook opmerkzaam ouders over overslaat paniek pasgeboren periode praten professional registreert samen scheet schoen sinterklaas sinterklaasjournaal slapen snel snotje social soepel soort spannende spanning starten stiekeme stokje surprises temperaturen terechtkomt tijd toch tot van veel vel veranderingen verloskundige verschonen vertelt verwachten vol volg volledig voor vooral vragen vreemde vrij waarbij wat webinar weer weet weken worden wordt wow zeker zetten zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
+      "terms": "2010 2013 2027 aan aantal afhankelijk afloop afspraken afwijkt alert alleen allemaal alles als andere anders app appt begeleiden begeleidt begrijpen begrijpt belangrijk betekent betrokken bezig bij bijna bijvoorbeeld blijf blijft blijven connect consultatiebureau controleren cyberpesten daarin daarnaast dan dat deze die digitale dijkstra dingen dit doen doet doorgegeven doorhebt drie duidelijke een eerder eet eetgedrag eetstoornis eigen eigenlijk emmanuel ene enzovoort erover estafette eten even extra factory family februari feestjes filmpjes gamen gamet gebeurt geeft gegeven gelukkig geoliede georganiseerd gesprek getrouwd gewicht gewone gewoon gezelligheid gezond goed grenzen groepen groepsapps grooming haar hand handige handvatten heeft help helpen helpt hen het hierover hij hoe hoef hoeveel hoogte hoort houden hun iedere iets ineens ingeborg intocht inzicht jarenlang jij jongvolwassen jou kan kansen keer kennis kijken kijkt kind kinderen komt korte krijg krijgt kunt lach land leeftijd lekker leraren leven lichaam lijkt loes luide maak maakte maaltijden maar maastricht magische maken manieren media mediagebruik meebrengen meekrijgt meer meerdere meld mensje merk merken met meteen mijn misschien moeder naar neus niet nieuwsbrief nodig nog nogal normaal ode oksels onder ondertussen online ontdek ontdekt ontspannen ontvang ook open opgroeit opmerkzaam opvoedcafés ouder ouders over overslaat paniek pedagoog periode play praktijk praktische praten professional puber pubers registreert risico samen scheet scherm schermtijd schoen scrollt sexting sinds sinterklaas sinterklaasjournaal snel snotje social sociale soepel soms soort spannende spanning speelt spreker stellen stiekeme stokje surprises swipe tegelijkertijd telefoon terechtkomt terugkijklink tijd tiktok toch tot trainingen twijfel van vanuit vastgegroeid veel veilig vel veranderingen verloskundige verschillende verstandig verzorgers via vol volg volledig voor voortdurend vraag vreemde vrij waar waarbij waarin waarom wanneer wat webinar weer weet weg weinig wekelijks wel welke wereld werkzaam willen worden wordt workshops wow zeker zelf zelfstandig zetten zich zicht zij zijn zit zoals zoek zogenaamde zonder zorg zorgen zorgverleners zoveelste zwanger zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
-      "id": "web-https-loes-nl-agenda-evenement-2519-goed-voorbereid-bevallen",
+      "id": "web-https-loes-nl-agenda-evenement-3262-webinar-pinnen-en-poen-van-peuter-tot-puber",
       "title": "Agenda",
       "source": "LOES",
       "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2519-goed-voorbereid-bevallen",
-      "summary": "Deze gratis bijeenkomst in Tubbergen helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt bevallen tot de bevalling zelf.",
+      "url": "https://loes.nl/agenda/evenement/3262-webinar-pinnen-en-poen-van-peuter-tot-puber",
+      "summary": "In dit praktische webinar krijg je concrete handvatten voor de financiële opvoeding van je kind - of het nu een peuter, schoolkind of puber is. Je leert hoe je je kind stap voor stap vertrouwd maakt met geld, van de…",
       "segments": [
-        "16 december 2026 19:00 tot 21:00",
-        "Oale Roadhoes Grotestraat 60, 7651 CK Tubbergen",
-        "Deze gratis bijeenkomst in Tubbergen helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van…",
-        "Wanneer kan je thuis bevallen en wanneer beval je in het ziekenhuis? Wat zet je nog meer in je geboorteplan?",
-        "Hoe herken je het begin van de bevalling en wanneer bel je de verloskundige?",
-        "Hoe zit het met de pijn tijdens de bevalling? Wat kan je er tegen doen en hoe blijf je rustig?",
-        "Wat als de bevalling niet helemaal vanzelf gaat?",
-        "En er is ook genoeg tijd om je vragen te beantwoorden."
+        "Webinar Pinnen en poen, van peuter tot puber",
+        "23 maart 2027 20:00 tot 21:00",
+        "In dit praktische webinar krijg je concrete handvatten voor de financiële opvoeding van je kind - of het nu een peuter, schoolkind of puber is. Je leert hoe je…",
+        "je krijgt inzichten in wat je kind op welke leeftijd kan leren over geld",
+        "je ontvangt praktische tips over zakgeld en hoe je dit kunt inzetten als leermiddel",
+        "je leert hoe je je kind beschermt tegen online financiële risico's",
+        "je ontvangt concrete tools en hulpmiddelen",
+        "Tijdens het webinar gaan we interactief aan de slag met herkenbare situaties. Bijvoorbeeld: wat doe je als je 12-jarige al zijn zakgeld wil uitgeven aan…"
       ],
-      "terms": "2026 7651 aan aanstaande afhankelijk afwijkt allemaal als andere anders beantwoorden begin bel bereiden betekent beval bevallen bevalling bezig bijeenkomst bijna blijf consultatiebureau cyberpesten dan dat december deze dingen doen doet doorgegeven doorhebt een eerder eerstelijns eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gaat gebeurt geboorteplan gelukkig genoeg geoliede geschikt gewicht gewone gezelligheid goed gratis grotestraat haar heeft helemaal help helpen helpt herken het hij hoe hoogte iets ineens intocht jij jou kan kind kinderen komt korte kunt lach land lekker lichaam loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn misschien naar neus niet nieuwsbrief nog nogal normaal oale ode oksels onder ongeveer ontdek ontspannen ook opmerkzaam ouders over overslaat paniek periode pijn praten professional registreert roadhoes rustig scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tegen terechtkomt thuis tijd tijdens toch tot tubbergen van vanzelf veel vel veranderingen verloskundige vertelt verwachten vol volg volledig voor vooral vragen vreemde vrij waarbij wanneer wat weer weken wilt worden wordt wow zeker zelf zet zetten ziekenhuis zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2527-webinar-goed-voorbereid-bevallen",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2527-webinar-goed-voorbereid-bevallen",
-      "summary": "Deze gratis webinar helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt bevallen tot de bevalling zelf.",
-      "segments": [
-        "Webinar Goed voorbereid bevallen",
-        "17 december 2026 19:00 tot 20:30",
-        "Deze gratis webinar helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt…",
-        "Wanneer kan je thuis bevallen en wanneer beval je in het ziekenhuis? Wat zet je nog meer in je geboorteplan?",
-        "Hoe herken je het begin van de bevalling en wanneer bel je de verloskundige?",
-        "Hoe zit het met de pijn tijdens de bevalling? Wat kan je er tegen doen en hoe blijf je rustig?",
-        "Wat als de bevalling niet helemaal vanzelf gaat?",
-        "En er is ook genoeg tijd om je vragen te beantwoorden."
-      ],
-      "terms": "2026 aan aanstaande afhankelijk afwijkt allemaal als andere anders beantwoorden begin bel bereiden betekent beval bevallen bevalling bezig bijeenkomst bijna blijf consultatiebureau cyberpesten dan dat december deze dingen doen doet doorgegeven doorhebt een eerder eerstelijns eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gaat gebeurt geboorteplan gelukkig genoeg geoliede geschikt gewicht gewone gezelligheid goed gratis haar heeft helemaal help helpen helpt herken het hij hoe hoogte iets ineens intocht jij jou kan kind kinderen komt korte kunt lach land lekker lichaam loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn misschien naar neus niet nieuwsbrief nog nogal normaal ode oksels onder ongeveer ontdek ontspannen ook opmerkzaam ouders over overslaat paniek periode pijn praten professional registreert rustig scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tegen terechtkomt thuis tijd tijdens toch tot van vanzelf veel vel veranderingen verloskundige vertelt verwachten vol volg volledig voor vooral voorbereid vragen vreemde vrij waarbij wanneer wat webinar weer weken wilt worden wordt wow zeker zelf zet zetten ziekenhuis zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-2590-goed-voorbereid-bevallen",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2590-goed-voorbereid-bevallen",
-      "summary": "Deze gratis bijeenkomst helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt bevallen tot de bevalling zelf.",
-      "segments": [
-        "17 december 2026 19:30 tot 21:30",
-        "Bibliotheek Wierden Pouliestraat 2, 7642 EB Wierden",
-        "Deze gratis bijeenkomst helpt je om je goed voor te bereiden op de bevalling. Een eerstelijns verloskundige vertelt je wat je kan verwachten; van hoe je wilt…",
-        "Wanneer kan je thuis bevallen en wanneer beval je in het ziekenhuis? Wat zet je nog meer in je geboorteplan?",
-        "Hoe herken je het begin van de bevalling en wanneer bel je de verloskundige?",
-        "Hoe zit het met de pijn tijdens de bevalling? Wat kan je er tegen doen en hoe blijf je rustig?",
-        "Wat als de bevalling niet helemaal vanzelf gaat?",
-        "En er is ook genoeg tijd om je vragen te beantwoorden."
-      ],
-      "terms": "2026 7642 aan aanstaande afhankelijk afwijkt allemaal als andere anders beantwoorden begin bel bereiden betekent beval bevallen bevalling bezig bibliotheek bijeenkomst bijna blijf consultatiebureau cyberpesten dan dat december deze dingen doen doet doorgegeven doorhebt een eerder eerstelijns eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gaat gebeurt geboorteplan gelukkig genoeg geoliede geschikt gewicht gewone gezelligheid goed gratis haar heeft helemaal help helpen helpt herken het hij hoe hoogte iets ineens intocht jij jou kan kind kinderen komt korte kunt lach land lekker lichaam loes luide maak maaltijden maar magische media meer meld mensje merk merken met meteen mijn misschien naar neus niet nieuwsbrief nog nogal normaal ode oksels onder ongeveer ontdek ontspannen ook opmerkzaam ouders over overslaat paniek periode pijn pouliestraat praten professional registreert rustig scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannende spanning stiekeme stokje surprises tegen terechtkomt thuis tijd tijdens toch tot van vanzelf veel vel veranderingen verloskundige vertelt verwachten vol volg volledig voor vooral vragen vreemde vrij waarbij wanneer wat weer weken wierden wilt worden wordt wow zeker zelf zet zetten ziekenhuis zijn zit zorg zorgen zorgverleners zwanger zwangerschap zweetplekken",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-agenda-evenement-3187-ondersteuning-in-je-gezin",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/3187-ondersteuning-in-je-gezin",
-      "summary": "Zit je met vragen over je gezin? Krijg je een kindje en vind je het allemaal best spannend? Wil je een steuntje in de rug? Zoek je iemand om mee te praten?",
-      "segments": [
-        "06 januari 2027 10:00 tot 11:30",
-        "Bibliotheek Hengelo Stad Beursstraat 34, 7551 HV Hengelo",
-        "Zit je met vragen over je gezin? Krijg je een kindje en vind je het allemaal best spannend? Wil je een steuntje in de rug? Zoek je iemand om mee te praten?",
-        "Sandra is coördinator bij Home Start en vertelt deze ochtend over ondersteuning in je gezin. Zij werkt bij Humanitas Twente en koppelt getrainde vrijwilligers…",
-        "Kom deze ochtend luisteren naar wat gezinsondersteuning kan bieden voor jou.",
-        "De toegang is gratis, je betaalt alleen voor koffie, thee of andere consumpties. Je kunt vrijblijvend binnenlopen en je wordt altijd ontvangen door een…",
-        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners",
-        "Zwanger zijn en ouders worden… Wow. Je lichaam doet ineens allemaal vreemde dingen, en er komt een mensje dat volledig van jou afhankelijk is. Paniek? Zeker.…"
-      ],
-      "terms": "2027 7551 aan afhankelijk afwijkt alleen allemaal als altijd andere anders best betaalt betekent beursstraat bezig bibliotheek bieden bij bijna binnenlopen blijf consultatiebureau consumpties coördinator cyberpesten dan dat deze dingen doet door doorgegeven doorhebt een eerder eet eetgedrag eetstoornis emmanuel ene enzovoort erover estafette eten feestjes gastvrouw gebeurt gelukkig geoliede getrainde gewicht gewone gezelligheid gezin gezinnen gezinsondersteuning goed gratis haar heeft help helpen hengelo het hij hoe home hoogte humanitas iemand iets ineens intocht januari jeugdafdeling jij jou kan kind kinderen kindje koffie kom komt koppelt korte krijg kunt lach land lekker lichaam loes luide luisteren maak maaltijden maar magische media mee meld mensje merk merken met meteen mijn misschien naar neus niet nieuwsbrief nogal normaal ochtend ode oksels onder ondersteuning ons ontdek ontspannen ontvangen ook opmerkzaam ouders over overslaat paniek periode praten professional registreert rug sandra scheet schoen sinterklaas sinterklaasjournaal snel snotje social soepel soort spannend spannende spanning stad start steuntje stiekeme stokje surprises terechtkomt thee tijd toch toegang tot twente van veel vel veranderingen verdieping verloskundige vertelt vind vindt vol volg volledig voor vragen vreemde vrij vrijblijvend vrijwilligers waarbij wat weer werkt wil worden wordt wow zeker zetten zij zijn zit zoek zorg zorgen zorgverleners zwanger zweetplekken",
+      "terms": "2010 2013 2027 aan aankopen aantal afhankelijk afloop afwijkt allemaal als andere anders bankieren begeleiden begeleidt beschermt betekent bezig bijna bijvoorbeeld blijf concrete consultatiebureau cyberpesten daarnaast dan dat deze die dijkstra dingen dit doe doet doorgegeven doorhebt drie een eerder eerste eet eetgedrag eetstoornis eigen emmanuel ene enzovoort erover estafette eten factory family feestjes financieel financiele financiële gaan game gebeurt geeft gegeven geld gelukkig geoliede georganiseerd getrouwd gewicht gewone gezelligheid gezonde goed groepen haar handige handvatten heeft help helpen herkenbare het hij hoe hoogte hulpmiddelen hun iets ineens ingeborg interactief intocht inzetten inzichten jarenlang jarige jij jongvolwassen jou kan kennen kennis kennismaking kind kinderen kleuter komt korte krijg krijgt kunt lach land leeftijd leer leermiddel leert lekker leraren leren lichaam loes luide maak maakt maakte maaltijden maar maart maastricht magische media meer meerdere meld mensje merk merken met meteen mijn misschien moeder muntjes naar neus niet nieuwsbrief nogal normaal ode oksels onder online ontdek ontspannen ontvang ontvangt ook opmerkzaam opvoedcafés opvoeding ouders over overslaat paniek pedagoog periode peuter pinnen poen praktijk praktische praten professional puber registreert risico scheet schoen schoolkind sinds sinterklaas sinterklaasjournaal situaties slag snel snotje social soepel soort spannende spanning spreker stap stiekeme stokje surprises tegen terechtkomt terugkijklink tijd tijdens tips toch toekomst tools tot trainingen uitgeven van vanuit veel veilig vel veranderingen verloskundige verschillende vertrouwd vertrouwen verzorgers via vol volg volledig voor vreemde vrij waarbij waarde wat webinar weer wekelijks welke werkzaam wil willen worden wordt workshops wow zakgeld zeker zelfstandig zetten zij zijn zit zogenaamde zorg zorgen zorgverleners zwanger zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6920,7 +6641,7 @@
         "Van kuif tot tintelende vingers: het leven na een zwangerschap",
         "Een kind krijgen is een flinke aanslag op je lichaam. Dat weten we. Google een lijst met zwangerschapskwaaltjes en je ziet: bijna elke kwaal die er bestaat,…"
       ],
-      "terms": "2026 aan aangewakkerd aanraking aanslag aanwezig afhankelijk afwijkt alcohol allemaal als altijd ander andere anderen baby bedenken ben bestaat bij bijna blijf blijft blogs boodschappen brugge chatgpt consultatiebureau cyberpesten dachten dag dagelijks dagen dan dat december deed delen deze die dingen dit dochter doen doet door doorgegeven dus een eetleed eigen eindexamenkandidaten eindexamens elke emmanuel ene enorm enschede enzovoort erin erop ervaring ervaringen estafette eten even examens familie fantasie feestdagen fijne flinke geen gehad gek gelukkig geoliede gepast gestimuleerd geven gewaardeerd gewone gezellige gezien gezin gezonde goed goede google graag grap heb hebben hebt heeft helpen hen hengelo herkenbaarheid het hierin hij hoe hoogte huis hun idee ieder iedere iets ineens invalshoek iris jaar job jongeren joost jou kerst keuzes kind kindcafé kinderen knutselen komen komt krijgen kuif kun kunnen kunt kwaal lach leek lekker leven lichaam liefst lijst loes loïs luide maaltijden maanden maar maken mama mamatien media meer meld mensje met mijn mislukte moeder moet momenten mooi mooie motoriek naar naderen natuurlijk neefje neus nichtje niet nieuwsbrief nog nogal normaal ode oksels onder ons ontdek ontmoeten onze opeens opmerkzaam oud ouder ouderavond ouders ouderschap over paar paniek pannenkoek patat periode pizza plan plek praktische prima professional puberhonger pubers registreert rijden rondom scheet schrijft schrijven sem sinds slechte slépen snacks snel snotje social soepel soms soort spanning speciaal sprake spruitjes staan staat stadje stiekeme stijl stil stokje studeren teken terechtkomt tieners tijd tintelende tips toch toe toeleven tot twente uit uitdagende uiteindelijk uitstekend urenlang uur vaag vaak vaker van vanuit vastgehouden verhalen verloskundige versus vier vijf vingers vol volg volgens volledig voor voornamelijk voorzetten vorig vreemde vrienden vrij waar waarbij waarin waren was webinar weekendje weg weten wij wil willen worden wordt wow zegt zeker zelf zenuwen ziet zijn zin zit zon zoonje zorg zorgverleners zowel zwanger zwangerschap zwangerschapskwaaltjes zweetplekken",
+      "terms": "2026 aan aangewakkerd aanslag afhankelijk afwijkt allemaal als altijd ander andere anderen baby bedenken ben bestaat bij bijna blijf blijft blogs boodschappen borstvoeding brugge chatgpt consultatiebureau cyberpesten dachten dag dagelijks dagen dan dat december deed delen deze die dingen dit dochter doen doet door doorgegeven dus een eetleed eigen eindexamenkandidaten eindexamens elke emmanuel ene enorm enschede enzovoort erin erop ervaring ervaringen estafette eten even examens fantasie feestdagen fijne flinke geen gehad gek gelukkig geoliede gepast gestimuleerd geven gewaardeerd gewone gezellige gezien gezin gezonde goed goede google graag grap heb hebben hebt heeft hen hengelo herkenbaarheid het hij hoe hoogte huis hun idee ieder iedere iets ineens invalshoek iris jaar job joost jou kans kerst kind kindcafé kinderen knutselen komt krijgen kuif kunt kwaal lach lactatiekundige leek lekker leren leven lichaam liefst lijst loes loïs luide maaltijden maanden maar mama mamatien media meld mensje met mijn mislukte moeder moet momenten mooi mooie motoriek naar naderen natuurlijk neefje neus nichtje niet nieuwsbrief nog nogal normaal ode oksels onder ons ontdek ontmoeten onze opeens opmerkzaam oud ouder ouders ouderschap over paar paniek pannenkoek patat pizza plan plek positieve praktische prima proces professional puberhonger pubers registreert rijden samen scheet schrijft schrijven sem sinds slechte slépen snacks snel snotje social soepel soms soort spanning sprake spruitjes staan staat stadje stiekeme stijl stil stokje studeren teken terechtkomt tieners tijd tintelende tips toch toe toeleven tot twente uit uitdagende uiteindelijk uitstekend urenlang uur vaag van vanuit vastgehouden vergroot verhalen verloskundige versus vertelt vier vijf vingers vol volg volgens volledig voor voorbereiding voornamelijk voorzetten vorig vreemde vrienden vrij waar waarbij waren was weekendje weg weten wij wil willen worden wordt wow zegt zeker zelf zenuwen ziet zijn zin zit zon zoonje zorg zorgverleners zowel zwanger zwangerschap zwangerschapskwaaltjes zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6940,7 +6661,7 @@
         "Het begint allemaal bij de verloskundigenpraktijk. Lieve, rustige vrouwen die precies weten wanneer ze even moeten zeggen dat wat jij voelt heel normaal is.…",
         "Een gouden medaille in het ziekenhuis"
       ],
-      "terms": "2026 aan aangewakkerd aanraking aanslag aanwezig achter afhankelijk afmaakte afwijkt alcohol alle alleen allemaal alles als alsof andere anders arts baby bedenken begint begon bel belletje besef besloot bestaat betekent bevalling bezig bij bijna blijf blogger blogs boodschap commode complicaties consultatiebureau cyberpesten dacht dagen dan dat december deden delen denkt deze die dingen direct dit doe doekjes doen doet door doorgegeven doorhebt duidelijke dus echt een eerder eerlijk eerste eet eetgedrag eetstoornis eigenlijk eindeloos elke emmanuel ene enschede enzovoort erop erover ervaring ervaringen estafette eten even eén familie fantasie fantastisch fases feestdagen feestjes fijne flinke gaan gaat gebeurt gedoe geen gegoogel gehoopt gek gelukkig genoeg geoliede geregeld gerust geruststellen gestimuleerd gewicht gewone gewoon gezellig gezellige gezelligheid gezonde goed google gooide gouden graag gun haar heb heeft heel help helpen hemel hengelo herkenbare het hierin hij hoe hoogte hoor hop huis iedereen iets ineens informatieve ingepland inspirerende intake intocht iris jaar jij jongeren jou kan kerst kersverse keuzes kijken kind kindcafé kinderen klik klopte knutselen komen komt konden korte kraamhulp kreeg krijgen kuif kun kunnen kunt kwaal kwamen kwijt laatste lach land leeftijd lees lekker leven lichaam lieve liever lijst loes loodsen loopt lopers luide luisteren maak maaltijden maar magische maken mamatien man match medaille media meedeed meer meest meld mensen mensje merk merken met meteen mijn minder mini misschien moedigde moeiteloos moet moeten moment momenten motoriek naar naderen nam namelijk neus niet nieuwsbrief nog nogal nooit normaal normaalste objecten ode oksels oké olympische omdat onder ontdek ontmoeten ontspannen onze ook opeens opmerkzaam orde ouder ouderavond ouders over overgenomen overslaat overweldigende paar paniek perfecte periode pijnbestrijding plek poespas positieve praktisch praten precies professional push registreert reorganiseren rompers rondom rustig rustige samen schakel scheet schoen sem sinterklaas sinterklaasjournaal snel snotje social soepel soepele sokjes soms soort spannende spanning speciaal spelen spugen staat stap steeds steun stiekeme stokje surprises teken terechtkomt tieners tijd tintelende toch toen top topsport tot treft tussen twijfelt uitgebreide uur vaak vaker van vanaf veel vel veranderingen vergeet verloop verloskundige verloskundigenpraktijk verschil vervangen vervolgafspraken vervolgens vingers voedingen voelt vol volg volgende volledig voor voorstelde vreemde vrienden vrij vrouwen waar waarbij waarin waarvan wanneer want was wat webinar weekendje weer weet weg werd wereld weten woont worden wordt wow zaak zagen zeggen zeker zelf zetten ziekenhuis ziet zij zijn zit zodat zonder zoontje zorg zorgen zorgverleners zou zwanger zwangerschap zwangerschapskwaaltjes zweetplekken één",
+      "terms": "2026 aan aangewakkerd aanslag achter afhankelijk afmaakte afwijkt alle alleen allemaal alles als alsof andere anders arts baby bedenken begint begon bel belletje besef besloot bestaat betekent bevalling bezig bij bijna blijf blogger blogs boodschap borstvoeding commode complicaties consultatiebureau cyberpesten dacht dagen dan dat december deden delen denkt deze die dingen direct dit doe doekjes doen doet door doorgegeven doorhebt duidelijke dus echt een eerder eerlijk eerste eet eetgedrag eetstoornis eigenlijk eindeloos elke emmanuel ene enschede enzovoort erop erover ervaring ervaringen estafette eten even eén fantasie fantastisch fases feestdagen feestjes fijne flinke gaan gaat gebeurt gedoe geen gegoogel gehoopt gek gelukkig genoeg geoliede geregeld gerust geruststellen gestimuleerd geven gewicht gewone gewoon gezellig gezellige gezelligheid goed goede google gooide gouden graag gun haar heb heeft heel help helpen hemel hengelo herkenbare het hij hoe hoogte hoor hop huis iedereen iets ineens informatieve ingepland inspirerende intake intocht iris jaar jij jou kan kans kerst kersverse kijken kind kindcafé kinderen klik klopte knutselen komt konden korte kraamhulp kreeg krijgen kuif kunt kwaal kwamen kwijt laatste lach lactatiekundige land leeftijd lees lekker leren leven lichaam lieve liever lijst loes loodsen loopt lopers luide luisteren maak maaltijden maar magische maken mamatien man match medaille media meedeed meer meest meld mensen mensje merk merken met meteen mijn minder mini misschien moedigde moeiteloos moet moeten moment momenten motoriek naar naderen nam namelijk neus niet nieuwsbrief nog nogal nooit normaal normaalste objecten ode oksels oké olympische omdat onder ontdek ontmoeten ontspannen onze ook opeens opmerkzaam orde ouder ouders over overgenomen overslaat overweldigende paar paniek perfecte periode pijnbestrijding plek poespas positieve praktisch praten precies proces professional push registreert reorganiseren rompers rustig rustige samen schakel scheet schoen sem sinterklaas sinterklaasjournaal snel snotje social soepel soepele sokjes soms soort spannende spanning spelen spugen staat stap steeds steun stiekeme stokje surprises teken terechtkomt tieners tijd tintelende toch toen top topsport tot treft tussen twijfelt uitgebreide uur van vanaf veel vel veranderingen vergeet vergroot verloop verloskundige verloskundigenpraktijk verschil vertelt vervangen vervolgafspraken vervolgens vingers voedingen voelt vol volg volgende volledig voor voorbereiding voorstelde vreemde vrij vrouwen waar waarbij waarvan wanneer want was wat weekendje weer weet weg werd wereld weten woont worden wordt wow zaak zagen zeggen zeker zelf zetten ziekenhuis ziet zij zijn zit zodat zonder zoontje zorg zorgen zorgverleners zou zwanger zwangerschap zwangerschapskwaaltjes zweetplekken één",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7118,6 +6839,56 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
+      "id": "web-https-loes-nl-contact-oldenzaal",
+      "title": "Contact",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/contact/oldenzaal",
+      "summary": "Loes denkt graag met je mee. Het Sociaal Plein beantwoordt jouw vraag aan Loes Oldenzaal.",
+      "segments": [
+        "Loes denkt graag met je mee. Het Sociaal Plein beantwoordt jouw vraag aan Loes Oldenzaal.",
+        "Loes Oldenzaal is bereikbaar via gmeente Oldenzaal. Bel ons op 0541 58 81 00 .",
+        "Niet gevonden wat je zocht? Stel je vraag direct aan Loes!",
+        "Volg je Loes al op social media? Blijf op de hoogte!"
+      ],
+      "terms": "0541 aan beantwoordt bel bereikbaar blijf denkt direct gevonden gmeente graag het hoogte jouw loes media mee met niet oldenzaal ons plein sociaal social stel via volg vraag wat zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-contact-rijssen-holten",
+      "title": "Contact",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/contact/rijssen-holten",
+      "summary": "Loes denkt graag met je mee. Team Pedagogische Gezinsbegeleiding Jeugd van GGD Twente beantwoordt jouw vraag aan Loes Rijssen-Holten.",
+      "segments": [
+        "Loes denkt graag met je mee. Team Pedagogische Gezinsbegeleiding Jeugd van GGD Twente beantwoordt jouw vraag aan Loes Rijssen-Holten.",
+        "Loes Rijssen-Holten is bereikbaar van maandag tot en met vrijdag van 8.30 tot 12.30 uur. Bel ons op 0548 85 48 36 .",
+        "Loes Rijssen-Holten valt onder het Sociale Vraagplein.",
+        "Niet gevonden wat je zocht? Stel je vraag direct aan Loes!",
+        "Volg je Loes al op social media? Blijf op de hoogte!"
+      ],
+      "terms": "0548 aan beantwoordt bel bereikbaar blijf denkt direct gevonden gezinsbegeleiding ggd graag het holten hoogte jeugd jouw loes maandag media mee met niet onder ons pedagogische rijssen social sociale stel team tot twente uur valt van volg vraag vraagplein vrijdag wat zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-contact-tubbergen",
+      "title": "Contact",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/contact/tubbergen",
+      "summary": "Loes denkt graag met je mee. Team Pedagogische Gezinsbegeleiding Jeugd van GGD Twente beantwoordt jouw vraag aan Loes Tubbergen.",
+      "segments": [
+        "Loes denkt graag met je mee. Team Pedagogische Gezinsbegeleiding Jeugd van GGD Twente beantwoordt jouw vraag aan Loes Tubbergen.",
+        "Je bereikt ons op 0546 62 87 01 .",
+        "Loes Tubbergen valt onder Schakel Tubbergen.",
+        "Niet gevonden wat je zocht? Stel je vraag direct aan Loes!",
+        "Volg je Loes al op social media? Blijf op de hoogte!"
+      ],
+      "terms": "0546 aan beantwoordt bereikt blijf denkt direct gevonden gezinsbegeleiding ggd graag hoogte jeugd jouw loes media mee met niet onder ons pedagogische schakel social stel team tubbergen twente valt van volg vraag wat zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "web-https-loes-nl-informatie-en-tips",
       "title": "Informatie en tips",
       "source": "LOES",
@@ -7131,10 +6902,10 @@
         "Het ouder- en kindcafé in Enschede is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…",
         "09 december 2026 10:00 tot 11:30",
         "Het ouder- en kindcafé in Hengelo is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…",
-        "Webinar: Ouderavond alcohol en de feestdagen",
-        "14 december 2026 19:30 tot 21:00"
+        "14 december 2026 19:30 tot 20:30",
+        "Borstvoeding is een proces dat je samen met je baby moet leren. Een goede voorbereiding op het geven van borstvoeding vergroot de kans op een positieve…"
       ],
-      "terms": "2026 aan aangewakkerd aanraking aanwezig alcohol alles als andere baby betrouwbare bij december delen die door doorklikken dus een eenvoudig elke enschede ervaringen familie fantasie feestdagen fijne geeft gestimuleerd gezellige gezonde hebt helpen hengelo het hierin hoe informatie jaar jongeren kerst keuzes kind kindcafé kinderen knutselen komen krijg kun kunnen kunt leeftijd levensfase loes maken meer meld met mijlpalen momenten motoriek naar naderen nieuwe nieuwsbrief ontmoeten ontwikkeling ouder ouderavond ouders over passen periode peuter plek praktische puber rondom speciaal teken tips tot uitdagingen vaak vaker van voor vragen vrienden waar waarbij waarin wat webinar weten wilt wordt zijn",
+      "terms": "2026 aan aangewakkerd alles als andere baby betrouwbare bij borstvoeding dat december delen die dit doet door doorklikken dus een eenvoudig elke enschede ervaring ervaringen fantasie feestdagen fijne geeft gestimuleerd geven gezellige goede hebt hengelo het hoe informatie jou kans kerst kind kindcafé kinderen knutselen krijg kunt lactatiekundige leeftijd leren levensfase loes maken meld met mijlpalen moet motoriek naar naderen nieuwe nieuwsbrief ontmoeten ontwikkeling ouder ouders over passen peuter plek positieve praktische proces puber samen teken tips tot uitdagingen van vergroot vertelt voor voorbereiding vragen waar wat weten wilt wordt",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7151,10 +6922,170 @@
         "Het ouder- en kindcafé in Enschede is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…",
         "09 december 2026 10:00 tot 11:30",
         "Het ouder- en kindcafé in Hengelo is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…",
+        "14 december 2026 19:30 tot 20:30",
+        "Borstvoeding is een proces dat je samen met je baby moet leren. Een goede voorbereiding op het geven van borstvoeding vergroot de kans op een positieve…"
+      ],
+      "terms": "2026 aan aangewakkerd alles als andere baby betrouwbare bij borstvoeding dat december delen die dit doet door doorklikken dus een eenvoudig elke enschede ervaring ervaringen fantasie feestdagen fijne geeft gestimuleerd geven gezellige goede hebt hengelo het hoe informatie jou kans kerst kind kindcafé kinderen knutselen krijg kunt lactatiekundige leeftijd leren levensfase loes maken meld met mijlpalen moet motoriek naar naderen nieuwe nieuwsbrief ontmoeten ontwikkeling ouder ouders over passen peuter plek positieve praktische proces puber samen teken tips tot uitdagingen van vergroot vertelt voor voorbereiding vragen waar wat weten wilt wordt",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere",
+      "summary": "De puberteit is een periode van loslaten én dichtbij blijven. Best een uitdaging soms. Loes helpt je om in verbinding te blijven, ook als het schuurt. Over school, gevoelens, grenzen, en het vinden van de juiste balans…",
+      "segments": [
+        "Puber zijn is niet makkelijk. Ouder zijn ook niet.",
+        "De puberteit is een periode van loslaten én dichtbij blijven. Best een uitdaging soms. Loes helpt je om in verbinding te blijven, ook als het schuurt. Over…",
+        "Brutaal of respectloos gedrag van je puber",
+        "Mijn puber drinkt energiedrankjes",
+        "Hoe begeleid je je kind in de puberteit?",
+        "Zo voer je een positief gesprek met je puber",
         "Webinar: Ouderavond alcohol en de feestdagen",
         "14 december 2026 19:30 tot 21:00"
       ],
-      "terms": "2026 aan aangewakkerd aanraking aanwezig alcohol alles als andere baby betrouwbare bij december delen die door doorklikken dus een eenvoudig elke enschede ervaringen familie fantasie feestdagen fijne geeft gestimuleerd gezellige gezonde hebt helpen hengelo het hierin hoe informatie jaar jongeren kerst keuzes kind kindcafé kinderen knutselen komen krijg kun kunnen kunt leeftijd levensfase loes maken meer meld met mijlpalen momenten motoriek naar naderen nieuwe nieuwsbrief ontmoeten ontwikkeling ouder ouderavond ouders over passen periode peuter plek praktische puber rondom speciaal teken tips tot uitdagingen vaak vaker van voor vragen vrienden waar waarbij waarin wat webinar weten wilt wordt zijn",
+      "terms": "2026 2027 aan aanraking aanwezig afhankelijk afwijkt alcohol allemaal als andere anders balans begeleid belangrijk best betekent bezig bijna blijven brutaal connect consultatiebureau cyberpesten dan dat december deze dichtbij dingen dit doet doorgegeven doorhebt drinkt een eerder eet eetgedrag eetstoornis emmanuel ene energiedrankjes enzovoort eren erover estafette eten familie februari feestdagen feestjes financiële gamen gebeurt gedrag gelukkig geoliede gesprek geven gevoelens gewicht gewone gezelligheid gezonde goed grenzen groepsapps haar heeft help helpen helpt het hierin hij hoe houdt hun iets ineens intocht jaar jij jongeren jou juiste kansen keuzes kind kinderen komen komt korte kun kunnen kunt lach land leer lekker leven lichaam loes loslaten luide maak maaltijden maar maart magische maken makkelijk media meer meld mensje merk merken met meteen mijn misschien momenten naar neus niet nieuwsbrief nogal normaal ode oksels omgaat onder onderdeel online ontdek ontspannen ook open opmerkzaam opvoeding ouder ouderavond ouders over overslaat paniek periode peuter pinnen play poen positief praten professional puber pubers puberteit registreert respectloos risico rondom scheet schoen school schuurt sinterklaas sinterklaasjournaal snel snotje social soepel soms soort spannende spanning speciaal stiekeme stokje surprises swipe terechtkomt tijd toch tot uitdaging vaak vaker van veel vel veranderingen verbinding verloskundige vinden voer vol volledig voor vreemde vrienden vrij waarbij waarin webinar weer wereld worden wordt wow zeker zetten zijn zit zorg zorgen zorgverleners zwanger zweetplekken",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-maincontent",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere#maincontent",
+      "summary": "De puberteit is een periode van loslaten én dichtbij blijven. Best een uitdaging soms. Loes helpt je om in verbinding te blijven, ook als het schuurt. Over school, gevoelens, grenzen, en het vinden van de juiste balans…",
+      "segments": [
+        "Puber zijn is niet makkelijk. Ouder zijn ook niet.",
+        "De puberteit is een periode van loslaten én dichtbij blijven. Best een uitdaging soms. Loes helpt je om in verbinding te blijven, ook als het schuurt. Over…",
+        "Brutaal of respectloos gedrag van je puber",
+        "Mijn puber drinkt energiedrankjes",
+        "Hoe begeleid je je kind in de puberteit?",
+        "Zo voer je een positief gesprek met je puber",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig afhankelijk afwijkt alcohol allemaal als andere anders balans begeleid belangrijk best betekent bezig bijna blijven brutaal connect consultatiebureau cyberpesten dan dat december deze dichtbij dingen dit doet doorgegeven doorhebt drinkt een eerder eet eetgedrag eetstoornis emmanuel ene energiedrankjes enzovoort eren erover estafette eten familie februari feestdagen feestjes financiële gamen gebeurt gedrag gelukkig geoliede gesprek geven gevoelens gewicht gewone gezelligheid gezonde goed grenzen groepsapps haar heeft help helpen helpt het hierin hij hoe houdt hun iets ineens intocht jaar jij jongeren jou juiste kansen keuzes kind kinderen komen komt korte kun kunnen kunt lach land leer lekker leven lichaam loes loslaten luide maak maaltijden maar maart magische maken makkelijk media meer meld mensje merk merken met meteen mijn misschien momenten naar neus niet nieuwsbrief nogal normaal ode oksels omgaat onder onderdeel online ontdek ontspannen ook open opmerkzaam opvoeding ouder ouderavond ouders over overslaat paniek periode peuter pinnen play poen positief praten professional puber pubers puberteit registreert respectloos risico rondom scheet schoen school schuurt sinterklaas sinterklaasjournaal snel snotje social soepel soms soort spannende spanning speciaal stiekeme stokje surprises swipe terechtkomt tijd toch tot uitdaging vaak vaker van veel vel veranderingen verbinding verloskundige vinden voer vol volledig voor vreemde vrienden vrij waarbij waarin webinar weer wereld worden wordt wow zeker zetten zijn zit zorg zorgen zorgverleners zwanger zweetplekken",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-ontwikkeling",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/ontwikkeling",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Zo help je je kind tijdens de examentijd",
+        "Seksuele ontwikkeling pubers",
+        "Reageren op de seksuele voorkeur van je kind",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol belangrijk blijf connect december direct dit een eren examentijd familie februari feestdagen financiële gamen gesprek geven gevonden gezonde groepsapps help helpen het hierin hoe hoogte houdt hun jaar jongeren kansen keuzes kind komen kun kunnen leer leven loes maart maken media meer meld met momenten niet nieuwsbrief omgaat onderdeel online ontwikkeling open opvoeding ouderavond ouders over periode peuter pinnen play poen puber pubers reageren risico rondom seksuele social speciaal stel swipe tijdens tot vaak vaker van volg voor voorkeur vraag vrienden waarbij waarin wat webinar wereld zijn zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-voeding",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/voeding",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Maak je je zorgen over de leefstijl van je puber?",
+        "Mijn puber drinkt energiedrankjes",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00",
+        "Social media, gamen en groepsapps zijn een belangrijk onderdeel van het leven van pubers. In dit webinar leer je hoe je omgaat met de kansen én risico’s van de…"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol belangrijk blijf connect december direct dit drinkt een energiedrankjes eren familie februari feestdagen financiële gamen gesprek geven gevonden gezonde groepsapps helpen het hierin hoe hoogte houdt hun jaar jongeren kansen keuzes kind komen kun kunnen leefstijl leer leven loes maak maart maken media meer meld met mijn momenten niet nieuwsbrief omgaat onderdeel online open opvoeding ouderavond ouders over periode peuter pinnen play poen puber pubers risico rondom social speciaal stel swipe tot vaak vaker van volg voor vraag vrienden waarbij waarin wat webinar wereld zijn zocht zorgen",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-mentale-gezondheid",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/mentale-gezondheid",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Wil jouw puber stoppen met sporten?",
+        "Hoe help ik mijn puber om beter en meer te slapen?",
+        "Wat is de ziekte van Pfeiffer en hoe ga ik ermee om?",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol belangrijk beter blijf connect december direct dit een eren ermee familie februari feestdagen financiële gamen gesprek geven gevonden gezonde groepsapps help helpen het hierin hoe hoogte houdt hun jaar jongeren jouw kansen keuzes kind komen kun kunnen leer leven loes maart maken media meer meld met mijn momenten niet nieuwsbrief omgaat onderdeel online open opvoeding ouderavond ouders over periode peuter pfeiffer pinnen play poen puber pubers risico rondom slapen social speciaal sporten stel stoppen swipe tot vaak vaker van volg voor vraag vrienden waarbij waarin wat webinar wereld wil ziekte zijn zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-alcohol-roken-en-drugs",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/alcohol-roken-en-drugs",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Praten over drugs met je puber",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00",
+        "Social media, gamen en groepsapps zijn een belangrijk onderdeel van het leven van pubers. In dit webinar leer je hoe je omgaat met de kansen én risico’s van de…",
+        "Webinar Pinnen en poen, van peuter tot puber"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol belangrijk blijf connect december direct dit drugs een eren familie februari feestdagen financiële gamen gesprek geven gevonden gezonde groepsapps helpen het hierin hoe hoogte houdt hun jaar jongeren kansen keuzes kind komen kun kunnen leer leven loes maart maken media meer meld met momenten niet nieuwsbrief omgaat onderdeel online open opvoeding ouderavond ouders over periode peuter pinnen play poen praten puber pubers risico rondom social speciaal stel swipe tot vaak vaker van volg voor vraag vrienden waarbij waarin wat webinar wereld zijn zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-online-media",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/online-media",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Mijn puber mediawijs opvoeden",
+        "Webinar: Ouderavond alcohol en de feestdagen",
+        "14 december 2026 19:30 tot 21:00",
+        "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie…",
+        "Webinar Swipe, play & Connect: ouders en pubers online",
+        "09 februari 2027 20:00 tot 21:00",
+        "Social media, gamen en groepsapps zijn een belangrijk onderdeel van het leven van pubers. In dit webinar leer je hoe je omgaat met de kansen én risico’s van de…",
+        "Webinar Pinnen en poen, van peuter tot puber"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol belangrijk blijf connect december direct dit een eren familie februari feestdagen financiële gamen gesprek geven gevonden gezonde groepsapps helpen het hierin hoe hoogte houdt hun jaar jongeren kansen keuzes kind komen kun kunnen leer leven loes maart maken media mediawijs meer meld met mijn momenten niet nieuwsbrief omgaat onderdeel online open opvoeden opvoeding ouderavond ouders over periode peuter pinnen play poen puber pubers risico rondom social speciaal stel swipe tot vaak vaker van volg voor vraag vrienden waarbij waarin wat webinar wereld zijn zocht",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-gedrag-opvoeding",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/gedrag-opvoeding",
+      "summary": "De periode rondom de feestdagen is een periode waarin jongeren vaker in aanraking kunnen komen met alcohol. Er zijn vaak meer momenten met vrienden en familie waarbij alcohol aanwezig is. Hoe kun je je kind helpen om…",
+      "segments": [
+        "Mijn puber de juiste verantwoordelijkheid geven",
+        "Mijn puber en vriendschappen",
+        "Brutaal of respectloos gedrag van je puber",
+        "Zo voer je een positief gesprek met je puber",
+        "Hoe begeleid je je kind in de puberteit?",
+        "Studiekeuze: zo begeleid je je puber naar de juiste opleiding",
+        "Mijn puber spijbelt regelmatig",
+        "Webinar: Ouderavond alcohol en de feestdagen"
+      ],
+      "terms": "2026 2027 aan aanraking aanwezig alcohol begeleid belangrijk blijf brutaal connect december direct dit een eren familie februari feestdagen financiële gamen gedrag gesprek geven gevonden gezonde groepsapps helpen het hierin hoe hoogte houdt hun jaar jongeren juiste kansen keuzes kind komen kun kunnen leer leven loes maart maken media meer meld met mijn momenten naar niet nieuwsbrief omgaat onderdeel online open opleiding opvoeding ouderavond ouders over periode peuter pinnen play poen positief puber pubers puberteit regelmatig respectloos risico rondom social speciaal spijbelt stel studiekeuze swipe tot vaak vaker van verantwoordelijkheid voer volg voor vraag vrienden vriendschappen waarbij waarin wat webinar wereld zijn zocht",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7175,6 +7106,86 @@
         "Voer positieve gesprekken met je puber. Praat over onderwerpen en gebeurtenissen die in het nieuws zijn. Vraag naar zijn of haar mening. Probeer je puber niet…"
       ],
       "terms": "aan aangemoedigd aangezien accepteren alleen alles als alsof ander anderen anders band beetje begeleid behoefte bekijken belangrijk bent betekent bewijzen bij blijf blijven brutaal consequentie daarmee dag dan dat denk denken deze die direct discussie discussiëren dit doen dreigen dus een eens eigen emoties extreem fijn gaan gaat gebeurtenissen gebrek gedrag gedragen geef geen gesprek gesprekken geven gevoel gevonden geworden goede goedkeuring goh graag grof grote haar had halen half hebben helemaal helpen helpt hem hersenen het hierbij hierdoor hiermee hij hoe hoogte horen hormonale houden hun idee ideeën indruk interessant invloed jaar jij jonge jou jouw juist jullie kalm kan kanten kennis kind kinderen komt kunnen kunt leren liegen loes logische luisteren luistert maakt maar maken manier media meer meestal meld mening meningen met minder misschien moedig moment naar neemt niet nieuws nieuwsbrief nog nou omdat onbeleefd ondergeschikt onderwerpen onenigheid ongelijk onhandig ontwikkeling ook opnieuw ouder ouders over overgang overhand overtuiging passief persoonlijk positief positieve praat praten prettig probeer puber pubers puberteit reacties reageer realiseren respect respectloos rustig rustige samen schreeuwen serieus slim snel social soms sorry standpunt steeds stel stemming stoppen taalgebruik toe tonen toont tot trekt twijfel uitdagen uitdagend uitflappen uithouden uitkomt uur vaak vallen van veel veranderen veranderingen verandert vergeet vermijd verschillende verstand verzorger verzorgers vindt voelt voer vol volg volstaat volwassene voor voorbeeldgedrag vormen vraag waardering waarom wanneer wat weet weigeren wie worden zaken zeg zelf zelfs zeuren zich zien ziet zij zijn zocht zoek zonder zou",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-ontwikkeling-hoe-werkt-het-puberbrein",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/ontwikkeling/hoe-werkt-het-puberbrein",
+      "summary": "Een grote mond, een schooltas die midden in de gang belandt, dichtslaande deuren en driftig gestamp op de trap. Maar ook: een onverwachte knuffel op een moment dat je het niet ziet aankomen. Met een puber (tiener) in…",
+      "segments": [
+        "Hoe begeleid je je kind in de puberteit?",
+        "Een grote mond, een schooltas die midden in de gang belandt, dichtslaande deuren en driftig gestamp op de trap. Maar ook: een onverwachte knuffel op een moment…",
+        "Meld je aan voor het webinar ‘Tieners en sociale druk & groepsdruk' van Tischa Neve, kinderpsycholoog en opvoedkundige. We bieden het webinar gratis aan. Dit…",
+        "Vanaf ongeveer 10 jaar kunnen kinderen gaan puberen. Dit heeft te maken met de ontwikkeling van de hersenen en hormonale veranderingen. De hersengebieden…",
+        "De voorste delen van de hersenen ontwikkelen zich pas als laatste. Deze delen zijn verantwoordelijk voor controle en planning. Dit proces loopt door tot…",
+        "Gevolgen van beslissingen overzien",
+        "Goed plannen en prioriteiten stellen",
+        "Belonen werkt beter dan straffen"
+      ],
+      "terms": "aan aanbrengen aandacht aangevallen aankomen aanrader aardig afstand allerlei als ander andere bedtijd begeleid begrijpen behoefte belandt belonen beloningen benoem bent bepalen bereikt beslissingen betekent beter bieden bij bijvoorbeeld binnenstebuiten blij blijf boek botsen brein buiten communicatie communiceren consequent contact controle daar daarom dag dan dat deel delen deuren deze dichtslaande die dingen direct dit doe doen doet door dosis driftig druk duidelijke durf dus een eenvoudige eerder eindeloos emoties erbij ergens even eén film flexibiliteit flinke fout gaan gang gebied gebieden gedrag geduld geef geen geldt gelukkiger gesprek gestamp gevoelig gevolgen gevonden gezond geïnteresseerd glimlachen goed gratis groeien groepsdruk grote hebben heeft heftig helder help helpen helpt hersenen hersengebieden hersenstichting het hetzelfde hierdoor hobby hoe hoogte hormonale hormonen houd houden huis huiswerk humor hun huub ideale iets inspelen interesses interpreteren jaar jezelf jij jonge jou jouw kan kijken kind kinderen kinderpsycholoog knikken knuffel komt krijgen kunnen kunt kwijt laat laatste lastig leeftijd leuk lichamelijke liefdevolle liefst lijkt loes loopt luistert maakt maar maken media meer meerdere meld met midden missen moedig moeilijk moeite moment mond nadenken negatieve nelis nemen neve niet nieuwe nieuws nieuwsbrief nog non omdat ongeveer ontdekken ontwikkelen ontwikkeling onverwachte onvoorspelbaar onze oogcontact ook open opvoeden opvoeding opvoedkundige ouder over overzien pas plannen planning plotseling positief positieve prioriteiten proberen proces proef programma puber puberbrein puberen pubergedrag puberhersenen pubers puberteit reageert reageren regelmatig regels rijpt samen sark schermtijd schooltas signalen simpele slaap snel social sociale soms spannend stel stellen stemmingen steun straf straffen streng structuur taken talenten tegelijk telefoon tempo tiener tieners tijd tischa tot trap tussen uitgesteld uitkomt vaak van vanaf veerkracht veranderingen verantwoordelijk verbale verkeerd verstand verwachtingen vinden vindt voelen voer vol volg volgen volledig voor voorste vraag vuilniszak waar waardoor waarmee wanneer wat webinar wees werkt willen wisselende woorden worden wordt yvonne zelf zetten zich zien ziet zijn zoals zocht zorg zorgen",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-voeding-mijn-puber-drinkt-energiedrankjes",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/voeding/mijn-puber-drinkt-energiedrankjes",
+      "summary": "Is jouw kind dol op energiedrankjes? Dan is hij of zij niet de enige. Energiedrankjes zijn enorm populair. Ze zitten bomvol calorieën en suikers. Drink je ze in combinatie met alcohol, dan kan het zelfs slecht voor je…",
+      "segments": [
+        "Water, het beste drankje dat er is",
+        "Mijn puber drinkt energiedrankjes",
+        "Is jouw kind dol op energiedrankjes? Dan is hij of zij niet de enige. Energiedrankjes zijn enorm populair. Ze zitten bomvol calorieën en suikers. Drink je ze…",
+        "Voorbeelden van energiedrankjes zijn: Red Bull, Burn, Monster, Bullit, AA Drink en Extran Energy. Er kunnen wel 7 tot 15 suikerklontjes in een flesje of blikje…",
+        "Wat doet energiedrank met je lichaam?",
+        "Door de naam van dit drankje lijkt het of je er meer energie krijgt. Maar let op! Het werkt namelijk zo: van energiedrank krijg je een stoot energie. Dat maakt…",
+        "Energiedrank, alcohol en sporten",
+        "Het combineren van energiedrankjes en alcohol is gevaarlijk. De cafeïne in energiedrank geeft je het gevoel dat je helder en wakker bent. Daardoor lijkt het…"
+      ],
+      "terms": "aan actiever alcohol alleen als alsof andere avondeten avonds beginnen ben bent beslissingen bespreek beste bij bijvoorbeeld binnenkrijgt blijf blijkt blikje bomvol bull bullit burn cafeïne calorieën combinatie combineren daardoor daarna daarover dag dan dat deze direct dit dochter doet dol door drankje drink drinken drinkt duidelijk duizeligheid duurt een effect energie energiedrank energiedrankje energiedrankjes energy enige enorm ervan extra extran flesje gaan geeft geen genoeg gevaarlijk geven gevoel gevonden gezondheid gezondheidsklachten glucuronolacton haar hartkloppingen hebben heeft helder helpen hem het hierdoor hierover hij hoe hoogte iedereen ingrediënten inspanning invloed jaar jij jonger jouw juist kan kind kom krijg krijgen krijgt kun kunnen kunt laat lang leer lees lekker let lichaam lichamelijke liever lijkt loes loop maak maakt maar manier maximum media meer meld merk merkt met mijn minder moe moedig moeilijker moet monster naam namelijk nee neemt nemen niet nieuwsbrief normaal omdat omgaan onderzoek ook over per populair praat puber reageert red risico rivm situaties slaap slaapritme slecht snelheid social soort sporten spreek stel stoffen stoot suikerklontjes suikers taurine tegen teveel tijdens tips toch tot tussen uit uitdrogen van veel veilige verkeerde vermindert verstandig verstoren vindt volg volgende voor voorbeelden vraag vragen vrienden waarmee wakker warm wat water weer weet wel welke werkt wil wilt word zeggen zeker zelf zelfs zij zijn zitten zoals zocht zoon",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-gedrag-opvoeding-hoe-begeleid-je-je-kind-in-de-puberteit",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/gedrag-opvoeding/hoe-begeleid-je-je-kind-in-de-puberteit",
+      "summary": "Soms gaat opvoeden als vanzelf en soms heb je vragen of problemen waar je wel wat hulp bij kunt gebruiken, zeker nu je kind in de puberteit zit en graag zijn of haar eigen weg kiest.",
+      "segments": [
+        "Brutaal of respectloos gedrag van je puber",
+        "Hoe begeleid je je kind in de puberteit?",
+        "Soms gaat opvoeden als vanzelf en soms heb je vragen of problemen waar je wel wat hulp bij kunt gebruiken, zeker nu je kind in de puberteit zit en graag zijn…",
+        "Luisteren, praten en onderhandelen",
+        "Kinderen die in de puberteit komen veranderen. Als ouder moet je wel mee veranderen. De relatie tussen jou en je kind verandert ook. Je kind wordt steeds…",
+        "Opvoeden met steun en aandacht",
+        "Ook al wordt je puber steeds zelfstandiger, steun van de ouders blijft zeker nodig. Probeer een evenwicht te vinden tussen controle en betrokkenheid bij je…",
+        "Geef veel positieve aandacht. Laat zien dat je echt belangstelling hebt. Probeer bijvoorbeeld korte gesprekken te voeren naar aanleiding van iets dat je zoon…"
+      ],
+      "terms": "aan aandacht aanleiding aansluit aantal aanvullen activiteiten afspraken afzetten allebei alles als alsof ander andere anders bedenk bedreigend begeleid begrijpen behoorlijk belangrijk belangrijke belangstelling bent bepaalde bepalen beslissen bespreek bespreken beste beter betrokkenheid bij bijvoorbeeld blijf blijft blijven blijvende brutaal communiceren complimenten compromis controle daar daarbij daarom dan dat denken denkt deze die dingen direct dit dochter doe doen doet door duidelijk echt een eens eigen elkaar emoties ene erg ermee ervaringen evenwicht extra fase fietsen fiona gaat gebruiken gedrag geef geeft geen geruzie gesprek gesprekken geven gevolgen gevonden gewaardeerd geweld gezin goed goede graag grenzen groter haar hand heb hebben hebt heel heftige hele hem het hier hierdoor hij hobby hoe hoeft hoogte houden houdt houvast huis hulp hun ideeën iedere iets invloed jongeren jou jouw jullie kan kans keuzes kiest kind kinderen komen korte krijgt kun kunnen kunt laat last leeftijdsfase leert leidt leren leuke leven lijkt loes loopt losmaken lossen luisteren maar maken makkelijker manier manieren media mee meer meestal meld mening meningsverschil merken met misschien moedig moet naar negatieve niet nieuwe nieuwsbrief nodig nog omgaan omgeving onderhandelen onderneem onderwerp ontdekken ontwikkelen onveilig ook opdoen opstandig opvoeden opvoeding ouder ouders over pakken partner positief positieve praat praten probeer problemen puber puberteit reageren regel regels relatie respectloos rol ruimte ruzie ruzies samen samenwerken schreeuwen sfeer sluit social soms speelt spreken steeds stel stellen stemmingswisselingen sterker steun stuur tegen thuiskomen tijdelijk tips tot tussen uit uitkomt vaak van vanzelf vast veel veilig veranderen verandert verder verschillende vertel vertelt vertrouwen video vinden vindt voed voelt voeren volg voor voorspelbaar vraag vragen vrienden vul waar waarom wat weer weg wel welke weten wil willen wilt worden wordt zeker zelf zelfbeeld zelfstandiger zelfvertrouwen zich zichzelf zien ziet zij zijn zit zocht zoon zorgen één",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-jongere-gedrag-opvoeding-zo-voer-je-een-positief-gesprek-met-je-puber",
+      "title": "Jongere",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/jongere/gedrag-opvoeding/zo-voer-je-een-positief-gesprek-met-je-puber",
+      "summary": "Pubers krijgen steeds meer eigen ideeën en willen zelf keuzes maken. Maar een puber heeft jou als ouder nog steeds hard nodig. Pubers zijn vaak onzeker, al laten ze dat niet altijd merken. Hierdoor kan het lastig zijn…",
+      "segments": [
+        "Hoe begeleid je je kind in de puberteit?",
+        "Brutaal of respectloos gedrag van je puber",
+        "Zo voer je een positief gesprek met je puber",
+        "Pubers krijgen steeds meer eigen ideeën en willen zelf keuzes maken. Maar een puber heeft jou als ouder nog steeds hard nodig. Pubers zijn vaak onzeker, al…",
+        "Meld je aan voor het webinar ‘Tieners en sociale druk & groepsdruk' van Tischa Neve, kinderpsycholoog en opvoedkundige. We bieden het webinar gratis aan. Dit…",
+        "Tip 1: Toon oprechte interesse",
+        "Luister naar wat je kind te vertellen heeft en neem hier echt de tijd voor. Komt het even niet uit? Spreek dan samen een ander moment af. Laat je puber eerst…",
+        "Maak het gesprek niet te zwaar. Een grapje of samen lachen zorgt voor ontspanning. Dit houdt het contact luchtig en positief."
+      ],
+      "terms": "aan aandacht aangevallen aanval adviezen afhaken afkeuren afspraken afwijzing alles als altijd ander band bedenk begeleid begin belangrijk benoem bent bespreek bespreken beter bieden bij bijvoorbeeld blijf blijven boodschap boodschappen brutaal communiceren complimenten contact controle dan dat deelt denken dingen direct dit doen druk duidelijke dwars echt een eens eerst effectiever eigen elkaar ergens even eén focus formuleer gaan gaat gebruik gebruiken gedrag geef geen gespannen gesprek gevoelens gevonden gezeur goed grapje gratis groepsdruk haar hand hard hebben hebt heeft helpt hen het hier hierdoor hoe hoogte houdt hun ideeën iets informatie interesse jij jou juist jullie kamer kan keer keuzes kind kinderpsycholoog klinkt komen komt krijgen kruisverhoor kwetsende laat laatste lachen lastig laten later leuke loes loopt luchtig luister luisteren lukt maak maar maken makkelijker media mee meer meerdere meld mening merk merken met minstens moment mét naar neem neve niet nieuwsbrief nodig nodigt nog omdat onderwerp onderwerpen ontspanning onze onzeker ook oplossing oplossingen oprechte opties opvoedkundige ouder over pauze per persoonlijk persoonlijke plaats positief positieve praten preek puber pubers puberteit reageert reageren regels respectloos rommelige rustig rustige samen sfeer slordig snel social sociale soms spanning spreek steeds stel straf tegelijk terug terugtrekt thuis thuiskomen tieners tijd tip tips tischa toon tégen uit uitkomt uitpraten vaak van vast veel verhaal versterken vertellen verwijt verzetten voelen voelt voer volg volgen voor voordat voorkomt voorwaarden vraag vragen waar waardeert waardoor wanneer wat webinar weer weet welke wens werkt weten wie wil willen wilt woorden wordt worstelen zakgeld zal zeg zegt zelf zich zie zijn zitten zoals zocht zoek zonder zorgen zorgt zwaar één",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7269,7 +7280,7 @@
         "Naam (dit mag een fictieve naam of alias zijn)",
         "Wanneer je je aanmeldt voor de nieuwsbrief, registreren wij alleen de naam (dit mag een fictieve naam of alias zijn), het mailadres, de gemeentenaam en de…"
       ],
-      "terms": "1400 2026 7500 aan aangewakkerd aanmeldformulier aanmelding aanmeldt aanraking aantal aanwezig adviseren afloop afstemmen alcohol algemene alias alleen altijd andere artikel automatisch avg basis behouden bekijken beleid beleidsmatige beleidsrapportages beperkte bereik beschermen bescherming betreffende betrekking betrokken beveiligd beveiliging beveiligingsmaatregelen bevestigen bewaard bij bijeenkomst bijeenkomsten bijvoorbeeld binnen blijft controle corrigeren cursus cursussen daarna dag dagen december delen derden desbetreffende deze die dien dient direct dit doeleinden door dus een enschede ervaringen evaluatie evaluatieformulier expliciet externe familie fantasie feestdagen fictieve fijne geanonimiseerde gebruik gebruikt gegeven gegevens gegevensbescherming gemeenten gemeentenaam georganiseerd gepubliceerd gestimuleerd gesubsidieerde geval geven gezellige gezonde ggd goed grote hand hebt hecht helpen hengelo herinneringsmails het hier hierdoor hierin hierna hiervan hoe houden indienen informatie informatiebijeenkomsten informeert ingeschakeld inhoud inschrijving interesses inzage inzicht jaar javascript jongeren joomla jou jouw kader kerst keuzes kind kindcafé kinderen kliks knutselen komen kun kunnen kunt laten lid link locatiegegevens loes maand maanden maatregelen mag mail mailadres maken meer meest met mogelijk momenten motoriek naam naar naderen nemen niet nieuwsbrief nieuwsbrieven noodzakelijk omgaan onderdeel ongeautoriseerde onjuiste onrechtmatige ons ontmoeten ontvangen ontvangst opgeslagen opgesteld opslag opvragen organisatorische ouder ouderavond ouders out over overeenstemming passen passende per periode periodieke persoonsgegevens platforms plek postadres postbus praktische presentator privacy privacyverklaring privacyvoorwaarden pro raadplegen rapportage reageren recente recht rechten rechtsgrond rectificatie regelmatig registreren rondom rsevents samentwente spambots speciaal statistieken statistische sturen sub systeem systemen technische tegen teken tenzij toegang toestemming tot trekken twente uit uiterlijk uitsluitend uitvoering vaak vaker van vanuit verantwoordelijke verklaring verlies verordening versie versleutelde versturen vertrouwelijkheid verwerken verwerking verwerkingsverantwoordelijke verwijderd verwijdering verzenden verzoek verzoeken via volgende voor voorbeelden vrienden vul waar waarbij waarde waarin wanneer webinar webinargeek website welke wij wijzigingen wilt worden wordt www zelf zijn zoals zoom",
+      "terms": "1400 2026 7500 aan aangewakkerd aanmeldformulier aanmelding aanmeldt aantal adviseren afloop afstemmen algemene alias alleen altijd andere artikel automatisch avg baby basis behouden bekijken beleid beleidsmatige beleidsrapportages beperkte bereik beschermen bescherming betreffende betrekking betrokken beveiligd beveiliging beveiligingsmaatregelen bevestigen bewaard bij bijeenkomst bijeenkomsten bijvoorbeeld binnen blijft borstvoeding controle corrigeren cursus cursussen daarna dag dagen dat december delen derden desbetreffende deze die dien dient direct dit doeleinden doet door dus een enschede ervaring ervaringen evaluatie evaluatieformulier expliciet externe fantasie feestdagen fictieve fijne geanonimiseerde gebruik gebruikt gegeven gegevens gegevensbescherming gemeenten gemeentenaam georganiseerd gepubliceerd gestimuleerd gesubsidieerde geval geven gezellige ggd goed goede grote hand hebt hecht hengelo herinneringsmails het hier hierdoor hierin hierna hiervan hoe houden indienen informatie informatiebijeenkomsten informeert ingeschakeld inhoud inschrijving interesses inzage inzicht javascript joomla jou jouw kader kans kerst kindcafé kinderen kliks knutselen kunnen kunt lactatiekundige laten leren lid link locatiegegevens loes maand maanden maatregelen mag mail mailadres meest met moet mogelijk motoriek naam naar naderen nemen niet nieuwsbrief nieuwsbrieven noodzakelijk omgaan onderdeel ongeautoriseerde onjuiste onrechtmatige ons ontmoeten ontvangen ontvangst opgeslagen opgesteld opslag opvragen organisatorische ouder ouders out over overeenstemming passen passende per periodieke persoonsgegevens platforms plek positieve postadres postbus praktische presentator privacy privacyverklaring privacyvoorwaarden pro proces raadplegen rapportage reageren recente recht rechten rechtsgrond rectificatie regelmatig registreren rsevents samen samentwente spambots statistieken statistische sturen sub systeem systemen technische tegen teken tenzij toegang toestemming tot trekken twente uit uiterlijk uitsluitend uitvoering van vanuit verantwoordelijke vergroot verklaring verlies verordening versie versleutelde versturen vertelt vertrouwelijkheid verwerken verwerking verwerkingsverantwoordelijke verwijderd verwijdering verzenden verzoek verzoeken via volgende voor voorbeelden voorbereiding vul waar waarde waarin wanneer webinar webinargeek website welke wij wijzigingen wilt worden wordt www zelf zijn zoals zoom",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7309,7 +7320,7 @@
         "Je kunt geen rechten ontlenen aan deze website. Loes sluit alle aansprakelijkheid uit voor enigerlei directe of indirecte schade van welke aard dan ook die…",
         "Knutselen in het teken van Kerst"
       ],
-      "terms": "2026 aan aandacht aangewakkerd aanraking aansprakelijkheid aanwezig aard actueel alcohol alle als andere apotheek archiefweb arts behalve behandeling bekijken belangrijk beschouwd best besteden beveiligd bezoekersaantallen bij bijvoorbeeld bron commerciële consult contact cookies daarom dan dat december delen deze die dient digitale directe dit doeleinden doen door dus een eerder eigen enig enigerlei enschede ervaringen familie fantasie feestdagen fijne foto fout gaan gebeurt gebruik geen gestimuleerd gezellige gezonde gezondheid goed hebben helpen hengelo hergebruiken het hierin hoe houden houdt iets indirecte informatie ingeschakeld jaar javascript jongeren jouw juist kan kerst keuzes kind kindcafé kinderen knutselen komen kun kunnen kunt laten loes mag mailadres maken medicijnen meer mensen met meten mogelijk momenten motoriek naderen neem niet nieuwsberichten ons ontlenen ontmoeten onze ook opzicht oude ouder ouderavond ouders over periode plaatsen plaatst plek rechten risico rondom schade schriftelijke site sluit soms spambots speciaal stond suggesties tegen teken teksten toch toegang toegankelijkheid toestemming tot twente twijfel uit uitdrukkelijke uiteraard vaak vaccinaties vaker van veel verband verbeteringen verder vermeld vervanging via vind vinden voor voortvloeit vrienden waar waarbij waarin webinar website wel welke welkom werken wij worden wordt zijn",
+      "terms": "2026 aan aandacht aangewakkerd aansprakelijkheid aard actueel alle als andere apotheek archiefweb arts baby behalve behandeling bekijken belangrijk beschouwd best besteden beveiligd bezoekersaantallen bij bijvoorbeeld borstvoeding bron commerciële consult contact cookies daarom dan dat december delen deze die dient digitale directe dit doeleinden doen doet door dus een eerder eigen enig enigerlei enschede ervaring ervaringen fantasie feestdagen fijne foto fout gaan gebeurt gebruik geen gestimuleerd geven gezellige gezondheid goed goede hebben hengelo hergebruiken het hoe houden houdt iets indirecte informatie ingeschakeld javascript jou jouw juist kan kans kerst kindcafé kinderen knutselen kunnen kunt lactatiekundige laten leren loes mag mailadres medicijnen mensen met meten moet mogelijk motoriek naderen neem niet nieuwsberichten ons ontlenen ontmoeten onze ook opzicht oude ouder ouders over plaatsen plaatst plek positieve proces rechten risico samen schade schriftelijke site sluit soms spambots stond suggesties tegen teken teksten toch toegang toegankelijkheid toestemming tot twente twijfel uit uitdrukkelijke uiteraard vaccinaties van veel verband verbeteringen verder vergroot vermeld vertelt vervanging via vind vinden voor voorbereiding voortvloeit waar website wel welke welkom werken wij worden wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7329,7 +7340,7 @@
         "09 december 2026 10:00 tot 11:30",
         "Het ouder- en kindcafé in Hengelo is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…"
       ],
-      "terms": "2026 aan aandacht aangewakkerd aanraking aanwezig alcohol andere bekijk bekijken belangrijk besteden beveiligd contact daarom dan dat december delen dient digitale dit door dus een enschede ervaringen familie fantasie feestdagen fijne gebruiksvriendelijkheid gestimuleerd gezellige gezonde graag hebben helpen hengelo het hierin hoe horen informatie ingeschakeld jaar javascript jongeren kerst keuzes kind kindcafé kinderen knutselen komen kun kunnen kunt loop mailadres maken meer mensen met mogelijk momenten motoriek naderen neem ons ontmoeten onze ouder ouderavond ouders periode plek rondom site spambots speciaal tegen teken toegang toegankelijkheid toegankelijkheidsprobleem toegankelijkheidsrapport tot vaak vaker van veel via vindbaarheid vinden voor vrienden waar waarbij waarin webinar wij wordt zijn",
+      "terms": "2026 aan aandacht aangewakkerd andere baby bekijk bekijken belangrijk besteden beveiligd borstvoeding contact daarom dan dat december delen dient digitale dit doet door dus een enschede ervaring ervaringen fantasie feestdagen fijne gebruiksvriendelijkheid gestimuleerd geven gezellige goede graag hebben hengelo het hoe horen informatie ingeschakeld javascript jou kans kerst kindcafé kinderen knutselen kunt lactatiekundige leren loop mailadres mensen met moet mogelijk motoriek naderen neem ons ontmoeten onze ouder ouders plek positieve proces samen site spambots tegen teken toegang toegankelijkheid toegankelijkheidsprobleem toegankelijkheidsrapport tot van veel vergroot vertelt via vindbaarheid vinden voor voorbereiding waar wij wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7350,6 +7361,26 @@
         "08 december 2026 10:00 tot 11:30"
       ],
       "terms": "2026 2027 aan aangewakkerd als andere angstig baby bij bijten bijvoorbeeld blijf dat december delen direct doen door dreigt driftbuien dus een eens ehbo enschede ervaringen fantasie feestdagen fijne gestimuleerd gevonden gezellige handelen heeft hengelo het hoe hoogte houd januari jij jouw kerst kind kindcafé kinderen knutselen kunt loes maak media meld mijn moet motoriek naderen niet nieuwe nieuwsbrief omgeving ontmoeten ouder ouders peuter plek social stel stikken teken thuis tot van veilig veilige vertelt volg voor voorbereiden vraag waar wat water weet wegga wel wil wond wordt zelfstandiger zeuren zocht zorgt",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-loes-nl-informatie-en-tips-peuter",
+      "title": "Peuter",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/peuter",
+      "summary": "Je peuter ontdekt de wereld én zijn of haar eigen wil. Dat is soms om te lachen en soms om gek van te worden. Met de juiste steun en informatie gaan jullie deze ontdekkingsreis vol vertrouwen aan. Over zindelijkheid,…",
+      "segments": [
+        "'Zelf doen!' en 'Nee!' – welkom in de peuterfase",
+        "Je peuter ontdekt de wereld én zijn of haar eigen wil. Dat is soms om te lachen en soms om gek van te worden. Met de juiste steun en informatie gaan jullie…",
+        "Overstuur en ontroostbaar wakker worden",
+        "Mijn peuter heeft waterpokken of de 5e of 6e ziekte",
+        "Mijn kind ademt door de mond in plaats van door de neus",
+        "Mijn peuter friemelt aan zijn of haar geslachtsdelen",
+        "Naar school, maar nog niet zindelijk",
+        "Knutselen in het teken van Kerst"
+      ],
+      "terms": "2026 2027 aan aangewakkerd ademt afhankelijk afwijkt allemaal alles als andere anders betekent bezig bijna bijvoorbeeld consultatiebureau cyberpesten daartussenin dan dat december delen deze dingen doen doet door doorgegeven doorhebt dreigt driftbuien dus een eerder eet eetgedrag eetstoornis ehbo eigen emmanuel ene enschede enzovoort erover ervaringen estafette eten fantasie feestdagen feestjes fijne friemelt gaan gebeurt gek gelukkig geoliede geslachtsdelen gestimuleerd gewicht gewone gezellige gezelligheid goed grenzen haar handelen heeft help helpen hengelo het hij hoe iets ineens informatie intocht januari jij jou juiste jullie kerst kind kindcafé kinderen knutselen komt korte kunt lach lachen land lekker lichaam luide maak maaltijden maar magische meld mensje merk merken met meteen mijn misschien moet mond motoriek naar naderen nee neus niet nieuwsbrief nog nogal normaal ode oksels omgeving onder ontdek ontdekkingsreis ontdekt ontmoeten ontroostbaar ontspannen ook opmerkzaam ouder ouders over overslaat overstuur paniek periode peuter peuterfase plaats plek praten professional registreert scheet schoen school sinterklaas sinterklaasjournaal snel snotje soepel soms soort spannende spanning stellen steun stiekeme stikken stokje surprises teken terechtkomt thuis tijd toch tot van veel veilige vel veranderingen verloskundige vertelt vertrouwen vol volledig voor vreemde vrij waar waarbij wakker wat waterpokken weer weet welkom wereld wil wond worden wordt wow zeker zelf zetten ziekte zijn zindelijk zindelijkheid zit zorg zorgen zorgt zorgverleners zwanger zweetplekken",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -7493,6 +7524,26 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
+      "id": "web-https-loes-nl-informatie-en-tips-peuter-gedrag-opvoeding-mijn-peuter-wil-niet-dat-ik-wegga",
+      "title": "Peuter",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/informatie-en-tips/peuter/gedrag-opvoeding/mijn-peuter-wil-niet-dat-ik-wegga",
+      "summary": "Herken je dat? Je staat op het punt om weg te gaan bij het kinderdagverblijf of de peuterspeelzaal en je peuter vindt dat moeilijk. Soms snapt een jonge peuter nog niet dat papa of mama gewoon weer terugkomt. Gelukkig…",
+      "segments": [
+        "Is jouw kind wel eens angstig?",
+        "Mijn peuter wil niet dat ik wegga",
+        "Herken je dat? Je staat op het punt om weg te gaan bij het kinderdagverblijf of de peuterspeelzaal en je peuter vindt dat moeilijk. Soms snapt een jonge peuter…",
+        "Is het normaal dat mijn kind zo reageert?",
+        "Een kind kan op verschillende manieren reageren als papa of mama weggaat. Je kind:",
+        "Dit is normaal gedrag. Het past bij hoe je kind zich sociaal en emotioneel ontwikkelt. Vaak gaat de verlatingsangst vanzelf weer over. Is je kind gewend aan de…",
+        "Als je de kamer moet verlaten, wacht dan en kijk of je kind je wil volgen. Je kunt met je peuter blijven praten, zodat hij of zij hoort dat je in de buurt…",
+        "Geef je kind de mogelijkheid om te wennen aan de omgeving, de oppas en andere nieuwe dingen. Blijf in de buurt en maak een praatje met de oppas. Neem de tijd…"
+      ],
+      "terms": "aan aandacht afscheid als altijd andere angst angstig bang beetje begint begrijpen belofte benoem bent beter biedt bij bijvoorbeeld blijf blijven boos buurt daar dan dat dingen direct dit doet door duidelijk dus duurt echt een eens emoties emotioneel ervoor even gaan gaat gebeuren gedrag geef geeft geen geldt gelukkig geven gevoelens gevonden gewend gewoon gewoonte goed goedkomt groter haal haar hebt heeft helpen hem herken het hetzelfde hier hij hoe hoogte hoort hou houvast huilen jij jonge jouw juist kalm kamer kan kijk kind kinderdagverblijf kinderen kindje kletsen knuffel kom komt kort kunnen kunt laat langer leert lees leidster lief loes lunch maak makkelijker mama manieren media mee meer meld mensen merken met middagdutje mijn moeilijk moeite moet mogelijkheid moment naar neem niet nieuwe nieuws nieuwsbrief noem nog normaal omgaan omgeving onder ontwikkelt onzeker ook ophalen opmerkt oppas opvoedtips ouders over papa past peuter peuters peuterspeelzaal positief praatje praten punt raam reageer reageert reageren ruimte rustig serieus snapt sneller sociaal social soms staat steeds stel tegen terugkomt tijd tijdstippen troost troosten uit uitdagingen uur vaak van vanzelf vaste veel veilig verdrietig verlaten verlatingsangst verschillende vertel vertrek vertrekken vertrouwder vertrouwen vindt vlak voelen voelt volg volgen voor voorkom vraag wacht wanneer want wat weer weet weg wegga weggaat wel wennen werkt wil worden wordt zeg zeggen zegt zich zie zien zij zijn zocht zodat zonder zorgt zwaai",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "web-https-loes-nl-informatie-en-tips-peuter-gedrag-opvoeding-zeuren-bijten-en-driftbuien",
       "title": "Peuter",
       "source": "LOES",
@@ -7589,7 +7640,7 @@
         "08 december 2026 10:00 tot 11:30",
         "Het ouder- en kindcafé in Enschede is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Door te knutselen…"
       ],
-      "terms": "2026 aan aanbod aangewakkerd aanpak aanraking aanstaande aanvragen aanwezig alcohol andere biedt bijeenkomst bijvoorbeeld coördinatoren daarvan december delen die door dus een eigen enschede ervaringen familie fantasie feestdagen fijne gestimuleerd gezellige gezonde gratis helpen hengelo het hierin hoe inloggen jaar jongeren kerst keuzes kind kindcafé kinderdagopvang kinderen knutselen komen kun kunnen kunt locatie loes maken meer met momenten motoriek naderen ondersteuning ontmoeten ook opent opvoedingsvraagstukken opvoedzaken organisaties orthopedagoog ouder ouderavond ouders over periode plek professionals rondom scholen sharepoint sparren speciaal specifieke teken tot twente vaak vaker van voor vrienden waar waarbij waarin webinar werken werkzaam wordt zijn",
+      "terms": "2026 aan aanbod aangewakkerd aanpak aanstaande aanvragen andere baby biedt bijeenkomst bijvoorbeeld borstvoeding coördinatoren daarvan dat december delen die dit doet door dus een eigen enschede ervaring ervaringen fantasie feestdagen fijne gestimuleerd geven gezellige goede gratis hengelo het hoe inloggen jou kans kerst kindcafé kinderdagopvang kinderen knutselen kunnen kunt lactatiekundige leren locatie loes met moet motoriek naderen ondersteuning ontmoeten ook opent opvoedingsvraagstukken opvoedzaken organisaties orthopedagoog ouder ouders over plek positieve proces professionals samen scholen sharepoint sparren specifieke teken tot twente van vergroot vertelt voor voorbereiding waar werken werkzaam wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -9736,9 +9787,10 @@
         "21 december 2026 - 09:00 tot 17:00",
         "Schoolbasketbaltoernooi december 2026",
         "Pathmos Beweegt: een dag vol beweging, verbinding en plezier!",
-        "MIX! Markten op het voortgezet onderwijs!"
+        "MIX! Markten op het voortgezet onderwijs!",
+        "13 januari 2027 - 15:00 tot 17:00 - Speeltuin Tuindorp, Vlierstraat 65"
       ],
-      "terms": "2026 beweegt beweging dag december een het kerstvakantie markten met mix onderwijs pathmos plezier schoolbasketbaltoernooi sportaal sportieve tot verbinding vol voortgezet",
+      "terms": "2026 2027 beweegt beweging dag december een het januari kerstvakantie markten met mix onderwijs pathmos plezier schoolbasketbaltoernooi speeltuin sportaal sportieve tot tuindorp verbinding vlierstraat vol voortgezet",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -9778,7 +9830,7 @@
         "21 december 2026 - 09:00 tot 17:00",
         "Schoolbasketbaltoernooi december 2026"
       ],
-      "terms": "2026 aan alle alleen alles als bedankt beleven beter betrokkenen beweegt beweging bezig bijzonders blije bouwen brengen bruist buurtbewoners contacten creatief daar dag dan dansen december deze die doen door drinken een einde elkaar eten fijne gelachen gemaakt genoten gevoel gevuld gezellige gezelligheid gezichten gratis groeit hebben herfstdag het hoe huis iets jong juist kennen kerstvakantie kickboksen kinderen komen konden lekker leren leuke liep maakten markten meegedaan meer met mix moment momenten mooi mooie naar nieuwe nog onderwijs ontmoeten ontmoetingen ontstaan ook opkomst opnieuw oud partners pathmos plein plezier prachtige saamhorigheid samen samenkwamen schoolbasketbaltoernooi sfeer spelen sportaal sportieve sterke ten tijdens toen tot vakantie van veel verbinding verbonden vertrekken voetballen vol volop voor voortgezet vrijwilligers vrolijke waarop want was wat werd wijk wijkbewoners zagen zien zijn zorgde",
+      "terms": "2026 2027 aan alle alleen alles als bedankt beleven beter betrokkenen beweegt beweging bezig bijzonders blije bouwen brengen bruist buurtbewoners contacten creatief daar dag dan dansen december deze die doen door drinken een einde elkaar eten fijne gelachen gemaakt genoten gevoel gevuld gezellige gezelligheid gezichten gratis groeit hebben herfstdag het hoe huis iets januari jong juist kennen kerstvakantie kickboksen kinderen komen konden lekker leren leuke liep maakten markten meegedaan meer met mix moment momenten mooi mooie naar nieuwe nog onderwijs ontmoeten ontmoetingen ontstaan ook opkomst opnieuw oud partners pathmos plein plezier prachtige saamhorigheid samen samenkwamen schoolbasketbaltoernooi sfeer speeltuin spelen sportaal sportieve sterke ten tijdens toen tot tuindorp vakantie van veel verbinding verbonden vertrekken vlierstraat voetballen vol volop voor voortgezet vrijwilligers vrolijke waarop want was wat werd wijk wijkbewoners zagen zien zijn zorgde",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -9814,7 +9866,7 @@
         "Schoolbasketbaltoernooi december 2026",
         "Pathmos Beweegt: een dag vol beweging, verbinding en plezier!"
       ],
-      "terms": "2026 alles aquadrome bereikbaar betekenen bevorderen beweegt bewegen beweging bij dag dat december delen diekman een enschede enthousiasme ervaring faciliteert geloven gesloten gezonde gezondheid het hier iedereen impact inwoners jij jouw juli kennis kerstvakantie kom kracht kun kunnen leefstijl lees maatschappelijke maken markten mensen met mix moet nieuwe onderwijs onze over pathmos plezier plezierig samen schoolbasketbaltoernooi scoren sinds slagman sport sportaal sporten sportief sportieve sportverenigingen stimuleert toegankelijk tot van veel veilig verbinden verbinding vereniging vol voor voortgezet wat welkom wij willen zijn zwembad zwembaden zwemmen",
+      "terms": "2026 2027 alles aquadrome bereikbaar betekenen bevorderen beweegt bewegen beweging bij dag dat december delen diekman een enschede enthousiasme ervaring faciliteert geloven gesloten gezonde gezondheid het hier iedereen impact inwoners januari jij jouw juli kennis kerstvakantie kom kracht kun kunnen leefstijl lees maatschappelijke maken markten mensen met mix moet nieuwe onderwijs onze over pathmos plezier plezierig samen schoolbasketbaltoernooi scoren sinds slagman speeltuin sport sportaal sporten sportief sportieve sportverenigingen stimuleert toegankelijk tot tuindorp van veel veilig verbinden verbinding vereniging vlierstraat vol voor voortgezet wat welkom wij willen zijn zwembad zwembaden zwemmen",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -9957,7 +10009,7 @@
         "In onze zwembad kun je sporten en ontspannen. Van zwemlessen, baanzwemmen tot recreatief zwemmen: er is voor iedereen een passend moment in het water.",
         "Bekijk al het nieuws en alle activiteiten van Sportaal voor de inwoners van Enschede."
       ],
-      "terms": "2026 aan aanbieden achtergrond actief actieve activiteiten alle als altijd baanzwemmen bekijk bevorderen beweeggroepen beweegmakelaars beweegt bewegen beweging bij blijven creatief dag dagelijks dan december dichtbij doel een enschede ernaar faciliteiten fietscursussen gaat gebied gezond gezonde gezonder hebben helpen het iedere iedereen inwoners jou kerstvakantie kinderen komen kun lang leefstijl leefstijlgesprekken leeftijd leven maken markten met mix mogelijkheden moment nieuws ondersteunen onderwijs ongeacht ons ontdek ontspannen onze passend past pathmos play plezier programma projecten recreatief samen schoolbasketbaltoernooi senioren sjors spel sport sportaal sporten sportief sportieve sportniveau stad stimuleren streven team toegankelijk tot vaardig valpreventie van verbinding verder vitaler vol volwassenen voor voortgezet waardevolle wat water werken zet zetten zich zoals zwembad zwemfaciliteiten zwemlessen zwemmen",
+      "terms": "2026 2027 aan aanbieden achtergrond actief actieve activiteiten alle als altijd baanzwemmen bekijk bevorderen beweeggroepen beweegmakelaars beweegt bewegen beweging bij blijven creatief dag dagelijks dan december dichtbij doel een enschede ernaar faciliteiten fietscursussen gaat gebied gezond gezonde gezonder hebben helpen het iedere iedereen inwoners januari jou kerstvakantie kinderen komen kun lang leefstijl leefstijlgesprekken leeftijd leven maken markten met mix mogelijkheden moment nieuws ondersteunen onderwijs ongeacht ons ontdek ontspannen onze passend past pathmos play plezier programma projecten recreatief samen schoolbasketbaltoernooi senioren sjors speeltuin spel sport sportaal sporten sportief sportieve sportniveau stad stimuleren streven team toegankelijk tot tuindorp vaardig valpreventie van verbinding verder vitaler vlierstraat vol volwassenen voor voortgezet waardevolle wat water werken zet zetten zich zoals zwembad zwemfaciliteiten zwemlessen zwemmen",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -10269,11 +10321,11 @@
         "Broodje van de week 30-11 t/m 03-12 Broodje uitsmijter ham/kaas",
         "Broodje van de week 07-12 t/m 10-12 2 plakken oerbrood met 2 kroketten en garnituur",
         "Broodje van de week 14-12 t/m 17-12 Broodje zuurkool met worst of broodje worst",
-        "Maandag 30-11-2026 Soep: Zachte herfstsoep met spitskool en pastinaak Hoofdgerecht: Rijst met gesmoorde spitskool en kip",
         "Dinsdag 01-12 -2026 Soep: Linzensoep Hoofdgerecht : Javaanse kip met rijst en snijbonen en zure komkommer",
-        "Donderdag 03-12-2026 Soep: Uiensoep Hoofdgerecht : Humkes maaltijdsoep"
+        "Donderdag 03-12-2026 Soep: Uiensoep Hoofdgerecht : Humkes maaltijdsoep",
+        "Maandag 07-12-2026 Soep: Goulashsoep met kip Hoofdgerecht: Hollandse friet met 2 kroketten, salade, en rundsalade"
       ],
-      "terms": "2026 avond bakken basilicum beien broccoli broccolisoep broodje champignonsoep chili chineze combi dag deals dinsdag donderdag friet garnituur geen gehakt gerookte gesloten gesmoorde gewokte goulashsoep groentesoep ham herfstsoep hollandse hoofdgerecht humkes javaanse kaas kip komkommer kroketten linzensoep lorraine lunch maaltijd maaltijdsoep maandag maasdammerkaas met oerbrood oliebollen ook pastinaak pesto plakken quiche rijst rundsalade salade scharrelkip snijbonen soep spekjes spinazie spitskool spruitjes stamppot sweet tomaten tomatensoep uiensoep uitsmijter van verhuurd voor week worst zachte zure zuurkool",
+      "terms": "2026 avond avonds beien broccoli broccolisoep broodje champignonsoep chili chineze combi dag deals diner dinsdag donderdag drinken een friet garnituur gebakken geen gehakt gemarineerde geopend gerookte gesloten gewokte gezellig goulashsoep groentemix groentesoep ham het hollandse hoofdgerecht humkes javaanse kaas kip koffie komen komkommer kop kopen kopje kroketten kun linzensoep lorraine lunch maaltijd maaltijdsoep maandag maasdammerkaas met oerbrood oliebollen ook plakken quiche rijst rundsalade salade snijbonen soep spekjes spruitjes stamppot sweet thee tomaten tomatensoep uiensoep uitsmijter van vers voor week wel worst zure zuurkool",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
