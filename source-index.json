@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "note": "Periodieke publieke bronindex; gegevens kunnen wijzigen.",
   "items": [
     {
@@ -24,13 +24,13 @@
       "summary": "Je ziet ons overal in Enschede. We organiseren kriskras door de stad allerlei activiteiten. Juist omdat we erop gericht zijn mensen te verbinden, creëren we ontmoetingsplekken. Het liefste dichtbij jouw huis. We willen…",
       "segments": [
         "Je ziet ons overal in Enschede. We organiseren kriskras door de stad allerlei activiteiten. Juist omdat we erop gericht zijn mensen te verbinden, creëren we…",
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Bonhoeffer College & het Stedelijk Alpha Maandag, dinsdag, donderdag en vrijdag van 14.00 - 16.00 uur.",
-        "Maandag en vrijdag van 14.30 - 16.30 uur.",
-        "Woensdag en vrijdag van 12.45 tot 14.45 uur.",
-        "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Vrijdag van 15.30 - 17.00 uur.",
-        "Iedere vrijdag van 12.00 tot 16.00 uur"
+        "Maandag van 19.00 - 20.30 uur.",
+        "Maandag 13.30-16.00 uur en dinsdag en donderdag van 9.30 - 12.00 uur.",
+        "Maandag van 10.00-11.45 uur. Donderdag van 10.00-11.45 uur.",
+        "Maandag van 19.00-21.00 uur.",
+        "Maandag van 17.00 - 19.00 uur.",
+        "Maandag van 19.00 - 21.00 uur.",
+        "Maandag en donderdag van 14.30 - 16.30 uur."
       ],
       "terms": "activiteiten alle allerlei alpha bijeenkomst blij bonhoeffer college creëren dat dichtbij die dinsdag donderdag door een enschede erop gericht gezamenlijke hebben het huis iedere inloop jonge jouw juist kompas kriskras liefste lijsterstraat maandag meedoen mensen moeders nije noordhollandstraat omdat ons ontmoetingsgroep ontmoetingsplekken organiseren overal pro spreken stad stedelijk terphoes tot turks uur van verbinden voor vooral vrijdag vrouwen waar wanneer willen woensdag woensdagmiddag wordt ziet zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
@@ -350,21 +350,23 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-470-huiskamer-obs-de-spinner",
-      "title": "Huiskamer OBS de Spinner",
+      "id": "web-https-www-alifa-nl-activiteit-448-huiskamer-bonhoeffer-geessinkweg",
+      "title": "Huiskamer Bonhoeffer Geessinkweg",
       "source": "Alifa",
       "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/470/huiskamer-obs-de-spinner",
-      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van OBS de Spinner. Deze huiskamer is speciaal voor leerlingen uit groep 6, 7 en 8. In de huiskamer kun je lekker…",
+      "url": "https://www.alifa.nl/activiteit/448/huiskamer-bonhoeffer-geessinkweg",
+      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Bonhoeffer college. In de huiskamer kun je lekker komen chillen, gamen, praten of nog even bezig met…",
       "segments": [
-        "Woensdag en vrijdag van 12.45 tot 14.45 uur.",
-        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van OBS de Spinner. Deze huiskamer is speciaal voor…",
+        "Huiskamer Bonhoeffer Geessinkweg",
+        "Maandag en donderdag van 14.00 - 15.30 uur.",
+        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Bonhoeffer college. In de huiskamer kun je…",
         "De huiskamer is geheel vrijblijvend en kost je niks!",
-        "Waar? De Huiskamer, OBS de spinner.",
-        "Wanneer? Elke woensdag en vrijdag van 12.45 tot 14.45 uur.",
+        "Waar? De Huiskamer, Bonhoeffer College Geesinkweg.",
+        "Wanneer? Elke maandag en donderdag van 14.00 tot 15.30.",
+        "Voor meer informatie kun je contact opzoeken met Anouk ( [contactgegevens bij bron] )",
         "Er zijn geen activiteiten gevonden."
       ],
-      "terms": "aanwezig activiteiten altijd bezig bij blijven chillen dan deze een eens elke even gaan gamen geen geheel gevonden groep hangen heb huis huiskamer jongerenwerker kan kom komen kost kun langs leerlingen lekker met naar niks nog obs ook praten school schoolwerk speciaal spinner terecht tot uit uur van voor vooral vrijblijvend vrijdag waar wanneer woensdag zijn zin zit",
+      "terms": "aanwezig activiteiten altijd anouk bezig bij blijven bonhoeffer bron chillen college contact contactgegevens dan donderdag een eens elke even gaan gamen geen geesinkweg geessinkweg geheel gevonden hangen heb het huis huiskamer informatie jongerenwerker kan kom komen kost kun langs lekker maandag meer met naar niks nog ook opzoeken praten school schoolwerk terecht tot uur van voor vooral vrijblijvend waar wanneer zijn zin zit",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -379,6 +381,26 @@
       ],
       "terms": "Alifa Huiskamer Stedelijk Diekman Jongerenhuiskamer voor ontmoeting en laagdrempelig contact. jeugd ['jeugd', 'activiteit', 'inloop', 'taal', 'jongeren'] ['jeugd']",
       "caution": "Controleer voorwaarden bij de aanbieder."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-294-huiskamer-stedelijk-diekman",
+      "title": "Huiskamer Stedelijk Diekman",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/294/huiskamer-stedelijk-diekman",
+      "summary": "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Stedelijk Diekman. In de huiskamer kun je lekker komen chillen, gamen, praten of nog even bezig met…",
+      "segments": [
+        "Maandag en donderdag van 14.30 - 16.30 uur.",
+        "Heb je na school nog geen zin om naar huis te gaan? Dan kun je nog even blijven hangen in de huiskamer van het Stedelijk Diekman. In de huiskamer kun je lekker…",
+        "De huiskamer is geheel vrijblijvend en kost je niks!",
+        "Waar? De Huiskamer, Het Stedelijk Diekman",
+        "Wanneer? Elke maandag en donderdag van 14.30 tot 16.30 uur.",
+        "Voor meer informatie kun je contact opzoeken met Quirijn:",
+        "06-59 82 30 39 [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "aanwezig activiteiten altijd bezig bij blijven bron chillen contact contactgegevens dan diekman donderdag een eens elke even gaan gamen geen geheel gevonden hangen heb het huis huiskamer informatie jongerenwerker kan kom komen kost kun langs lekker maandag meer met naar niks nog ook opzoeken praten quirijn school schoolwerk stedelijk terecht tot uur van voor vooral vrijblijvend waar wanneer zijn zin zit",
+      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-extra-20261002-alifa-huiskamer-wethouder-beverstraat",
@@ -530,6 +552,25 @@
       "caution": "Controleer het programma bij de uitvoerder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-293-jongereninloop-10-robina",
+      "title": "Jongereninloop 10+ Robina",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/293/jongereninloop-10-robina",
+      "summary": "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij speeltuin Robinia. Om de week is er een tieneravond voor jongens en meisjes vanaf 10 jaar. Samen met de…",
+      "segments": [
+        "Maandag van 19.00 - 21.00 uur.",
+        "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij speeltuin Robinia. Om de week is er een…",
+        "Waar? Speeltuin Robinia, Berkstraat 31A Wanneer? Om de week op maandagavond 19.00 - 21.00",
+        "Aanmelden wordt wel gewaardeerd.",
+        "Voor meer aanmelden of meer informatie kun je contact opzoeken met Jelle.",
+        "Jelle - 06 86 86 16 60 - [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "31a aan aanmelden activiteiten bakken bedenken berkstraat bij bron chillen contact contactgegevens dan dat denk dingen doen een ervan gaan geen gevonden gewaardeerd gezellig gooi groep heb het hou idee iets informatie jaar jelle jij jongens jongerewerker jullie kan kart kijken kun lekker leuk leuke maandag maandagavond mario meer meisjes met mogelijk natuurlijk opeten opzoeken potje robinia samen speeltuin spelletjes tieneravond uur van vanaf voor vrienden vriendinnen waar wanneer week wel wordt zelf zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "web-https-www-alifa-nl-activiteit-286-jongereninloop-12-20-jaar-helmerhoek",
       "title": "Jongereninloop 12-20 jaar Helmerhoek",
       "source": "Alifa",
@@ -563,6 +604,26 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-292-jongereninloop-de-hut",
+      "title": "Jongereninloop De Hut",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/292/jongereninloop-de-hut",
+      "summary": "Voor iedereen uit de wijk tussen 12-18 jaar organiseren we elke woensdagmidaag een jongereninloop.",
+      "segments": [
+        "Maandag van 19.00 - 21.00 uur.",
+        "Voor iedereen uit de wijk tussen 12-18 jaar organiseren we elke woensdagmidaag een jongereninloop.",
+        "Lijkt het je leuk en heb je niks te doen? Kom dan tafeltennissen, darten, gamen of natuurlijk gewoon socializen en chillen.",
+        "Waar? De Hut, Schipholtstraat 47",
+        "Wanneer? Elke maandagavond van 19.00 - 21.00 uur.",
+        "Voor meer informatie kun je contact opnemen met Randy",
+        "Randy - 06 53 34 71 82 - [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "activiteiten bij bron chillen contact contactgegevens dan darten doen een elke gamen geen gevonden gewoon heb het hut iedereen informatie jaar jongereninloop kom kun leuk lijkt maandag maandagavond meer met natuurlijk niks opnemen organiseren randy schipholtstraat socializen tafeltennissen tussen uit uur van voor waar wanneer wijk woensdagmidaag zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "kaart-extra-20261002-alifa-jongereninloop-helmerhoek",
       "title": "Jongereninloop Helmerhoek",
       "source": "Alifa",
@@ -587,26 +648,6 @@
       ],
       "terms": "Alifa Jongereninloop Robina Terugkerende jongereninloop in stadsdeel West. jeugd ['jeugd', 'activiteit', 'inloop', 'taal', 'jongeren'] ['jeugd']",
       "caution": "Controleer voorwaarden bij de aanbieder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-217-jongereninloop-twekkerveld",
-      "title": "Jongereninloop Twekkerveld",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/217/jongereninloop-twekkerveld",
-      "summary": "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij de jongereninloop Twekkerveld. Elke week is er een jongereninloop voor alle jongeren uit de buurt. Samen met…",
-      "segments": [
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Hou jij ervan om gezellig met je vrienden/vriendinnen leuke dingen te doen of gezellig te chillen? Dat kan bij de jongereninloop Twekkerveld. Elke week is er…",
-        "Waar? 't Proathuus, Regulusstraat 10 Wanneer? Elke week op vrijdagavond van 19.15 - 20.45 uur.",
-        "Aanmelden wordt wel gewaardeerd.",
-        "Voor aanmelden of meer informatie kun je contact opzoeken met Yuksel, Sagar of Mihriban.",
-        "Yuksel - 06 86 84 21 58 - [contactgegevens bij bron]",
-        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
-        "Mihriban - 06 53 20 54 12 - [contactgegevens bij bron]"
-      ],
-      "terms": "aan aanmelden activiteiten alle bakken bedenken bij bron buurt chillen contact contactgegevens dan dat denk dingen doen een elke ervan gaan geen gevonden gewaardeerd gezellig gooi groep heb het hou idee iets informatie jij jongeren jongereninloop jongerewerker jullie kan kart kijken kun lekker leuk leuke mario meer met mihriban mogelijk natuurlijk opeten opzoeken potje proathuus regulusstraat sagar samen spelletjes twekkerveld uit uur van voor vrienden vriendinnen vrijdag vrijdagavond waar wanneer week wel wordt yuksel zelf zijn",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-candidate-bc42d591cc63c342-activiteit-2",
@@ -635,6 +676,26 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
+      "id": "web-https-www-alifa-nl-activiteit-288-lees-en-schrijfhuis",
+      "title": "Lees- en schrijfhuis",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/288/lees-en-schrijfhuis",
+      "summary": "Kun je al een beetje Nederlands lezen en schrijven, maar wil je dit verbeteren? Dan is het Lees- en Schrijfhuis de juiste plek voor jou.",
+      "segments": [
+        "Kun je al een beetje Nederlands lezen en schrijven, maar wil je dit verbeteren? Dan is het Lees- en Schrijfhuis de juiste plek voor jou.",
+        "De Nederlands taal heeft veel regeltjes, maar niet iedereen kent die regels even goed. Schrijf je ‘word’ nou met of zonder -t erachter? Hoe schrijf ik alle…",
+        "Het antwoord op al deze vragen kun je leren bij het Lees- en Schrijfhuis. Elke week oefen je samen met hetzelfde groepje. Een vrijwilliger zorgt voor goed…",
+        "Let op, je kan alleen starten bij het lees en schrijfhuis na een intake bij het Huis voor Taal en Meedoen.",
+        "Waar? Centrale bibiliotheek / Bieblab, Pijpenstraat 15",
+        "Wanneer? Maandag 12.30u - 14.30u",
+        "Voor meer informatie kun je contact opzoeken met Linda.",
+        "Linda - 06 10 00 56 92 - [contactgegevens bij bron]"
+      ],
+      "terms": "30u activiteiten alle alleen antwoord beetje belangrijk beter bibiliotheek bieblab bij brief bron centrale contact contactgegevens dan deze die dit een elke erachter even geen gevonden goed goede groepje heeft helpt het hetzelfde hoe huis iedereen informatie intake jij jou juiste kan kent kun lees leren lesmateriaal let lezen linda maandag maar meedoen meer met nederlands niet nou oefen ook opzoeken pijpenstraat plek regels regeltjes samen schrijf schrijfhuis schrijven starten taal veel verbeteren volgorde voor vragen vrijwilliger waar wanneer week welke wil woorden word zijn zonder zorgt",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "kaart-candidate-20261001-alifa-ouder-kindgroepen-activiteit-0",
       "title": "Lumen",
       "source": "Alifa",
@@ -660,26 +721,6 @@
         "Vacatures voor vrijwilligerswerk bij Alifa"
       ],
       "terms": "500 activiteiten alifa als bent bij daar dan diensten handen helpende jouw kun kunnen meer misschien naar niet nieuwe nieuwsgierig nog onmisbaar onze terecht uitdaging vacatures vind voor vrijwilligers vrijwilligerswerk wel welke wij zijn zoek zonder zouden",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-215-meideninloop-12-chill-out",
-      "title": "Meideninloop 12- Chill out",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/215/meideninloop-12-chill-out",
-      "summary": "Soms is het fijn om even alleen met meiden onder elkaar te zijn. Bij de activiteiten van het meidenwerk kun je samen met andere meiden leuke, leerzame en gezellige activiteiten doen.",
-      "segments": [
-        "Vrijdag van 15.30 - 17.00 uur.",
-        "Soms is het fijn om even alleen met meiden onder elkaar te zijn. Bij de activiteiten van het meidenwerk kun je samen met andere meiden leuke, leerzame en…",
-        "Wat we gaan doen bepalen we samen: we kiezen zelf onze thema’s waarover we willen praten of doe mee aan workshops speciaal voor meiden. Onze Meidenclubs zijn…",
-        "Je kunt bij ons altijd terecht voor vragen, een luisterend oor, advies of goede tips.",
-        "Locatie: Jongerencentrum Chill Out, Bosuilstraat 5 A",
-        "Voor informatie en aanmelden kun je contact opnemen met Mihriban of Kim.",
-        "Mihriban - 06 53 20 54 12 - [contactgegevens bij bron]",
-        "Kim - 06 53 20 54 84 - [contactgegevens bij bron]"
-      ],
-      "terms": "aan aanmelden activiteiten advies alleen altijd andere bepalen bij bosuilstraat bron chill contact contactgegevens doe doen een eigen elkaar even fijn gaan geen gevonden gezellig gezellige goede heel het informatie jongerencentrum kiezen kim kracht kun kunt leert leerzame leuke locatie luisterend maar mee meiden meidenclubs meidenwerk met mihriban niet onder ons ontdekken onze ook oor opnemen out praten samen soms speciaal terecht thema tips uur van vergroten voor vragen vrijdag waarover wat willen workshops zelf zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -720,66 +761,6 @@
       ],
       "terms": "Alifa seniorenwerk ontmoeten ['ontmoeten'] ['ontmoeten'] {'name': 'Muziek, koren, dansen en toneel'}",
       "caution": "Controleer het programma bij de uitvoerder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-478-ontmoetingsgroep-voor-surinaamse-mannen-en-vrouwen",
-      "title": "Ontmoetingsgroep voor Surinaamse mannen en vrouwen",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/478/ontmoetingsgroep-voor-surinaamse-mannen-en-vrouwen",
-      "summary": "Spinnerstraat 27 A Enschede ( Wijkcentrum de Boei) Iedere vrijdag van 12.00 tot 16.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor Surinaamse mannen en vrouwen",
-        "Iedere vrijdag van 12.00 tot 16.00 uur",
-        "Spinnerstraat 27 A Enschede ( Wijkcentrum de Boei) Iedere vrijdag van 12.00 tot 16.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij boei communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar mannen materialen mediha meer mensen moedertaal moment nederland neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spinnerstraat spreekt spreken surinaamse taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wie wijkcentrum wil wilt wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-475-ontmoetingsgroep-voor-vrouwen-die-arabisch-en-suryoyo-spreken",
-      "title": "Ontmoetingsgroep voor vrouwen die Arabisch en Suryoyo spreken",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/475/ontmoetingsgroep-voor-vrouwen-die-arabisch-en-suryoyo-spreken",
-      "summary": "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor vrouwen die Arabisch en Suryoyo spreken",
-        "Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere woensdag van 10.00 tot 12.00 uur Iedere vrijdag van 13.00 tot 15.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere arabisch begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezondheidscentrum gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar materialen mediha meer mensen moedertaal moment nederland neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spreekt spreken suryoyo taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wesselerbrink wesselernering wie wil wilt woensdag wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-502-ontmoetingsgroep-voor-vrouwen-die-suryoyo-nederlands-spreken",
-      "title": "Ontmoetingsgroep voor vrouwen die Suryoyo-Nederlands spreken",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/502/ontmoetingsgroep-voor-vrouwen-die-suryoyo-nederlands-spreken",
-      "summary": "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere vrijdag van 9.00 tot 11.00 uur",
-      "segments": [
-        "Ontmoetingsgroep voor vrouwen die Suryoyo-Nederlands spreken",
-        "Iedere vrijdag van 9.00 tot 11.00 uur",
-        "Wesselernering 60, Enschede (gezondheidscentrum Wesselerbrink) Iedere vrijdag van 9.00 tot 11.00 uur",
-        "Het is belangrijk om mensen te ontmoeten die u verstaan en begrijpen. Dat geldt voor iedereen, maar zeker voor oudere mensen. En dat is nog belangrijker…",
-        "Alifa zorgt voor een lekker kopje koffie of thee. Hiernaast wordt ervoor gezorgd dat er materialen aanwezig zijn voor wie creatief bezig wil zijn, De groepen…",
-        "Kosten Deelname aan de ontmoetingsgroep is gratis.",
-        "Deelnemen? Wilt u deelnemen aan de ontmoetingsgroep of kent u iemand die hiervoor belangstelling heeft? Kom dan gerust langs en/of neem contact op voor meer…",
-        "Mediha Karaduman Alifa Welzijn Senioren tel. 053 480 1200"
-      ],
-      "terms": "053 1200 480 aan aanwezig aanwezigen achtergrond activiteiten alifa allerlei andere begeleiding begrijpen behoefte belangrijk belangrijker belangstelling bent bezig bij communiceren contact creatief culturele dag dan dat deelname deelnemen die dit een elkaar elke enschede ervoor geboren geen geldt gerust gevonden gezelschap gezondheidscentrum gezorgd gratis groepen hebben hebt heeft het hiernaast hiervoor hun iedere iedereen iemand informatie karaduman kent koffie kom komen kopje kosten langs lekker maar materialen mediha meer mensen moedertaal moment nederland nederlands neem niet nog onderwerpen ontmoeten ontmoetingsgroep ook oudere ouderen over senioren spreekt spreken suryoyo taal tel thee tot turks uur van vast verstaan voor voorlichting vrijdag vrouwen wanneer week welzijn wesselerbrink wesselernering wie wil wilt wordt zeker zijn zorgt",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-candidate-a2da66e7ec4d7366-activiteit-0",
@@ -826,6 +807,22 @@
       ],
       "terms": "Alifa ontmoetingsgroepen ouders en kinderen Wekelijkse groepen verspreid door Enschede waar ouders elkaar ontmoeten en informatie krijgen over opvoeding en ontwikkeling. jeugd ['jeugd', 'opvoeden & gezin', 'ontmoeten'] ['jeugd', 'ontmoeten'] {'name': 'Performance Factory', 'schedule': 'dinsdag 14.00–16.00', 'location': 'Hoge Bothofstraat 49', 'description': 'Ouders met kinderen vanaf 4 jaar.'}",
       "caution": "Controleer het programma bij de uitvoerder."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-469-praatgroep",
+      "title": "Praatgroep",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/469/praatgroep",
+      "summary": "Bij de praatgroep van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar de Praatgroep komen hebben verschillende niveaus van Nederlands. Aanmelden is…",
+      "segments": [
+        "Bij de praatgroep van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar de Praatgroep komen…",
+        "WANNEER? Elke maandag en donderdag van 10.00 tot 11.30 uur in de huiskamer van SIVE op de eerste verdieping van de Centrale Bibliotheek, Pijpenstraat 15…",
+        "Voor meer informatie: [contactgegevens bij bron]",
+        "Er zijn geen activiteiten gevonden."
+      ],
+      "terms": "aanmelden activiteiten beter bibliotheek bij bron centrale contactgegevens die donderdag eerste elke enschede geen gevonden hebben het huiskamer informatie knie komen krijgen maandag meer naar nederlands nederlandse niet niveaus nodig oefenen onder pijpenstraat praatgroep samen sive spreken taal tot uur van verdieping verschillende voor vrouwen wanneer zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "kaart-extra-20261002-alifa-praathuis-centrum",
@@ -911,23 +908,43 @@
       "caution": "Controleer voorwaarden bij de aanbieder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-216-sportinloop-10-noord",
-      "title": "Sportinloop 10+ Noord",
+      "id": "web-https-www-alifa-nl-activiteit-291-sportactiviteit-12",
+      "title": "Sportactiviteit 12+",
       "source": "Alifa",
       "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/216/sportinloop-10-noord",
-      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in gymzaal Schietbaanweg. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is…",
+      "url": "https://www.alifa.nl/activiteit/291/sportactiviteit-12",
+      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is er…",
       "segments": [
-        "Vrijdag van 19.15 - 20.45 uur.",
-        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in gymzaal Schietbaanweg. We doen hier allerlei…",
+        "Maandag van 17.00 - 19.00 uur.",
+        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei…",
         "Je kan gratis mee komen doen!",
-        "Waar? Gymzaal Schietbaanweg, Schietbaanweg 115",
-        "Wanneer? Elke vrijdagavond van 19.15 - 20.45 uur.",
-        "Voor meer informatie kun je contact opzoeken met Sagar of Yuksel",
-        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
-        "Yuksel - 06 86 84 21 58 - [contactgegevens bij bron]"
+        "Waar? Hatteler Plaza Stadveld",
+        "Wanneer? Elke Maandagavond van 17.00 - 19.00 uur.",
+        "Voor meer informatie kun je contact opzoeken met Anel of Jelle.",
+        "Anel - 06 86 86 05 80 - [contactgegevens bij bron]",
+        "Jelle - 06 86 86 16 60 - [contactgegevens bij bron]"
       ],
-      "terms": "115 activiteiten allerlei altijd bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis gymzaal hier iedereen informatie kan kom komen kun kwijt langs mee meer met nog opzoeken proberen sagar schietbaanweg sporten sportinloop uit uur van verschillende voor vrienden vrijdag vrijdagavond waar wanneer wat wel wil yuksel zijn",
+      "terms": "activiteiten allerlei altijd anel bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis hatteler hier iedereen informatie jelle kan kom komen kotten kun kwijt langs maandag maandagavond mee meer met nog opzoeken park plaza proberen sporten sportinloop stadveld uit uur van verschillende voor vrienden waar wanneer wat wel wil zijn",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
+      "id": "web-https-www-alifa-nl-activiteit-449-sportinloop-12",
+      "title": "Sportinloop 12+",
+      "source": "Alifa",
+      "type": "activiteit",
+      "url": "https://www.alifa.nl/activiteit/449/sportinloop-12",
+      "summary": "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei verschillende sporten en proberen je altijd uit te dagen. Zo is er…",
+      "segments": [
+        "Maandag van 19.00 - 20.30 uur.",
+        "Wil je even je energie kwijt? Of nog even sporten met wat vrienden? Kom dan eens langs bij de sportinloop in Park de Kotten. We doen hier allerlei…",
+        "Je kan gratis mee komen doen!",
+        "Waar? Park de Kotten (Zaal Slagman)",
+        "Wanneer? Elke Maandagavond van 19.00 - 20.30 uur.",
+        "Voor meer informatie kun je contact opzoeken met Sagar en Yuksel",
+        "Sagar - 06 53 20 52 72 - [contactgegevens bij bron]",
+        "Yuksel - 06 53 20 52 72 - [contactgegevens bij bron]"
+      ],
+      "terms": "activiteiten allerlei altijd bij bron contact contactgegevens dagen dan doen eens elke energie even geen gevonden gratis hier iedereen informatie kan kom komen kotten kun kwijt langs maandag maandagavond mee meer met nog opzoeken park proberen sagar slagman sporten sportinloop uit uur van verschillende voor vrienden waar wanneer wat wel wil yuksel zaal zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -1068,22 +1085,6 @@
       "caution": "Controleer het programma bij de uitvoerder."
     },
     {
-      "id": "web-https-www-alifa-nl-activiteit-457-taalcaf-c3-a9",
-      "title": "Taalcafé",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/457/taalcaf%C3%A9",
-      "summary": "Bij het Taalcafé van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar het Taalcafé komen hebben verschillende niveaus van Nederlands. Aanmelden is…",
-      "segments": [
-        "Bij het Taalcafé van SIVE oefenen vrouwen samen om het spreken van de Nederlandse taal beter onder de knie te krijgen. De vrouwen die naar het Taalcafé komen…",
-        "WANNEER? Elke woensdag en vrijdag van 10.00 tot 12.00 uur in de huiskamer van SIVE op de eerste verdieping van de Centrale Bibliotheek, Pijpenstraat 15 Enschede",
-        "Voor meer informatie: Linda van Veen [contactgegevens bij bron]",
-        "Er zijn geen activiteiten gevonden."
-      ],
-      "terms": "aanmelden activiteiten beter bibliotheek bij bron centrale contactgegevens die eerste elke enschede geen gevonden hebben het huiskamer informatie knie komen krijgen linda meer naar nederlands nederlandse niet niveaus nodig oefenen onder pijpenstraat samen sive spreken taal taalcafé tot uur van veen verdieping verschillende voor vrijdag vrouwen wanneer woensdag zijn",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
       "id": "web-https-www-alifa-nl-activiteit-280-taalintake-centrale-bibliotheek",
       "title": "Taalintake Centrale Bibliotheek",
       "source": "Alifa",
@@ -1206,26 +1207,6 @@
       ],
       "terms": "Alifa seniorenwerk ontmoeten ['ontmoeten'] ['ontmoeten'] {'name': 'Wandelen en fietsen'}",
       "caution": "Controleer het programma bij de uitvoerder."
-    },
-    {
-      "id": "web-https-www-alifa-nl-activiteit-456-wandelgroep",
-      "title": "Wandelgroep",
-      "source": "Alifa",
-      "type": "activiteit",
-      "url": "https://www.alifa.nl/activiteit/456/wandelgroep",
-      "summary": "Samen bewegen is leuker! Dit motto past perfect bij de Wandelgroep van SIVE.",
-      "segments": [
-        "Samen bewegen is leuker! Dit motto past perfect bij de Wandelgroep van SIVE.",
-        "Elke vrijdag verzamelt de Wandelgroep zicht bij de Centrale Bibliotheek Enschede aan de Pijpenstraat 15. We bepalen ter plekke de route en hoe lang we gaan…",
-        "De Wandelgroep van SIVE is beweging én gezelligheid in één. Loop gewoon een keertje mee, dan ontdek je vanzelf of onze wekelijkse wandelgroep iets voor jou is.",
-        "Laat je het ons wel even weten wanneer je voor het eerst mee wilt lopen? Dan geven we dat door aan de rest van de Wandelgroep.",
-        "WANNEER? Elke vrijdag verzamelen we tussen om 11.00 uur bij SIVE (in de Centrale Bibliotheek Enschede). Daarna vertrekken we samen voor de wandeling.",
-        "WAT KOST HET? Deze activiteit is gratis.",
-        "MEEDOEN? Je bent van harte welkom om mee te lopen. Stuur wel even een mailtje naar [contactgegevens bij bron] zodat de Wandelgroep weet dat je komt.",
-        "Er zijn geen activiteiten gevonden."
-      ],
-      "terms": "aan activiteit activiteiten bent bepalen bewegen beweging bibliotheek bij bron centrale contactgegevens daarna dan dat deze dit door een eerst elke enschede even gaan geen geven gevonden gewoon gezelligheid gratis harte het hoe iets jou keertje komt kost laat lang leuker loop lopen mailtje mee meedoen motto naar ons ontdek onze past perfect pijpenstraat plekke rest route samen sive stuur ter tussen uur van vanzelf vertrekken verzamelen verzamelt voor vrijdag wandelen wandelgroep wandeling wanneer wat weet wekelijkse wel welkom weten wilt zicht zijn zodat één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
       "id": "web-https-www-alifa-nl-vacatures",
@@ -2128,11 +2109,9 @@
         "Afspraak consultatiebureau of gezondheidsonderzoek verzetten?",
         "Vul dan het contactformulier in.",
         "We sturen je dezelfde dag, op werkdagen tussen 8.00 en 17.00 uur, een mail met een andere afspraak. Ook in het weekend kun je dit formulier invullen. Dan…",
-        "Heb je vragen? Bel ons dan op werkdagen tussen 8.00 en 17.00 uur: 053 - 487 6670 (keuze 1).",
-        "Openingstijden rondom feestdagen",
-        "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De…"
+        "Heb je vragen? Bel ons dan op werkdagen tussen 8.00 en 17.00 uur: 053 - 487 6670 (keuze 1)."
       ],
-      "terms": "053 2027 487 6670 afspraak andere bel bereikbaar binnenkomen consultatiebureau contactformulier dag dagen dan december deze dezelfde dit donderdag een enschede feestdagen fijne formulier gesloten gezond gezondheidsonderzoek ggd heb het invullen januari jeugdgezondheid kan kantoor keuze kun let maandag mail map met ongewenste ons onze ook openingstijden per rondom spam sturen telefonisch tot tussen twente uur verzetten vragen vrijdag vul weekend wenst werkdagen wij zijn",
+      "terms": "053 487 6670 afspraak andere bel binnenkomen consultatiebureau contactformulier dag dan dezelfde dit een formulier gezondheidsonderzoek heb het invullen kan keuze kun let maandag mail map met ongewenste ons onze ook spam sturen tussen uur verzetten vragen vul weekend werkdagen",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2169,10 +2148,9 @@
         "Voor Jeugdgezondheid, inclusief consultatiebureaus:",
         "Dit e-mailadres wordt beveiligd tegen spambots. JavaScript dient ingeschakeld te zijn om het te bekijken.",
         "Nijverheidstraat 30 7511 JM Enschede",
-        "Postbus 1400 7500 BK Enschede",
-        "Openingstijden rondom feestdagen"
+        "Postbus 1400 7500 BK Enschede"
       ],
-      "terms": "053 1400 2027 487 6888 7500 7511 algemene bekijken bereikbaar beveiligd consultatiebureaus contact contactgegevens dagen december deze dient dit donderdag een enschede feestdagen fijne gesloten gezond ggd het inclusief ingeschakeld januari javascript jeugdgezondheid kantoor mail mailadres met nijverheidstraat ons onze openingstijden per postbus receptie rondom spambots tegen telefonisch tot tussen twente uur voor vrijdag wenst werkdagen wij wordt zijn",
+      "terms": "053 1400 487 6888 7500 7511 algemene bekijken beveiligd consultatiebureaus contact contactgegevens dient dit enschede ggd het inclusief ingeschakeld javascript jeugdgezondheid mailadres met nijverheidstraat onze postbus receptie spambots tegen tussen twente uur voor werkdagen wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2192,7 +2170,7 @@
         "Stuur géén persoonlijke (medische) gegevens via de gewone e-mail. Stuur persoonlijke gegevens veilig met ' Zivver '.",
         "GGD Twente, Afdeling Jeugdgezondheid Postbus 1405 7500 BK Enschede"
       ],
-      "terms": "1405 2027 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen bereikbaar beveiligd bij consultatiebureau daar dagen dan december deze dient direct dit donderdag door een eigen enschede feestdagen fijne gegevens gemeente gesloten geven gewone gezinsbegeleiding gezond gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld januari javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kantoor kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze openingstijden opvoedondersteuning over pedagogische per persoonlijke postbus rode rondom school snel spambots spreken stuur tegen telefonisch terug tot twente uur vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vrijdag vul wenst wij wordt zij zijn zivver zorg",
+      "terms": "1405 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen beveiligd bij consultatiebureau daar dan dient direct dit door een eigen enschede gegevens gemeente geven gewone gezinsbegeleiding gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze opvoedondersteuning over pedagogische persoonlijke postbus rode school snel spambots spreken stuur tegen terug twente vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vul wordt zij zijn zivver zorg",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2212,7 +2190,7 @@
         "Stuur géén persoonlijke (medische) gegevens via de gewone e-mail. Stuur persoonlijke gegevens veilig met ' Zivver '.",
         "GGD Twente, Afdeling Jeugdgezondheid Postbus 1405 7500 BK Enschede"
       ],
-      "terms": "1405 2027 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen bereikbaar beveiligd bij consultatiebureau daar dagen dan december deze dient direct dit donderdag door een eigen enschede feestdagen fijne gegevens gemeente gesloten geven gewone gezinsbegeleiding gezond gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld januari javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kantoor kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze openingstijden opvoedondersteuning over pedagogische per persoonlijke postbus rode rondom school snel spambots spreken stuur tegen telefonisch terug tot twente uur vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vrijdag vul wenst wij wordt zij zijn zivver zorg",
+      "terms": "1405 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen beveiligd bij consultatiebureau daar dan dient direct dit door een eigen enschede gegevens gemeente geven gewone gezinsbegeleiding gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze opvoedondersteuning over pedagogische persoonlijke postbus rode school snel spambots spreken stuur tegen terug twente vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vul wordt zij zijn zivver zorg",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2232,7 +2210,7 @@
         "Stuur géén persoonlijke (medische) gegevens via de gewone e-mail. Stuur persoonlijke gegevens veilig met ' Zivver '.",
         "GGD Twente, Afdeling Jeugdgezondheid Postbus 1405 7500 BK Enschede"
       ],
-      "terms": "1405 2027 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen bereikbaar beveiligd bij consultatiebureau daar dagen dan december deze dient direct dit donderdag door een eigen enschede feestdagen fijne gegevens gemeente gesloten geven gewone gezinsbegeleiding gezond gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld januari javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kantoor kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze openingstijden opvoedondersteuning over pedagogische per persoonlijke postbus rode rondom school snel spambots spreken stuur tegen telefonisch terug tot twente uur vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vrijdag vul wenst wij wordt zij zijn zivver zorg",
+      "terms": "1405 7500 7511 aan adres adreswijziging afdeling afspraak als bekijken bel bellen beveiligd bij consultatiebureau daar dan dient direct dit door een eigen enschede gegevens gemeente geven gewone gezinsbegeleiding gezondheidsonderzoek ggd géén het hieronder hoeft ingeschakeld javascript jeugdarts jeugdgezondheid jeugdverpleegkundige kinderen klik kun kunt link mail mailadres mailen medische meld met mogelijk naam naar niet nieuwe nijverheidstraat ons ontvang onze opvoedondersteuning over pedagogische persoonlijke postbus rode school snel spambots spreken stuur tegen terug twente vaccinatie vaccinaties veilig verhuizing versturen verzetten via voor vragen vul wordt zij zijn zivver zorg",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2252,7 +2230,7 @@
         "GGD Twente, Afdeling Jeugdgezondheid Postbus 1405 7500 BK Enschede",
         "Nijverheidstraat 30 7511 JM Enschede"
       ],
-      "terms": "1405 2027 7500 7511 aanmelden afdeling bekijken bereikbaar beveiligd contact dagen december deze dient dinsdag direct dit donderdag een enschede feestdagen fijne gesloten gezinsbegeleiding gezond ggd het informatie ingeschakeld januari javascript jeugdgezondheid kantoor maandag mail mailadres meer met mevrouw nijverheidstraat ons openingstijden orthopedagoog over pedagogische per postbus rondom site sonneveld spambots tegen telefonisch tot twente uur van voor vrijdag wenst weten wij wordt zijn",
+      "terms": "1405 7500 7511 aanmelden afdeling bekijken beveiligd contact deze dient dinsdag direct dit donderdag enschede gezinsbegeleiding ggd het informatie ingeschakeld javascript jeugdgezondheid maandag mailadres meer met mevrouw nijverheidstraat orthopedagoog over pedagogische postbus site sonneveld spambots tegen tot twente uur van voor weten wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2306,7 +2284,7 @@
         "Het invullen van een vragenlijst duurt meestal 5 tot 10 minuten.",
         "Nee, je bent niet verplicht om mee te doen. Als je een uitnodiging krijgt en je kunt of wilt niet deelnemen, dan kun je de e-mail gewoon negeren. Je krijgt wel…"
       ],
-      "terms": "2027 aantal aanvulling adviseren afmelden alleen als altijd andere anoniem antwoorden automatisch behoeften bekijken beleid bent bereikbaar beslissen beveiligd dagen dan december deelname deelnemen deze die dient dit doel doen donderdag duurt een elk enschede ervaringen feestdagen fijne formulier gegevens gemeenten gerichte gesloten gewoon gezond gezondheid gezondheidsverkenning ggd gratis groep grote hebt helpen herinnering het hier informatie ingeschakeld ingevuld interventies invullen inwoners inzicht jaar januari javascript jeugdgezondheid jouw kan kantoor keer krijgen krijgt kun kunt leefomgeving lees lid maar mail mailadres mee meer meestal meningen met minstens minuten moet moment naar nee negeren niet nog onderwerpen onderzoeken ongeveer online ons ontvang ontvangt onze ook openingstijden oud over paar panel panelonderzoek passend per persoonlijke privacyverklaring professionals reden regio resultaten rondom spambots speelt staat stuur tegen telefonisch tot tussen twente twentenaren twentse uitnodiging uitvoert uur van verplicht verwerkt verzoek via vind voor vormt vraag vragenlijst vrijdag vrijwillig vul vullen wat wel wenst wij wijzigen wilt wonen worden wordt zelf zij zijn zit zonder",
+      "terms": "aantal aanvulling adviseren afmelden alleen als altijd andere anoniem antwoorden automatisch behoeften bekijken beleid bent beslissen beveiligd dan deelname deelnemen deze die dient dit doel doen duurt een elk ervaringen formulier gegevens gemeenten gerichte gewoon gezondheid gezondheidsverkenning ggd gratis groep grote hebt helpen herinnering het hier informatie ingeschakeld ingevuld interventies invullen inwoners inzicht jaar javascript jouw kan keer krijgen krijgt kun kunt leefomgeving lees lid maar mail mailadres mee meer meestal meningen met minstens minuten moet moment naar nee negeren niet nog onderwerpen onderzoeken ongeveer online ontvang ontvangt onze ook oud over paar panel panelonderzoek passend per persoonlijke privacyverklaring professionals reden regio resultaten rondom spambots speelt staat stuur tegen tot tussen twente twentenaren twentse uitnodiging uitvoert van verplicht verwerkt verzoek via vind voor vormt vraag vragenlijst vrijwillig vul vullen wat wel wijzigen wilt wonen worden wordt zelf zij zijn zit zonder",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2326,7 +2304,7 @@
         "Benieuwd naar de gezondheid in jouw gemeente?",
         "Neem bij vragen contact met ons op via Dit e-mailadres wordt beveiligd tegen spambots. JavaScript dient ingeschakeld te zijn om het te bekijken. ."
       ],
-      "terms": "2027 aangevuld aanvulling achter actuele afkomstig andere behoeften bekijken belangrijkste beleid benieuwd bereikbaar beschikbaar beter betrokkenen beveiligd biedt bij bronnen cijfers contact context daarop dagen december deze die dient dit donderdag door duiden een eerdere enschede ervaren ervaringen factoren feestdagen fijne gaan gegevens gemeente gemeenten gesloten gesprek gezond gezondheid gezondheidsmonitors gezondheidsverkenning ggd grootschalige helpen het hoe iets ingeschakeld interviews invloed inwoners inzicht inzichten januari jaren javascript jeugdgezondheid jouw kantoor komt krijgen kwalitatief mail mailadres meer met mogelijk naar nederland neem nodig onderzoek ons openingstijden over overzichtelijk panelonderzoeken per postcode praktijk professionals rondom signalen soms spambots tegen telefonisch tgv tot twente twentse uit uur van verdiepen verdieping vergelijken verhalen vertalen via viercijferig voor vooral vormen vragen vrijdag waar waardevolle wat weergegeven welzijn wenst wij wijkniveau worden wordt zijn",
+      "terms": "aangevuld aanvulling achter actuele afkomstig andere behoeften bekijken belangrijkste beleid benieuwd beschikbaar beter betrokkenen beveiligd biedt bij bronnen cijfers contact context daarop deze die dient dit door duiden een eerdere ervaren ervaringen factoren gaan gegevens gemeente gemeenten gesprek gezondheid gezondheidsmonitors gezondheidsverkenning ggd grootschalige helpen het hoe iets ingeschakeld interviews invloed inwoners inzicht inzichten jaren javascript jouw komt krijgen kwalitatief mailadres meer met mogelijk naar nederland neem nodig onderzoek ons over overzichtelijk panelonderzoeken per postcode praktijk professionals signalen soms spambots tegen tgv twente twentse uit van verdiepen verdieping vergelijken verhalen vertalen via viercijferig voor vooral vormen vragen waar waardevolle wat weergegeven welzijn wijkniveau worden wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2363,7 +2341,7 @@
         "als je dochter steeds later thuiskomt dan afgesproken",
         "of als jullie het thuis steeds minder gezellig hebben"
       ],
-      "terms": "2027 aan aanmelden aanmeldformulier aanpak advies adviezen afgesproken alle als antwoord baby begeleider belangrijk bereikbaar beste bieden bij bijvoorbeeld centraal daarbij dagen dan dat december deze die direct dochter donderdag een energie enschede eren ermee feestdagen fijne gaan gaat gebied gesloten gezellig gezin gezinsbegeleider gezinsbegeleiders gezinsbegeleiding gezond ggd goed gratis hebben hebt helpen helpt het hoe huilt hulp inschakelen jaar januari jeugdgezondheid jou jullie kantoor keer kijkt kind kinderen komen komt korte krijgen krijgt kunnen kunt later leert loop lossen mail manier maximaal meer met minder mogelijk naar niet nodig oefenen online onrustig ons ontwikkelen ontwikkeling onze openingstijden opgroeien opstaan opvoeddeskundigen opvoeden opvoeding opvoedvragen orthopedagoog ouder over past pedagogische per praten probleem problemen rondom rustig samen schreeuwt slag soms specialist staat steeds stellen tegen telefonisch thuis thuiskomt tijd tot twente uur vallen van vaste veel verder verdere verwijzen vindt voldoende voor vorm vraag vragen vrijdag vul waar weer wel welke wenst werken werkt weten wij zelf zich zij zijn zin zodat zoeken zoekt zoontje",
+      "terms": "aan aanmelden aanmeldformulier aanpak advies adviezen afgesproken alle als antwoord baby begeleider belangrijk beste bieden bij bijvoorbeeld centraal daarbij dan dat die direct dochter een energie eren ermee gaan gaat gebied gezellig gezin gezinsbegeleider gezinsbegeleiders gezinsbegeleiding ggd goed gratis hebben hebt helpen helpt het hoe huilt hulp inschakelen jaar jeugdgezondheid jou jullie keer kijkt kind kinderen komen komt korte krijgen krijgt kunnen kunt later leert loop lossen manier maximaal meer met minder mogelijk naar niet nodig oefenen online onrustig ontwikkelen ontwikkeling onze opgroeien opstaan opvoeddeskundigen opvoeden opvoeding opvoedvragen orthopedagoog ouder over past pedagogische praten probleem problemen rustig samen schreeuwt slag soms specialist staat steeds stellen tegen thuis thuiskomt tijd tot twente vallen van vaste veel verder verdere verwijzen vindt voldoende voor vorm vraag vragen vul waar weer wel welke werken werkt weten wij zelf zich zij zijn zin zodat zoeken zoekt zoontje",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2383,7 +2361,7 @@
         "als je dochter steeds later thuiskomt dan afgesproken",
         "of als jullie het thuis steeds minder gezellig hebben"
       ],
-      "terms": "2027 aan aanmelden aanmeldformulier aanpak advies adviezen afgesproken alle als antwoord baby begeleider belangrijk bereikbaar beste bieden bij bijvoorbeeld centraal daarbij dagen dan dat december deze die direct dochter donderdag een energie enschede eren ermee feestdagen fijne gaan gaat gebied gesloten gezellig gezin gezinsbegeleider gezinsbegeleiders gezinsbegeleiding gezond ggd goed gratis hebben hebt helpen helpt het hoe huilt hulp inschakelen jaar januari jeugdgezondheid jou jullie kantoor keer kijkt kind kinderen komen komt korte krijgen krijgt kunnen kunt later leert loop lossen mail manier maximaal meer met minder mogelijk naar niet nodig oefenen online onrustig ons ontwikkelen ontwikkeling onze openingstijden opgroeien opstaan opvoeddeskundigen opvoeden opvoeding opvoedvragen orthopedagoog ouder over past pedagogische per praten probleem problemen rondom rustig samen schreeuwt slag soms specialist staat steeds stellen tegen telefonisch thuis thuiskomt tijd tot twente uur vallen van vaste veel verder verdere verwijzen vindt voldoende voor vorm vraag vragen vrijdag vul waar weer wel welke wenst werken werkt weten wij zelf zich zij zijn zin zodat zoeken zoekt zoontje",
+      "terms": "aan aanmelden aanmeldformulier aanpak advies adviezen afgesproken alle als antwoord baby begeleider belangrijk beste bieden bij bijvoorbeeld centraal daarbij dan dat die direct dochter een energie eren ermee gaan gaat gebied gezellig gezin gezinsbegeleider gezinsbegeleiders gezinsbegeleiding ggd goed gratis hebben hebt helpen helpt het hoe huilt hulp inschakelen jaar jeugdgezondheid jou jullie keer kijkt kind kinderen komen komt korte krijgen krijgt kunnen kunt later leert loop lossen manier maximaal meer met minder mogelijk naar niet nodig oefenen online onrustig ontwikkelen ontwikkeling onze opgroeien opstaan opvoeddeskundigen opvoeden opvoeding opvoedvragen orthopedagoog ouder over past pedagogische praten probleem problemen rustig samen schreeuwt slag soms specialist staat steeds stellen tegen thuis thuiskomt tijd tot twente vallen van vaste veel verder verdere verwijzen vindt voldoende voor vorm vraag vragen vul waar weer wel welke werken werkt weten wij zelf zich zij zijn zin zodat zoeken zoekt zoontje",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2403,7 +2381,7 @@
         "geeft uitleg over infectieziekten",
         "geeft adviezen hoe mensen kunnen voorkomen dat anderen besmet raken"
       ],
-      "terms": "2027 adviezen andere anderen anders arts bacterie bacteriën behandeling bekijkt bereikbaar besmet besmettelijk beter bij bijvoorbeeld brononderzoek clinic contact contactonderzoek daar dagen dan dat december deze diner doen donderdag door dragen een elke enschede ernstig feest feestdagen fijne gebied geeft geraakt gesloten geworden gezond ggd groepen health hebben heen het hoe iemand infectieziekte infectieziekten januari jeugdgezondheid kantoor kunnen mail meer meeste melding mensen met neem nodig nog onderzoekt ons ook openingstijden over overal parasiet parasieten per raken reis reizigersadvies restaurant rondom samen sommige soms team tegen telefonisch thc tot travel twente uitleg uur vaccinaties van vanzelf verschillend virus virussen voorkomen vragen vrijdag waardoor wat weer wenst werken westnijlkoorts westnijlvirus wie wij wil worden ziek ziekmakend zijn",
+      "terms": "adviezen andere anderen anders arts bacterie bacteriën behandeling bekijkt besmet besmettelijk beter bij bijvoorbeeld brononderzoek clinic contact contactonderzoek daar dan dat diner doen door dragen een elke ernstig feest gebied geeft geraakt geworden ggd groepen health hebben heen het hoe iemand infectieziekte infectieziekten kunnen meer meeste melding mensen met neem nodig nog onderzoekt ons ook over overal parasiet parasieten raken reis reizigersadvies restaurant samen sommige soms team tegen thc travel twente uitleg vaccinaties van vanzelf verschillend virus virussen voorkomen vragen waardoor wat weer werken westnijlkoorts westnijlvirus wie wil worden ziek ziekmakend zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2463,7 +2441,7 @@
         "In onze nieuwsbrieven vind je informatie over de groei en ontwikkeling van je kind. Natuurlijk kan dit bij jouw kind net wat anders zijn dan in de nieuwsbrief…",
         "Je hoeft je niet aan te melden"
       ],
-      "terms": "2027 aan actief adresboek afmelden afmeldlink afspraak alle anders automatisch bekend bekijk bekijken bereikbaar beveiligd bij bijeenkomsten cursussen daar dagen dan dat december deze dient dit donderdag door dus een elke enschede feestdagen fijne geef gesloten gezond gezondheid ggd gratis groei groter heb het hoeft informatie informeren ingeschakeld jaar januari javascript jeugdgezondheid jeugdgezondheidszorg jeugdverpleegkundige jouw kan kans kantoor kind kinderen komt krijgt kun kunt leeftijd leeftijdsnieuwsbrieven loes mail mailadres map melden met natuurlijk net niet nieuwsbrief nieuwsbrieven nog omdat onderdeel onderkant ongewenste ons ontvang ontvangen ontwikkeling onze ook openingstijden opgroeien opvoeden ouders over per privacyverklaring rondom samen sluiten spambots spambox staat stel sturen taak tegen telefonisch tijdens tip tips toe toegestuurd tot twente uit uur van vanaf versturen verwachten vind voeg volgende voor vraag vrijdag waarschijnlijk wat webinars wenst wettelijke wij wil wordt zijn",
+      "terms": "aan actief adresboek afmelden afmeldlink afspraak alle anders automatisch bekend bekijk bekijken beveiligd bij bijeenkomsten cursussen daar dan dat deze dient dit door dus een elke geef gezondheid ggd gratis groei groter heb het hoeft informatie informeren ingeschakeld jaar javascript jeugdgezondheidszorg jeugdverpleegkundige jouw kan kans kind kinderen komt krijgt kun kunt leeftijd leeftijdsnieuwsbrieven loes mail mailadres map melden met natuurlijk net niet nieuwsbrief nieuwsbrieven nog omdat onderdeel onderkant ongewenste ons ontvang ontvangen ontwikkeling onze ook opgroeien opvoeden ouders over privacyverklaring samen sluiten spambots spambox staat stel sturen taak tegen tijdens tip tips toe toegestuurd tot twente uit van vanaf versturen verwachten vind voeg volgende voor vraag waarschijnlijk wat webinars wettelijke wij wil wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2483,7 +2461,7 @@
         "In onze nieuwsbrieven vind je informatie over de groei en ontwikkeling van je kind. Natuurlijk kan dit bij jouw kind net wat anders zijn dan in de nieuwsbrief…",
         "Je hoeft je niet aan te melden"
       ],
-      "terms": "2027 aan actief adresboek afmelden afmeldlink afspraak alle anders automatisch bekend bekijk bekijken bereikbaar beveiligd bij bijeenkomsten cursussen daar dagen dan dat december deze dient dit donderdag door dus een elke enschede feestdagen fijne geef gesloten gezond gezondheid ggd gratis groei groter heb het hoeft informatie informeren ingeschakeld jaar januari javascript jeugdgezondheid jeugdgezondheidszorg jeugdverpleegkundige jouw kan kans kantoor kind kinderen komt krijgt kun kunt leeftijd leeftijdsnieuwsbrieven loes mail mailadres map melden met natuurlijk net niet nieuwsbrief nieuwsbrieven nog omdat onderdeel onderkant ongewenste ons ontvang ontvangen ontwikkeling onze ook openingstijden opgroeien opvoeden ouders over per privacyverklaring rondom samen sluiten spambots spambox staat stel sturen taak tegen telefonisch tijdens tip tips toe toegestuurd tot twente uit uur van vanaf versturen verwachten vind voeg volgende voor vraag vrijdag waarschijnlijk wat webinars wenst wettelijke wij wil wordt zijn",
+      "terms": "aan actief adresboek afmelden afmeldlink afspraak alle anders automatisch bekend bekijk bekijken beveiligd bij bijeenkomsten cursussen daar dan dat deze dient dit door dus een elke geef gezondheid ggd gratis groei groter heb het hoeft informatie informeren ingeschakeld jaar javascript jeugdgezondheidszorg jeugdverpleegkundige jouw kan kans kind kinderen komt krijgt kun kunt leeftijd leeftijdsnieuwsbrieven loes mail mailadres map melden met natuurlijk net niet nieuwsbrief nieuwsbrieven nog omdat onderdeel onderkant ongewenste ons ontvang ontvangen ontwikkeling onze ook opgroeien opvoeden ouders over privacyverklaring samen sluiten spambots spambox staat stel sturen taak tegen tijdens tip tips toe toegestuurd tot twente uit van vanaf versturen verwachten vind voeg volgende voor vraag waarschijnlijk wat webinars wettelijke wij wil wordt zijn",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2503,7 +2481,7 @@
         "Eén van de ogen wordt afgedekt met een speciale bril.",
         "Je kind krijgt een kleine kaart met de vier vormen in de handen."
       ],
-      "terms": "2027 aan aangewezen aanwijzen afbeelding afgedekt afstand alle alleen als alvast andere apart begrijpt beide bepaalde bereikbaar beter beurt bij bijna bril daarna dagen dat december dekken denkt deze dezelfde die dit doen donderdag door een enschede eén familie feestdagen fijne gaat gebruiken gedaan geeft geen geoefend gesloten getest gezond ggd goed grote hand handen hangt hebt heeft het hieronder hij houdt jaar januari jeugdarts jeugdgezondheid jeugdverpleegkundige jou kaart kan kant kantoor keertje kind kinderen kleine krijgt kun lui mag mail met moet muur niet oefent ogen ogentest onderzoek ons oog ook openingstijden per plaatje plaatjes pootjes reden richting rondom schoot speciale staan staat telefonisch test tevoren thuis tijdens tot twente uur van vier voor vorm vormen vormenkaart vrijdag waarbij wat wenst weten wij wijst wijzen worden wordt zelf zien zij zijn zit",
+      "terms": "aan aangewezen aanwijzen afbeelding afgedekt afstand alle alleen als alvast andere apart begrijpt beide bepaalde beter beurt bij bijna bril daarna dat dekken denkt dezelfde die dit doen door een eén familie gaat gebruiken gedaan geeft geen geoefend getest goed grote hand handen hangt hebt heeft het hieronder hij houdt jaar jeugdarts jeugdverpleegkundige jou kaart kan kant keertje kind kinderen kleine krijgt kun lui mag met moet muur niet oefent ogen ogentest onderzoek oog ook plaatje plaatjes pootjes reden richting schoot speciale staan staat test tevoren thuis tijdens van vier voor vorm vormen vormenkaart waarbij wat weten wijst wijzen worden wordt zelf zien zij zit",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2583,7 +2561,7 @@
         "Je gaat dan naar de website van Zivver. Daar zie je een blauwe link \"E-mail sturen\". Klik op deze link.",
         "Je ziet dat je een nieuwe mail hebt ontvangen. Ga terug naar je e-mail."
       ],
-      "terms": "2027 aan adresgegevens afdeling alleen als beantwoorden bekijk bereikbaar bericht berichten beveiligde bij bijlage blauwe bsn burgerservicenummers cliënten code contactpagina daar daarvoor dagen dan dat december denk deze die donderdag dus een enschede feestdagen fijne gaan gaat gebruiken gebruikt gegevens gesloten gestuurd gezond ggd hackers hebben hebt het hier hoe informatie instructievideo januari jeugdgezondheid jou kan kantoor ketenpartners klik knop komt krijgt kun kunnen kunt lezen link mail mailadres mailen mails mailtje manier medische met moeten naam naar niemand niet nieuwe nodig nóg ons ontgrendel ontvangen ontvanger onze ook open openingstijden overzicht pagina per persoonlijke plak privacy privacygevoelige privé reageren rode rondom scherm site sluit staat stappen sturen team tekst telefonisch terug toegang toegangscode toevoegen tot twente typen uitwisselen uur vaker van veilig veilige verder versturen vertrouwelijke verzenden verzender via vind volg voor vrijdag vul website wenst wij wil wilt youtube zie ziet zijn zivver zoals",
+      "terms": "aan adresgegevens afdeling alleen als beantwoorden bekijk bericht berichten beveiligde bij bijlage blauwe bsn burgerservicenummers cliënten code contactpagina daar daarvoor dan dat denk deze die dus een gaan gaat gebruiken gebruikt gegevens gestuurd ggd hackers hebben hebt het hier hoe informatie instructievideo jeugdgezondheid jou kan ketenpartners klik knop komt krijgt kun kunnen kunt lezen link mail mailadres mailen mails mailtje manier medische met moeten naam naar niemand niet nieuwe nodig nóg ons ontgrendel ontvangen ontvanger onze ook open overzicht pagina persoonlijke plak privacy privacygevoelige privé reageren rode scherm site sluit staat stappen sturen team tekst terug toegang toegangscode toevoegen twente typen uitwisselen vaker van veilig veilige verder versturen vertrouwelijke verzenden verzender via vind volg voor vul website wij wil wilt youtube zie ziet zivver zoals",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2603,7 +2581,7 @@
         "Hieronder vallen de taken: infectieziektebestrijding, tuberculosebestrijding, seksuele gezondheid, seksueel geweld, forensisch onderzoek, inspectie en hygiëne…",
         "GGD Twente voert in het kader van de algemene gezondheidszorg verschillende wettelijke taken uit. Hierbij verwerken wij persoonsgegevens. Het verwerken van…"
       ],
-      "terms": "053 1400 2027 487 6888 7500 7511 aan aanbieden aanmaken aanmelding aantal aanvraag aanwijzingen aanzien abf achteruitgang actief activiteiten adequaat advies adviseren afhankelijk afmelden afmeldlink afspraken algemeen algemene alle alleen als altijd andere applicaties arrestanten artsen asielzoekers asielzoekerscentra automatisch autoriteit beeldmateriaal begeleiden beginsel behandelen behandelingsovereenkomst behandelrelatie bekijk bekijken belang belanghebbenden belangrijk benaderen bepaalde bereikbaar beschermd besluiten besluitvorming besmettelijke bestrijden bestuur betreft betrokken betrokkene betrokkenen beveiligd beveiligde beveiligen bevorderen bewaard bewaren bezig bezoekadres bieden biedt big bij bijvoorbeeld bijzondere blijken brengen bureau cbs centraal cliënten collectief collectieve combineren computerprogramma consultatiebureau contact contactgegevens contactmomenten corrigeren cursussen daar daarbij daarnaast daarvan dagen dak dan dat data dataminimalisatie december deel deelnemers delen derde derden deze diagnosticeren die dienen dient digitale dit diverse doen donderdag door dossier duidelijk dus een einde elke enalyzer enkele enquêtes enschede ervoor evenementen eventueel eventuele extra factsheets familieleden feestdagen fijne forensisch formatus frequent functionaris gaan gaat gastouders geautomatiseerde gebieden gebruik gebruiken gebruikt gedrag geen geestelijke gegeven gegevens gegevensbescherming gemaakt gemeente geneeskundige geregistreerde gericht gesloten gevallen geven geweld gezond gezondheid gezondheidsgegevens gezondheidsmonitors gezondheidsonderzoeken gezondheidsverklaring gezondheidszorg geïnspecteerde ggd ggz goed goede groepen grond grote handhavingsdoeleinden handtekening heb hebben hebt helpen helpt hen hepatitis herleidbare het hier hierbij hieronder hiervoor hoelang hoeven hoog houden houdt huisbezoeken hulp hun hygiëne ibm indicaties indienen individuen indruk infectieziektebestrijding informatie informeren ingeschakeld inloopspreekuren inspectie inspecties inzage inzicht jaar januari javascript jeugd jeugdgezondheid jeugdverblijven jou jouw juist justitie kaart kader kan kantoor kerntaak kind kinddossiers kinderen kinderopvangen klacht klachten kom korte krijgen kun kunnen kunt laagdrempelige langdurig langer laten leeftijden leeftijdsnieuwsbrieven leerlingen leerplichtambtenaar leest leggen leveranciers leveren levert lichamelijke loes maat maatregelen mail mailadres maken medewerker medewerkers medische meer meeste melden meldpunt mensen met microsoft milieu misbruik moeten mogelijk mogen naam naar nederland neem nemen netwerkverbindingen niet nieuwkomers nieuwsbrief nieuwsbrieven nijverheidstraat niveau nodig noodzakelijk omdat omgeving onbevoegde onder onderaan onderdeel onderdelen onderkennen ondersteunen onderwijsscholen onderzoek onderzoeken onderzoeks ongeoorloofd ongeoorloofde ongewenste ons ontsluiten ontvangen onze ook open openbaarmaking openbare openingstijden opgenomen opgesteld opsporen opstellen opvoeding organisatie ouderen ouders outlook over overdraagbaarheid panelonderzoeken panels partijen passanten passende per persoonlijke persoons persoonsgegevens piercingondernemingen piktochart plannen politie postadres postbus preventieve preventus privacy privacygevoelige privacyverklaring proactief professionals profiel programmeertaal prostitutiebedrijven rapporten recht rechten rectificatie registratie rekening research rijksinstituut rijksvaccinatie rijksvaccinatieprogramma risico risicogroepen rivm rondom samen scholen school screenen seksualiteit seksueel seksuele slachtoffer slachtoffers sociale sommige source spambots specifieke sprake spreekuren spss staat statistiek statistisch stellen sturen subsidies swing systeem systemen taak taken tattoo technische tegen telefonisch telefoon telefoonnummer ten terecht termijnen thuislozen tijdens tijdig toegang toegestaan toegestuurd toelichting toestemming toestemmingsverklaring toezichthouder toezichts tool tot trainingen trainingsdoeleinden trends tuberculose tuberculosebestrijding twente uit uitgangspunt uitkeringen uitvoeren universiteiten uur vaak vaccinaties vaccineren vallen van vast vastgelegd vastlegging veel veilig vergunningen vergunninghouders verlenen verlies verpleegkundigen verplicht verschillende verslavingszorginstellingen versturen vertrouwelijk vervuilde vervulling verwerken verwerking verwerkingen verwerkingsverantwoordelijke verwijderen verwijdering verzenden verzoek verzuimen via voeren voert voldoende volgende volgt volksgezondheid volwassenen voor vooraf voorkomen voorlichting voorlichtings voorop voortgezet vorm vragen vrijdag vrijwillig vroegtijdig vul vullen waarin waarmee waarvan website welk welke wenst wereldkundig werken wet weten wetenschappelijk wettelijk wettelijke wgbo wij wijziging woonomgeving woont worden wordt zetten zich ziekten ziekteverzuim zien zij zijn zoals zonder zorg zorgen zorgvuldig zorgwekkend zowel zwangerschap",
+      "terms": "053 1400 487 6888 7500 7511 aan aanbieden aanmaken aanmelding aantal aanvraag aanwijzingen aanzien abf achteruitgang actief activiteiten adequaat advies adviseren afhankelijk afmelden afmeldlink afspraken algemeen algemene alle alleen als altijd andere applicaties arrestanten artsen asielzoekers asielzoekerscentra automatisch autoriteit beeldmateriaal begeleiden beginsel behandelen behandelingsovereenkomst behandelrelatie bekijk bekijken belang belanghebbenden belangrijk benaderen bepaalde beschermd besluiten besluitvorming besmettelijke bestrijden bestuur betreft betrokken betrokkene betrokkenen beveiligd beveiligde beveiligen bevorderen bewaard bewaren bezig bezoekadres bieden biedt big bij bijvoorbeeld bijzondere blijken brengen bureau cbs centraal cliënten collectief collectieve combineren computerprogramma consultatiebureau contact contactgegevens contactmomenten corrigeren cursussen daar daarbij daarnaast daarvan dak dan dat data dataminimalisatie deel deelnemers delen derde derden deze diagnosticeren die dienen dient digitale dit diverse doen door dossier duidelijk dus een einde elke enalyzer enkele enquêtes enschede ervoor evenementen eventueel eventuele extra factsheets familieleden forensisch formatus frequent functionaris gaan gaat gastouders geautomatiseerde gebieden gebruik gebruiken gebruikt gedrag geen geestelijke gegeven gegevens gegevensbescherming gemaakt gemeente geneeskundige geregistreerde gericht gevallen geven geweld gezondheid gezondheidsgegevens gezondheidsmonitors gezondheidsonderzoeken gezondheidsverklaring gezondheidszorg geïnspecteerde ggd ggz goed goede groepen grond grote handhavingsdoeleinden handtekening heb hebben hebt helpen helpt hen hepatitis herleidbare het hier hierbij hieronder hiervoor hoelang hoeven hoog houden houdt huisbezoeken hulp hun hygiëne ibm indicaties indienen individuen indruk infectieziektebestrijding informatie informeren ingeschakeld inloopspreekuren inspectie inspecties inzage inzicht jaar javascript jeugd jeugdgezondheid jeugdverblijven jou jouw juist justitie kaart kader kan kerntaak kind kinddossiers kinderen kinderopvangen klacht klachten kom korte krijgen kun kunnen kunt laagdrempelige langdurig langer laten leeftijden leeftijdsnieuwsbrieven leerlingen leerplichtambtenaar leest leggen leveranciers leveren levert lichamelijke loes maat maatregelen mail mailadres maken medewerker medewerkers medische meer meeste melden meldpunt mensen met microsoft milieu misbruik moeten mogelijk mogen naam naar nederland neem nemen netwerkverbindingen niet nieuwkomers nieuwsbrief nieuwsbrieven nijverheidstraat niveau nodig noodzakelijk omdat omgeving onbevoegde onder onderaan onderdeel onderdelen onderkennen ondersteunen onderwijsscholen onderzoek onderzoeken onderzoeks ongeoorloofd ongeoorloofde ongewenste ons ontsluiten ontvangen onze ook open openbaarmaking openbare opgenomen opgesteld opsporen opstellen opvoeding organisatie ouderen ouders outlook over overdraagbaarheid panelonderzoeken panels partijen passanten passende per persoonlijke persoons persoonsgegevens piercingondernemingen piktochart plannen politie postadres postbus preventieve preventus privacy privacygevoelige privacyverklaring proactief professionals profiel programmeertaal prostitutiebedrijven rapporten recht rechten rectificatie registratie rekening research rijksinstituut rijksvaccinatie rijksvaccinatieprogramma risico risicogroepen rivm samen scholen school screenen seksualiteit seksueel seksuele slachtoffer slachtoffers sociale sommige source spambots specifieke sprake spreekuren spss staat statistiek statistisch stellen sturen subsidies swing systeem systemen taak taken tattoo technische tegen telefoon telefoonnummer ten terecht termijnen thuislozen tijdens tijdig toegang toegestaan toegestuurd toelichting toestemming toestemmingsverklaring toezichthouder toezichts tool tot trainingen trainingsdoeleinden trends tuberculose tuberculosebestrijding twente uit uitgangspunt uitkeringen uitvoeren universiteiten vaak vaccinaties vaccineren vallen van vast vastgelegd vastlegging veel veilig vergunningen vergunninghouders verlenen verlies verpleegkundigen verplicht verschillende verslavingszorginstellingen versturen vertrouwelijk vervuilde vervulling verwerken verwerking verwerkingen verwerkingsverantwoordelijke verwijderen verwijdering verzenden verzoek verzuimen via voeren voert voldoende volgende volgt volksgezondheid volwassenen voor vooraf voorkomen voorlichting voorlichtings voorop voortgezet vorm vragen vrijwillig vroegtijdig vul vullen waarin waarmee waarvan website welk welke wereldkundig werken wet weten wetenschappelijk wettelijk wettelijke wgbo wij wijziging woonomgeving woont worden wordt zetten zich ziekten ziekteverzuim zien zij zijn zoals zonder zorg zorgen zorgvuldig zorgwekkend zowel zwangerschap",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2676,11 +2654,9 @@
       "segments": [
         "Stel hier je vraag over opgroeien en opvoeden",
         "En wil je iets vragen over de opvoeding of over het opgroeien van kinderen of jongeren?",
-        "Stel hieronder je vraag aan onze deskundige jeugdverpleegkundige. Zij bekijkt de gegevens van je kind in het dossier van Jeugdgezondheid. Je vraag wordt ook in…",
-        "Openingstijden rondom feestdagen",
-        "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De…"
+        "Stel hieronder je vraag aan onze deskundige jeugdverpleegkundige. Zij bekijkt de gegevens van je kind in het dossier van Jeugdgezondheid. Je vraag wordt ook in…"
       ],
-      "terms": "2027 aan aansluiten antwoord bekijkt bereikbaar bewaard bij dagen dan dat december deskundige deze donderdag dossier een eerdere enschede feestdagen fijne gegevens gesloten gezond ggd haar het hier hieronder iets januari jeugdgezondheid jeugdverpleegkundige jongeren kan kantoor kind kinderen laten mail ons onze ook openingstijden opgroeien opvoeden opvoeding over per rondom stel telefonisch tot twente uur van volgende vraag vragen vrijdag wenst wij wil wordt zij zijn",
+      "terms": "aan aansluiten antwoord bekijkt bewaard bij dan dat deskundige dossier een eerdere gegevens haar het hier hieronder iets jeugdgezondheid jeugdverpleegkundige jongeren kan kind kinderen laten onze ook opgroeien opvoeden opvoeding over stel van volgende vraag vragen wil wordt zij",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2759,7 +2735,7 @@
         "Op werkdagen kun je ons ook bellen op 053 - 487 6670 .",
         "Je kunt een nieuwe aanvragen ."
       ],
-      "terms": "053 2027 487 6670 aan aanvragen adres adreswijziging afspraak andere antwoord bellen bereikbaar bij binnenkomen contactformulier dag dagen dan december deze dezelfde dit donderdag door een enschede feestdagen fijne formulier gemeente gericht gesloten geven gezond ggd het hoeft informatie invullen jaar januari jeugdgezondheid kan kantoor kind kinderen kun kunt leeftijd let maandag mail map meld met niet nieuwe ongewenste ons onze ook openingstijden over per professionals rondom spam sturen telefonisch tot tussen twente uur vaccinatie vaccinaties verhuizing verzetten voor vraag vrijdag vul weekend wenst werkdagen wij zij zijn",
+      "terms": "053 487 6670 aan aanvragen adres adreswijziging afspraak andere antwoord bellen bij binnenkomen contactformulier dag dan dezelfde dit door een formulier gemeente gericht geven het hoeft informatie invullen jaar jeugdgezondheid kan kind kinderen kun kunt leeftijd let maandag mail map meld met niet nieuwe ongewenste ons onze ook over professionals spam sturen tot tussen uur vaccinatie vaccinaties verhuizing verzetten voor vraag vul weekend werkdagen zij",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2807,18 +2783,18 @@
       "source": "GGD Twente",
       "type": "informatie",
       "url": "https://www.ggdtwente.nl/",
-      "summary": "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De Jeugdgezondheid is bereikbaar tot 14.00 uur. Ons kantoor in…",
+      "summary": "Vaccinaties voor zwangere vrouwen",
       "segments": [
         "Vaccinaties voor zwangere vrouwen",
         "Reizigersadvies en -vaccinaties",
         "Voor al je vragen over seksualiteit",
         "Trainingsaanbod voor professionals",
-        "Openingstijden rondom feestdagen",
-        "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De…",
         "17 december 2026 Soa-test bij de GGD: afspraken gaan weer door",
-        "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen"
+        "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen",
+        "28 oktober 2026 Onderzoek effecten Kind naar Gezonder Gewicht",
+        "28 september 2026 Meerdere besmettingen met het westnijlvirus in Nederland"
       ],
-      "terms": "2026 2027 afspraken bereikbaar besmettingen bij dagen december deze donderdag door een effecten enschede feestdagen fijne gaan gesloten gewicht gezond gezonder ggd het januari jeugdgezondheid kantoor kind mail meerdere met naar nederland november oktober onderzoek ons openingstijden over per professionals reizigersadvies rondom seksualiteit september soa tegen telefonisch test tot trainingsaanbod twente uur vaccinatie vaccinaties virus volwassenen voor vragen vrijdag vrouwen weer wenst westnijlvirus wij zijn zwangere",
+      "terms": "2026 afspraken besmettingen bij december door effecten gaan gewicht gezonder ggd het kind meerdere met naar nederland november oktober onderzoek over professionals reizigersadvies seksualiteit september soa tegen test trainingsaanbod vaccinatie vaccinaties virus volwassenen voor vragen vrouwen weer westnijlvirus zwangere",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -2827,18 +2803,18 @@
       "source": "GGD Twente",
       "type": "informatie",
       "url": "https://www.ggdtwente.nl/#maincontent",
-      "summary": "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De Jeugdgezondheid is bereikbaar tot 14.00 uur. Ons kantoor in…",
+      "summary": "Vaccinaties voor zwangere vrouwen",
       "segments": [
         "Vaccinaties voor zwangere vrouwen",
         "Reizigersadvies en -vaccinaties",
         "Voor al je vragen over seksualiteit",
         "Trainingsaanbod voor professionals",
-        "Openingstijden rondom feestdagen",
-        "Op vrijdag 25 december en op vrijdag 1 januari zijn wij gesloten. Op donderdag 24 en donderdag 31 december zijn wij telefonisch en per e-mail bereikbaar. De…",
         "17 december 2026 Soa-test bij de GGD: afspraken gaan weer door",
-        "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen"
+        "18 november 2026 Vaccinatie tegen RS-virus voor volwassenen",
+        "28 oktober 2026 Onderzoek effecten Kind naar Gezonder Gewicht",
+        "28 september 2026 Meerdere besmettingen met het westnijlvirus in Nederland"
       ],
-      "terms": "2026 2027 afspraken bereikbaar besmettingen bij dagen december deze donderdag door een effecten enschede feestdagen fijne gaan gesloten gewicht gezond gezonder ggd het januari jeugdgezondheid kantoor kind mail meerdere met naar nederland november oktober onderzoek ons openingstijden over per professionals reizigersadvies rondom seksualiteit september soa tegen telefonisch test tot trainingsaanbod twente uur vaccinatie vaccinaties virus volwassenen voor vragen vrijdag vrouwen weer wenst westnijlvirus wij zijn zwangere",
+      "terms": "2026 afspraken besmettingen bij december door effecten gaan gewicht gezonder ggd het kind meerdere met naar nederland november oktober onderzoek over professionals reizigersadvies seksualiteit september soa tegen test trainingsaanbod vaccinatie vaccinaties virus volwassenen voor vragen vrouwen weer westnijlvirus zwangere",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
@@ -6607,26 +6583,6 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
-      "id": "web-https-loes-nl-agenda-evenement-2834-on-demand-webinars",
-      "title": "Agenda",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/agenda/evenement/2834-on-demand-webinars",
-      "summary": "Wil je dat je kind sterker wordt in het omgaan met fouten en tegenslagen? In dit webinar krijg je praktische tips om het plezier in leren en groeien te vergroten.",
-      "segments": [
-        "Wil je dat je kind sterker wordt in het omgaan met fouten en tegenslagen? In dit webinar krijg je praktische tips om het plezier in leren en groeien te…",
-        "Kom maar op met die peuterpuberteit",
-        "In dit webinar hoor je over wat er zoal verandert als je kind een peuter wordt, waarom peuters soms wel pubers lijken. Hoe kun je om gaan met dwars gedrag en…",
-        "Kinderen & (pittige emoties)",
-        "Van driftbui tot tranen: emoties horen erbij, maar hoe ga je er goed mee om? In dit webinar ontdek je wat jouw kind nodig heeft als gevoelens hoog oplopen.",
-        "Samen sterk in de opvoeding, samen op één lijn",
-        "Opvoeden doe je samen, maar dat betekent niet dat je het overal over eens bent. Hoe ga je om met verschillen? En wanneer is het belangrijk om wel op één lijn…",
-        "Pubers zijn leuk! (zeker als je ze begrijpt)"
-      ],
-      "terms": "aan aanpakken achter activiteiten afhankelijk afspraken afsteken aftellen allemaal als ander andere anders avond balans ballen beetje begrijpt begrip behouden belangrijk bent betaalbare betekent beter betere bewaart bewust biedt bijzonder blijf boos brengt buitenpret chagrijnig communicatie consultatiebureau creatieve daar dagelijks dan dat deze die digitaal digitale dingen dit doe doen doet door doorgegeven driftbui driftbuien druk duidelijke dus dwars dáár een eens emoties ene eraan erbij eronder ervoor essentieel estafette eten even fijne flink flinke fouten gaan gaat gedrag geen gelukkig geniet genieten geoliede gevoelens gewoon gezellig gezelligheid gezin goed goede groeien groente handig handvatten hebben hebt heeft heen hele help hem het hoe hoedan hoog hoogte hoor horen huis ieder ineens jaar jaarwisseling jij jongeren joost jou jouw juist jullie kan kerstactiviteiten kerstvakantie kind kinderen kleerscheuren klusjes knalvuurwerk knutselprojecten kom komen komt kosten krijg kun kunt laat lekker leren letterlijk leuk leuke leukste lichaam lijdt lijken lijn loes lucht maak maar mag media mee meer meewerken meld mensje merkt met mijn minder moment naar neemt niet nieuw nieuwe nieuwsbrief nodig nou ode oliebollen omgaan onbegrijpelijk online ontdek onvergetelijke onze ook opleveren oplopen opsteken opvoeden opvoeding oud ouder ouders oudjaarsavond over overal paniek particulier periode peuter peuterpuberteit peuters pittig pittige plezier portemonnee positief prachtig praktische professional puber pubers puberteit roerige rust samen scheiding scheidingsproces schermen schermgebruik schuilt siervuurwerk snel social soepel soms soort spelletjes sterk sterker stokje stress strijd taken talent tegenslagen terechtkomt terugtrekt tijd tijdens tips toch tot tranen tussen uit uitdagingen vaak van veel veiligheid vel verandert verbinding verdelen vergeten vergroten verloskundige verschillen verzameld vinden vinger voelen vol volg volledig voor vooral vreemde vrij vuurwerkregels waarbij waarin waarom wanneer warmte wat webinar wel welke wij wil wils winterse worden wordt wow zeg zeker zelf zich ziet zijn zit zitten zoal zoeken zonder zorg zorgen zorgverleners zwanger één",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
       "id": "web-https-loes-nl-agenda-evenement-2837-online-cursussen",
       "title": "Agenda",
       "source": "LOES",
@@ -7047,6 +7003,26 @@
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
+      "id": "web-https-loes-nl-blogs",
+      "title": "Blogs",
+      "source": "LOES",
+      "type": "informatie",
+      "url": "https://loes.nl/blogs",
+      "summary": "MamaTien en Iris delen met ieder hun eigen stijl en invalshoek verhalen uit het dagelijks leven. Ze geven praktische tips en staan stil bij de mooie én uitdagende momenten van het ouderschap. MamaTien heeft 4 tieners in…",
+      "segments": [
+        "Herkenbaarheid voor iedere ouder",
+        "MamaTien en Iris delen met ieder hun eigen stijl en invalshoek verhalen uit het dagelijks leven. Ze geven praktische tips en staan stil bij de mooie én…",
+        "Vergeten groente? Joost neemt het letterlijk!",
+        "Vinger opsteken als jij je kind wel eens klusjes in huis laat doen! Nou, wij dus. We doen dat bewust: onze kinderen worden er handig van en zo verdelen we de…",
+        "Van verloskundige tot consultatiebureau: mijn ode aan de zorgverleners",
+        "Zwanger zijn en ouders worden… Wow. Je lichaam doet ineens allemaal vreemde dingen, en er komt een mensje dat volledig van jou afhankelijk is. Paniek? Zeker.…",
+        "Van stiekeme scheet tot cyberpesten",
+        "Emmanuel van 13 is nogal opmerkzaam. Hij registreert het als iets afwijkt van het gewone: zweetplekken onder oksels, een te luide lach, een snotje in de neus,…"
+      ],
+      "terms": "2027 aan aanpakken aanslag aanwezig afhankelijk afwijkt allemaal alles als ander andere anderen baby bedenken beetje ben bestaat beter bewust bieden bij bijna blijf blijft blogs brugge chatgpt consultatiebureau cyberpesten dachten dagelijks dagen dan dat deed delen deze die dingen dochter doen doet door doorgegeven dus dáár een eens eerste eigen eindexamenkandidaten eindexamens elke emmanuel ene enschede enzovoort erop ervaring ervaringen estafette eten even examens flinke gaat geen gehad gek gelukkig geoliede gepast geven gewone gezellige gezien gezin gezinsondersteuning goed goede google grap groente handig heb hebben hebt heeft hengelo herkenbaarheid het hij hoe home hoogte huis hun idee ieder iedere iets ineens invalshoek iris jaar januari jij joost jou kan kind kindcafé kinderen klusjes komt kraamverzorgende kraamzorg krijgen kuif kunt kwaal laat lach leek lekker leren letterlijk leuk leven lichaam lijst loes loïs luide maanden maar mama mamatien media meer meld mensje met mijn mislukte moeder moet mogelijk momenten mooi mooie naar nachten natuurlijk neefje neemt neus nichtje niet nieuw nieuwsbrief nog nogal normaal nou ode oksels onder ons ontdek ontmoeten onze ook opeens opmerkzaam opsteken oud ouder ouders ouderschap over paar paniek pasgeboren plan plek praktische prima professional registreert rijden rug samen scheet schrijft schrijven sem sinds slechte snacks snel snotje social soepel soms soort spanning sprake staan staat stadje start starten steuntje stiekeme stijl stil stokje studeren taken talent terechtkomt tieners tijd tintelende tips toch toe toeleven tot twente uit uitdagende uiteindelijk uitstekend urenlang uur vaag van vandaag vanuit vastgehouden verdelen vergeten verhalen verloskundige vertelt verwachten vier vijf vinden vinger vingers vol volg volgens volledig voor vorig vragen vreemde vrienden vrij waar waarbij waren was wat webinar weekendje weet weg weken wel weten wij wil worden wordt wow zegt zeker zelf zenuwen ziet zijn zin zit zon zoonje zorg zorgverleners zowel zwanger zwangerschap zwangerschapskwaaltjes zweetplekken",
+      "caution": "Controleer veranderlijke informatie bij de bron."
+    },
+    {
       "id": "web-https-loes-nl-blogs-vergeten-groente-joost-neemt-het-letterlijk",
       "title": "Blogs",
       "source": "LOES",
@@ -7112,26 +7088,6 @@
       "source": "LOES",
       "type": "informatie",
       "url": "https://loes.nl/informatie-en-tips",
-      "summary": "Als ouder krijg je in elke levensfase van je kind te maken met nieuwe uitdagingen, mijlpalen en vragen. Loes geeft je betrouwbare informatie en praktische tips die passen bij de leeftijd en ontwikkeling van je kind. Of…",
-      "segments": [
-        "Als ouder krijg je in elke levensfase van je kind te maken met nieuwe uitdagingen, mijlpalen en vragen. Loes geeft je betrouwbare informatie en praktische tips…",
-        "05 januari 2027 10:00 tot 11:30",
-        "Het ouder- en kindcafé in Enschede is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Zit je met vragen…",
-        "06 januari 2027 10:00 tot 11:30",
-        "Het ouder- en kindcafé in Hengelo is een gezellige plek waar je andere (a.s) ouders en kinderen kunt ontmoeten en ervaringen kunt delen. Zit je met vragen over…",
-        "Webinar De eerste weken met je baby",
-        "06 januari 2027 19:30 tot 20:30",
-        "Weet jij wat je de eerste dagen en nachten kan verwachten met je pasgeboren baby? Alles is nieuw. Een kraamverzorgende vertelt je hoe je zo goed mogelijk samen…"
-      ],
-      "terms": "2027 aan aanwezig alles als andere baby betrouwbare bieden bij dagen delen die doorklikken een eenvoudig eerste elke enschede ervaringen geeft gezellige gezin gezinsondersteuning goed hebt hengelo het hoe home informatie januari jij jou kan kind kindcafé kinderen kraamverzorgende kraamzorg krijg kunt leeftijd levensfase loes maken meld met mijlpalen mogelijk naar nachten niet nieuw nieuwe nieuwsbrief nog ontmoeten ontwikkeling ook ouder ouders over pasgeboren passen peuter plek praktische puber rug samen start starten steuntje tips tot uitdagingen van vandaag vertelt verwachten voor vragen waar wat webinar weet weken weten wil wilt zit",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-informatie-en-tips-maincontent",
-      "title": "Informatie en tips",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/informatie-en-tips#maincontent",
       "summary": "Als ouder krijg je in elke levensfase van je kind te maken met nieuwe uitdagingen, mijlpalen en vragen. Loes geeft je betrouwbare informatie en praktische tips die passen bij de leeftijd en ontwikkeling van je kind. Of…",
       "segments": [
         "Als ouder krijg je in elke levensfase van je kind te maken met nieuwe uitdagingen, mijlpalen en vragen. Loes geeft je betrouwbare informatie en praktische tips…",
@@ -7839,26 +7795,6 @@
         "Hoe help ik mijn kind 's nachts droog te blijven?"
       ],
       "terms": "aan aanpakken activiteiten afhankelijk afsteken aftellen alleen allemaal als ander andere anders avond beantwoordt beetje betaalbare beter bevestiging bewust bij bijeenkomsten bijzonder blijf blijven blogs brutaal buitenpret buurt centrum cjg consultatiebureau contact creatieve cursussen dan dat deze die dingen dit doen doet door doorgegeven droog dus dáár een eens ene eraan eronder estafette eten even fijne flink gaat gedrag geen gelukkig gemeente gemeenten geniet geoliede gewoon gezellig gezelligheid gezin goed groente handig heb hebben heeft hele help helpen het hieronder hoe hoeft hoogte hoort huis ieder ineens jaar jaarwisseling jeugd jij joost jou kan kerstactiviteiten kerstvakantie kies kind kinderen klusjes knalvuurwerk knutselprojecten komt kosten kun kunnen kunt laat leren letterlijk leuk leuke leukste lichaam lijdt loes maak maar mag media meer meld mensje menu met mijn moment momenten mooi naar nachts neemt nemen niet nieuw nieuwe nieuwsbrief nou ode oliebollen online ons ontdek onvergetelijke onze ook oplopen opsteken opvoeden opvoeders oud ouders ouderschap oudjaarsavond over paniek particulier per periode pittig plattegrond portemonnee professional puber respectloos samen samengesteld siervuurwerk snel social soepel soms soort spelletjes stiefouderschap stokje taken talent terecht terechtkomt tijd tips toch tot totdat twente twentse twijfelt uit van vanaf verdelen vergeten verloskundige verzameld vinden vinger vol volg volledig volwassen voor vraag vragen vreemde vrij vuurwerkregels waar waarbij waarin want warmte wat wel wij wils wilt winterse woon worden wordt wow zeker zie ziet zijn zoek zonder zorg zorgen zorgverleners zwanger zwangerschap",
-      "caution": "Controleer veranderlijke informatie bij de bron."
-    },
-    {
-      "id": "web-https-loes-nl-informatie-en-tips-zwanger",
-      "title": "Zwanger",
-      "source": "LOES",
-      "type": "informatie",
-      "url": "https://loes.nl/informatie-en-tips/zwanger",
-      "summary": "Een zwangerschap is een bijzondere periode. Er komt veel op je af en je krijgt veel informatie. Met een goede voorbereiding voel je je zeker en ontspannen. Loes organiseert in Twente gratis bijeenkomsten, webinars en…",
-      "segments": [
-        "Een zwangerschap is een bijzondere periode. Er komt veel op je af en je krijgt veel informatie. Met een goede voorbereiding voel je je zeker en ontspannen.…",
-        "Voorbereiding op de bevalling",
-        "Je doet een test en… 2 streepjes! Gefeliciteerd, je bent zwanger! Misschien ben je meteen dolblij, misschien moet je nog even wennen aan het idee. Hoe dan ook,…",
-        "Hoe verhoog ik als man mijn vruchtbaarheid?",
-        "Hoe raak ik sneller zwanger?",
-        "Hulp zoeken als zwanger worden niet lukt",
-        "Webinar De eerste weken met je baby",
-        "06 januari 2027 19:30 tot 20:30"
-      ],
-      "terms": "2027 aan aanpakken aanstaande activiteiten afhankelijk afspraak afspraken afsteken aftellen allemaal alles als ander andere anders avond baby beetje ben bent bereiden betaalbare beter betrouwbare bevallen bevalling bewust bij bijeenkomst bijeenkomsten bijzonder bijzondere blijven borstvoeding breekt buitenpret combineren consultatiebureau creatieve cursussen dagen dan dat deze dingen dit doen doet dolblij door doorgegeven dus dáár een eens eerste eerstelijns ene enschede eraan eronder estafette eten even experts fijne flink gaat geen gefeliciteerd gelukkig geniet geoliede gezellig gezelligheid gezin goed goede gratis groente handig hebben heeft hele helpt het hoe huis hulp idee ieder ineens informatie jaar jaarwisseling januari jij joost jou kan kerstactiviteiten kerstvakantie kind kinderen klinisch klusjes knalvuurwerk knutselprojecten kolven komende komt kosten kraamverzorgende kraamzorg krijgt kun laat lactatiekundige leren letterlijk leuk leuke leukste lichaam lijdt loes lukt maak maanden maar mag man meer meld mensje met meteen mijn misschien moedermelk moet mogelijk moment mst naar nachten neemt niet nieuw nieuwe nieuwsbrief nog nou ode oliebollen online ontdek ontmoet ontspannen onvergetelijke onze ook oplopen opsteken organiseert oud ouders oudjaarsavond over paniek particulier pasgeboren periode portemonnee professional raak regelen rij samen siervuurwerk snel sneller soepel soms soort spelletjes starten stokje streepjes taken talent terechtkomt test tijd tips toch tot tweedelijns twente uit van veel veranderingen verdelen vergeten verhoog verloskundige vertellen vertelt verwachten verzameld vinden vinger voeden voel vol volledig voor voorbereid voorbereiding voorbereidingen vreemde vrij vruchtbaarheid vuurwerkregels waarbij waarin warmte wat webinar webinars weet weken wekenecho wel wennen werken wij wil wils wilt winterse worden wordt wow zeker zelf zetten ziet zijn zoeken zonder zorg zorgen zorgverleners zwanger zwangerschap zwangerschapsverlof",
       "caution": "Controleer veranderlijke informatie bij de bron."
     },
     {
